@@ -9,7 +9,6 @@ tags:
   - "Asiatisch"
   - "Chinesisch"
   - "Tofu"
-  - "Hauptgericht"
   - "Glutenfrei möglich"
   - "Süß-sauer"
 prepTime: 35

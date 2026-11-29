@@ -1,7 +1,7 @@
 ---
 title: "Sauerteig Brot – Weizenweissmehl und Roggenvollkorn"
 description: ""
-category: "Breads"
+category: "Brot & Gebäck"
 tags:
   - "Samsung Food Import"
 servings: 10

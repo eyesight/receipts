@@ -10,8 +10,6 @@ tags:
   - "Schnell"
   - "Mexikanisch"
   - "Pflanzlich"
-  - "Mittagessen"
-  - "Abendessen"
 servings: 2
 prepTime: 15
 cookTime: 30

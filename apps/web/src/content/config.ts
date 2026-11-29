@@ -1,5 +1,15 @@
 import { defineCollection, z } from "astro:content";
 import { recipeImageSchema } from "@recipes/shared";
+import {
+  FREEZABLE_VALUES,
+  KID_FRIENDLY_VALUES,
+  PROTEINS,
+  METHODS,
+  RATING_STATUSES,
+} from "../lib/recipe-taxonomy";
+
+// Feste Listen, damit Skripte und UI sie teilen (Quelle: lib/recipe-taxonomy.ts).
+export * from "../lib/recipe-taxonomy";
 
 // Coerce YAML null → undefined and numbers → string for amount fields.
 const str = z
@@ -30,6 +40,39 @@ const contentStepSchema = z.object({
   duration: num,
 });
 
+// ─── Essensplaner ─────────────────────────────────────────────────────────────
+// Alle Felder optional, damit bestehende Rezepte ohne diese Blöcke weiter bauen.
+
+const optionalDate = z.coerce
+  .date()
+  .nullish()
+  .transform((v) => v ?? undefined);
+
+const planningSchema = z.object({
+  freezable: z.enum(FREEZABLE_VALUES).optional(),
+  freezeNote: str,
+  kidFriendly: z.enum(KID_FRIENDLY_VALUES).optional(),
+  kidNote: str,
+  protein: z.array(z.enum(PROTEINS)).optional(),
+  method: z.array(z.enum(METHODS)).optional(),
+  batchFriendly: z.boolean().optional(),
+  servingsEstimated: z.boolean().optional(),
+  aiTagged: z
+    .object({
+      model: z.string(),
+      date: z.string(),
+      reviewed: z.boolean(),
+    })
+    .optional(),
+});
+
+const ratingSchema = z.object({
+  status: z.enum(RATING_STATUSES).default("untested"),
+  lastCooked: optionalDate,
+  lastPlanned: optionalDate,
+  notes: str,
+});
+
 const recipes = defineCollection({
   type: "content",
   schema: z.object({
@@ -50,6 +93,8 @@ const recipes = defineCollection({
     images: z.array(recipeImageSchema).default([]),
     createdAt: z.coerce.date(),
     updatedAt: z.coerce.date(),
+    planning: planningSchema.optional(),
+    rating: ratingSchema.optional(),
   }),
 });
 

@@ -1,7 +1,7 @@
 ---
 title: "Koriander-Paste"
 description: "Eine Art asiatische angehauchte Pesto. Perfekter Match für vietnamesische Bún Chay oder  Bahn Mi Sandwiches."
-category: "Condiments And Sauces"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 4

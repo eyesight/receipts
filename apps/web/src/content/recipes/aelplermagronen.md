@@ -1,14 +1,14 @@
 ---
 title: Älplermagronen
 description: Der Schweizer Bergklassiker – Macaroni und Kartoffeln mit Bergkäse und Rahm überbacken, serviert mit karamellisierten Röstzwiebeln und Apfelmus.
-category: Pasta & Kartoffeln
+category: "Hauptgericht"
 tags:
-  - pasta
-  - käse
-  - kartoffeln
-  - alpen
-  - traditional
-  - vegetarisch
+  - "Pasta"
+  - "Käse"
+  - "Kartoffeln"
+  - "Alpen"
+  - "Traditionell"
+  - "Vegetarisch"
   - "ocr"
 servings: 4
 prepTime: 15

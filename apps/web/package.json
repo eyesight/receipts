@@ -22,7 +22,8 @@
     "admin:export": "tsx src/scripts/admin/export-db-recipes.ts",
     "admin:tag-samsung": "tsx src/scripts/admin/tag-samsung-imports.ts",
     "admin:tag-samsung-files": "tsx src/scripts/admin/tag-samsung-files.ts",
-    "admin:tag-ocr-files": "tsx src/scripts/admin/tag-ocr-files.ts"
+    "admin:tag-ocr-files": "tsx src/scripts/admin/tag-ocr-files.ts",
+    "admin:normalize": "tsx src/scripts/admin/normalize-recipes.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",
@@ -50,6 +51,7 @@
     "drizzle-kit": "^0.31.10",
     "tailwindcss": "^3.4.0",
     "tsx": "^4.22.3",
-    "typescript": "^5.4.0"
+    "typescript": "^5.4.0",
+    "yaml": "^2.9.1"
   }
 }

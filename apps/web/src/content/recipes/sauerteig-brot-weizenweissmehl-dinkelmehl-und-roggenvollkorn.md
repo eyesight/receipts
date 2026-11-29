@@ -1,7 +1,7 @@
 ---
 title: "Sauerteig Brot – Weizenweissmehl, Dinkelmehl und Roggenvollkorn"
 description: "Für 1 Brot an ca. 800 g"
-category: "Breads"
+category: "Brot & Gebäck"
 tags:
   - "Samsung Food Import"
 servings: 10

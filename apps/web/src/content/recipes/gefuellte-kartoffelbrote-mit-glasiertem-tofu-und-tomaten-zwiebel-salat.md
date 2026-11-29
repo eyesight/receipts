@@ -7,11 +7,9 @@ tags:
   - "Vegan"
   - "Kartoffeln"
   - "Tofu"
-  - "Hauptgericht"
   - "Gesund"
-  - "Vegane Küche"
   - "Ofengericht"
-  - "Glutenarm möglich"
+  - "Glutenfrei möglich"
   - "Meal Prep"
 servings: 5
 prepTime: 40

@@ -1,7 +1,7 @@
 ---
 title: "Schnittlauch oder Kressebrot"
 description: ""
-category: "Appetizers"
+category: "Brot & Gebäck"
 tags:
   - "Samsung Food Import"
 servings: 4

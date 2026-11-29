@@ -1,9 +1,10 @@
 ---
 title: "Polentaschnitten"
 description: ""
-category: "Desserts"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
+  - "Beilage"
 servings: 4
 prepTime: 15
 cookTime: 15

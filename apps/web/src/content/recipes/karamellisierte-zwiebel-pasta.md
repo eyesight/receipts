@@ -4,14 +4,14 @@ description: "Eine der aromatischsten Pastas, die ich je gegessen habe. Vegane P
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "vegan"
-  - "pasta"
-  - "italienisch"
-  - "zwiebeln"
-  - "karamellisiert"
-  - "schnell"
-  - "einfach"
-  - "pflanzlich"
+  - "Vegan"
+  - "Pasta"
+  - "Italienisch"
+  - "Zwiebeln"
+  - "Karamellisiert"
+  - "Schnell"
+  - "Einfach"
+  - "Pflanzlich"
 servings: 2
 prepTime: 10
 cookTime: 30

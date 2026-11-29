@@ -1,7 +1,7 @@
 ---
 title: "Im ganzen gerösteter Blumenkohl"
 description: ""
-category: "Side Dishes"
+category: "Beilage"
 tags:
   - "Samsung Food Import"
 servings: 2

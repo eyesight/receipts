@@ -1,7 +1,7 @@
 ---
 title: "Safranrisotto mit Zucchini"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

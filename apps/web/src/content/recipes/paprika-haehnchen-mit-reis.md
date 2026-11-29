@@ -6,7 +6,7 @@ tags:
   - "ocr"
   - "Hähnchen"
   - "Reis"
-  - "Kinderrezept"
+  - "Kinderfreundlich"
   - "Schnell"
   - "Cremig"
   - "Paprika"

@@ -1,9 +1,10 @@
 ---
 title: "Panzanella – Italienischer Brotsalat"
 description: ""
-category: "Side Dishes"
+category: "Salat"
 tags:
   - "Samsung Food Import"
+  - "Beilage"
 servings: 2
 prepTime: 15
 cookTime: 15

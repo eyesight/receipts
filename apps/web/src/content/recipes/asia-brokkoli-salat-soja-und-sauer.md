@@ -1,9 +1,10 @@
 ---
 title: "Asia Brokkoli Salat – Soja und Sauer"
 description: ""
-category: "Side Dishes"
+category: "Salat"
 tags:
   - "Samsung Food Import"
+  - "Beilage"
 servings: 2
 prepTime: ~
 cookTime: 20

@@ -5,7 +5,7 @@ category: "Hauptgericht"
 tags:
   - "ocr"
   - "Quiche"
-  - "Highprotein"
+  - "Proteinreich"
   - "Schnell"
   - "Spinat"
   - "Feta"

@@ -1,7 +1,7 @@
 ---
 title: "Vegetarische Suppe – inspiriert von Peruanischer Chupe di Camarones"
 description: ""
-category: "Main Course"
+category: "Suppe & Eintopf"
 tags:
   - "Samsung Food Import"
 servings: 4

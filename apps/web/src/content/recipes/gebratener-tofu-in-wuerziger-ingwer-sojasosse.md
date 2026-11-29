@@ -12,7 +12,6 @@ tags:
   - "Ein-Pfannen-Gericht"
   - "Proteinreich"
   - "Scharf"
-  - "Wochentag"
 prepTime: 35
 cookTime: 20
 difficulty: easy

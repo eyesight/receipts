@@ -1,7 +1,7 @@
 ---
 title: "Fenchel mit Tofu an Zitronensauce"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

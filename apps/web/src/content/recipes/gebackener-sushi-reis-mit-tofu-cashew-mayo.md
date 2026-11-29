@@ -7,7 +7,7 @@ tags:
   - "Vegan"
   - "Japanisch"
   - "Sushi"
-  - "Gebacken"
+  - "Ofengericht"
   - "Tofu"
   - "Asiatisch"
   - "Cashew"

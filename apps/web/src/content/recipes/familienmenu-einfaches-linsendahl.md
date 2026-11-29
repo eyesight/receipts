@@ -1,7 +1,7 @@
 ---
 title: "Familienmenu: Einfaches Linsendahl"
 description: ""
-category: "Appetizers"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

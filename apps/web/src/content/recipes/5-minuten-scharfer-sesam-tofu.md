@@ -12,8 +12,6 @@ tags:
   - "Scharf"
   - "Sesam"
   - "Einfach"
-  - "Mittagessen"
-  - "Abendessen"
 servings: 1
 prepTime: 5
 difficulty: easy

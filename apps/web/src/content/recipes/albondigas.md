@@ -1,7 +1,7 @@
 ---
 title: "Albondigas"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 8

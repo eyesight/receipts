@@ -1,13 +1,13 @@
 ---
 title: "Der einfachste gesunde Frühstückskuchen"
 description: "Ein einfacher und gesunder Frühstückskuchen auf Bananenbasis, geeignet ab 6 Monaten (Zucker weglassen und in fingerförmige Streifen schneiden für jüngere Babys). Kann bis zu 3 Monate eingefroren werden."
-category: "Kuchen & Gebäck"
+category: "Kuchen & Dessert"
 tags:
   - "ocr"
   - "Frühstück"
-  - "Babykost"
+  - "Babyfreundlich"
   - "Gesund"
-  - "Kinderküche"
+  - "Kinderfreundlich"
   - "Bananenkuchen"
   - "Fingerfood"
   - "Einfrierbar"

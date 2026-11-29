@@ -11,8 +11,7 @@ tags:
   - "Eier"
   - "Kartoffeln"
   - "Lauch"
-  - "Hauptgericht"
-  - "Überbacken"
+  - "Ofengericht"
 servings: 4
 prepTime: 30
 cookTime: 30

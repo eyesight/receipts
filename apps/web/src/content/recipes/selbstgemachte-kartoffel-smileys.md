@@ -1,17 +1,18 @@
 ---
 title: "Selbstgemachte Kartoffel Smileys"
 description: "Gekaufte Kartoffel Smileys kennen wir alle – aber wusstest du, dass du sie auch ganz einfach zuhause selber machen kannst? Diese gesunde Version lässt sich wunderbar einfrieren und bei Bedarf aufbacken – perfekt für busy days!"
-category: "Snacks & Beilagen"
+category: "Beilage"
 tags:
   - "ocr"
   - "Kartoffeln"
-  - "Kinderküche"
+  - "Kinderfreundlich"
   - "Vegan"
   - "Meal Prep"
   - "Snack"
   - "Gesund"
   - "Fingerfood"
-  - "Einfrieren"
+  - "Einfrierbar"
+  - "Glutenfrei"
 prepTime: 30
 cookTime: 30
 difficulty: easy

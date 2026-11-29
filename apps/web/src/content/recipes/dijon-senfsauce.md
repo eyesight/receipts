@@ -1,9 +1,10 @@
 ---
 title: "Dijon Senfsauce"
 description: ""
-category: "Condiments And Sauces"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
+  - "Prüfen"
 servings: 4
 prepTime: ~
 cookTime: 40

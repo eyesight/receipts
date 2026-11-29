@@ -1,7 +1,7 @@
 ---
 title: "Risotto mit Rotkabis, Orange und Mascarpone-Safran-Creme"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

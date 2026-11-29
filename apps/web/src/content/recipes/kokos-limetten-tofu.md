@@ -11,9 +11,9 @@ tags:
   - "Tofu"
   - "Kokos"
   - "Curry"
-  - "Abendessen"
-  - "Unter 15 Minuten"
-  - "Reisgerichte"
+  - "Reis"
+  - "Scharf"
+  - "Proteinreich"
 prepTime: 10
 cookTime: 15
 difficulty: easy

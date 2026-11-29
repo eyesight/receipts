@@ -4,14 +4,13 @@ description: "Ein schnelles und leckeres Gericht im Stroganoff-Stil mit Reisnude
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "schnell"
-  - "einfach"
-  - "Familienrezept"
-  - "Nudeln"
+  - "Schnell"
+  - "Einfach"
+  - "Familienküche"
+  - "Pasta"
   - "Hackfleisch"
   - "Stroganoff"
   - "Alltagsküche"
-  - "Blitzrezept"
 servings: 4
 cookTime: 15
 difficulty: easy

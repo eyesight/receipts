@@ -8,10 +8,9 @@ tags:
   - "Wrap"
   - "Vegetarisch"
   - "Gesund"
-  - "Meal-Prep"
+  - "Meal Prep"
   - "Frühstück"
-  - "Mittagessen"
-  - "Lowcarb"
+  - "Low Carb"
   - "Pflanzenpunkte"
   - "Instagram"
 servings: 3

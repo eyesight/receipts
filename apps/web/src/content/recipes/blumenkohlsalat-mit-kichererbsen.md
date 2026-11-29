@@ -1,7 +1,7 @@
 ---
 title: "Blumenkohlsalat mit Kichererbsen"
 description: ""
-category: "Salads"
+category: "Salat"
 tags:
   - "Samsung Food Import"
 servings: 4

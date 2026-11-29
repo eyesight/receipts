@@ -1,7 +1,7 @@
 ---
 title: "Vegetarische Jackfruit «Ribs»"
 description: "Passt super in Tacos"
-category: "Appetizers"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 12

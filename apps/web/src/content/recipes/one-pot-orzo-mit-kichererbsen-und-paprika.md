@@ -4,15 +4,14 @@ description: "Ein schnelles und einfaches Rezept für die nächste Mealprep Sess
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "Mealprep"
+  - "Meal Prep"
   - "One Pot"
   - "Vegan"
   - "Pasta"
   - "Schnell"
   - "Einfach"
-  - "Familienrezept"
+  - "Familienküche"
   - "Orzo"
-  - "Nudeln"
 servings: 4
 prepTime: 10
 cookTime: 20

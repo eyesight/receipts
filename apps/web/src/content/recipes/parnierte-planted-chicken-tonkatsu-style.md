@@ -1,7 +1,7 @@
 ---
 title: "Parnierte Planted Chicken Tonkatsu Style"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

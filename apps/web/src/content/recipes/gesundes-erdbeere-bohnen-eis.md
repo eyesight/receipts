@@ -1,7 +1,7 @@
 ---
 title: "Gesundes Erdbeere-Bohnen-Eis"
 description: "Ein gesundes, zuckerfreies Eis aus weißen Bohnen und Erdbeeren – babyfreundlich, ballaststoffreich und süß ohne Zucker. Mit Bohnen, aber keiner merkt's!"
-category: "Dessert"
+category: "Kuchen & Dessert"
 tags:
   - "ocr"
   - "Babyfreundlich"
@@ -12,7 +12,6 @@ tags:
   - "Erdbeere"
   - "Vegan"
   - "Sommer"
-  - "Dessert"
   - "Ohne raffinierten Zucker"
 prepTime: 15
 cookTime: 480

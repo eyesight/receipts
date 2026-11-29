@@ -1,7 +1,7 @@
 ---
 title: "Auberginen-Risotto mit Tomatenpüree"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

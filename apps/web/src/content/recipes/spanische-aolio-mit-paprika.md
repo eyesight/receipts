@@ -1,7 +1,7 @@
 ---
 title: "Spanische Aolio mit Paprika"
 description: ""
-category: "Appetizers"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 2

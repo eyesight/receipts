@@ -1,7 +1,7 @@
 ---
 title: "Auberginen Curry"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2
