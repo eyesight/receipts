@@ -1,7 +1,7 @@
 ---
 title: "Orange \"Chicken\""
 description: ""
-category: "Snacks"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

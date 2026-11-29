@@ -1,7 +1,7 @@
 ---
 title: "Naan"
 description: ""
-category: "Breads"
+category: "Brot & Gebäck"
 tags:
   - "Samsung Food Import"
 servings: 3

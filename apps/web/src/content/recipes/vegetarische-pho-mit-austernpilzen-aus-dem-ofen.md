@@ -1,7 +1,7 @@
 ---
 title: "Vegetarische Pho mit Austernpilzen aus dem Ofen"
 description: ""
-category: "Dinner"
+category: "Suppe & Eintopf"
 tags:
   - "Samsung Food Import"
 servings: 2

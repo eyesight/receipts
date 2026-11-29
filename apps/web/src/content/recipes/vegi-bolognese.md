@@ -1,7 +1,7 @@
 ---
 title: "Vegi Bolognese"
 description: "Portionenweise einfrieren. (ca. 540 g pro Portion)"
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 6

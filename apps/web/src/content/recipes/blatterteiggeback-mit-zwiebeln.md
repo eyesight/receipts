@@ -1,7 +1,7 @@
 ---
 title: "Blätterteiggebäck mit Zwiebeln"
 description: ""
-category: "Snacks"
+category: "Vorspeise & Snack"
 tags:
   - "Samsung Food Import"
 servings: 4

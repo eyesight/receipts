@@ -4,13 +4,13 @@ description: "Schnelle Kinderrezepte nach der Schule/Kita - Teil 5. Knusprige Wr
 category: "Hauptgericht"
 tags:
   - "Schnell"
-  - "Kinder"
+  - "Kinderfreundlich"
   - "Mexikanisch"
   - "Hackfleisch"
   - "Käse"
   - "Taco"
   - "Wrap"
-  - "Nach der Schule"
+  - "Brotbox"
   - "Einfach"
   - "ocr"
 prepTime: 10

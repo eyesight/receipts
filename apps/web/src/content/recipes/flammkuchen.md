@@ -1,7 +1,7 @@
 ---
 title: "Flammkuchen"
 description: ""
-category: "Appetizers"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 6

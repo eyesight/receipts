@@ -1,7 +1,7 @@
 ---
 title: "Tomatensauce mit geröstetem Tomaten und Peperoni"
 description: ""
-category: "Condiments And Sauces"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 8

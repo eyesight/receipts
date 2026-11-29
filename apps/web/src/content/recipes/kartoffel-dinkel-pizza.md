@@ -9,9 +9,9 @@ tags:
   - "Pizza"
   - "Dinkel"
   - "Vollkorn"
-  - "Kartoffel"
+  - "Kartoffeln"
   - "Familienküche"
-  - "Beikost"
+  - "Babyfreundlich"
 cookTime: 28
 difficulty: medium
 ingredients:

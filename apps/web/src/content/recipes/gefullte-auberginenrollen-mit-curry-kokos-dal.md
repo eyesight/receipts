@@ -1,7 +1,7 @@
 ---
 title: "Gefüllte Auberginenrollen mit Curry-Kokos-Dal"
 description: ""
-category: "Appetizers"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 4

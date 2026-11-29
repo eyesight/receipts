@@ -1,9 +1,10 @@
 ---
 title: "Bulgursalat"
 description: ""
-category: "Side Dishes"
+category: "Salat"
 tags:
   - "Samsung Food Import"
+  - "Beilage"
 servings: 2
 prepTime: 10
 cookTime: 10

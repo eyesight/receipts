@@ -4,15 +4,15 @@ description: "Der virale Rotkohl-Trend! Geschmacklich überraschend rund, cremig
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "vegan"
-  - "viral"
+  - "Vegan"
+  - "Viral"
   - "Rotkohl"
   - "Pasta"
-  - "cremig"
-  - "familienfreundlich"
+  - "Cremig"
+  - "Familienküche"
   - "Vollkorn"
-  - "glutenfrei möglich"
-  - "einfrierbar"
+  - "Glutenfrei möglich"
+  - "Einfrierbar"
 prepTime: 10
 cookTime: 25
 difficulty: easy

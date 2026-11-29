@@ -5,11 +5,11 @@ category: "Brot & Gebäck"
 tags:
   - "Gemüseverstecker"
   - "Familienküche"
-  - "hefefrei"
+  - "Hefefrei"
   - "Pfannenbrot"
-  - "Kindergericht"
+  - "Kinderfreundlich"
   - "Vegetarisch"
-  - "schnelles Brot"
+  - "Schnelles Brot"
   - "ocr"
 servings: 4
 prepTime: 15

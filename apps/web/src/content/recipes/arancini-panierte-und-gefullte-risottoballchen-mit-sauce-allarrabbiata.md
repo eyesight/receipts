@@ -1,7 +1,7 @@
 ---
 title: "Arancini (panierte und gefüllte Risottobällchen) mit Sauce all’arrabbiata"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

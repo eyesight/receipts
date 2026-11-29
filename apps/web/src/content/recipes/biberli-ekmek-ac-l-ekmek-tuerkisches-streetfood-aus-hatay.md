@@ -7,11 +7,10 @@ tags:
   - "Türkisch"
   - "Streetfood"
   - "Vegan"
-  - "Brot"
-  - "Fladen"
+  - "Fladenbrot"
   - "Hatay"
   - "Orientalisch"
-  - "Pikant"
+  - "Würzig"
 servings: 2
 prepTime: 100
 cookTime: 10

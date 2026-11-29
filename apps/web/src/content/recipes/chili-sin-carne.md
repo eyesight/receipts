@@ -1,7 +1,7 @@
 ---
 title: "Chili Sin Carne"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 4

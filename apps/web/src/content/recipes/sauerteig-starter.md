@@ -1,7 +1,7 @@
 ---
 title: "Sauerteig Starter"
 description: ""
-category: "Desserts"
+category: "Backen"
 tags:
   - "Samsung Food Import"
 servings: 4

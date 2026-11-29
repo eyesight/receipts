@@ -1,7 +1,7 @@
 ---
 title: "Hörnli und Gehacktes mit Apfelmus"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

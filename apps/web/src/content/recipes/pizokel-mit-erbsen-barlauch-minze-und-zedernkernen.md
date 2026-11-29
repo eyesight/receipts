@@ -1,7 +1,7 @@
 ---
 title: "Pizokel mit Erbsen, Bärlauch, Minze und Zedernkernen"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 1

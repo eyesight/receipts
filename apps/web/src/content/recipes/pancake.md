@@ -1,7 +1,7 @@
 ---
 title: "Pancake"
 description: ""
-category: "Desserts"
+category: "Frühstück"
 tags:
   - "Samsung Food Import"
 servings: 4

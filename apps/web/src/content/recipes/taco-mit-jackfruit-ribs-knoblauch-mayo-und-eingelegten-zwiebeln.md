@@ -1,7 +1,7 @@
 ---
 title: "Taco mit Jackfruit Ribs, Knoblauch-Mayo und eingelegten Zwiebeln"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

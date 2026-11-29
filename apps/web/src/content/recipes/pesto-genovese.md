@@ -1,7 +1,7 @@
 ---
 title: "Pesto Genovese"
 description: ""
-category: "Condiments And Sauces"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 4

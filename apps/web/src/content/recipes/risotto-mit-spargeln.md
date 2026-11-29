@@ -1,7 +1,7 @@
 ---
 title: "Risotto mit Spargeln"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

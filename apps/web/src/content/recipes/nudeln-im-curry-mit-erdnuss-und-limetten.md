@@ -1,7 +1,7 @@
 ---
 title: "Nudeln im Curry mit Erdnuss und Limetten"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 4

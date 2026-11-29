@@ -5,14 +5,15 @@ category: "Hauptgericht"
 tags:
   - "Vegan"
   - "Italienisch"
-  - "pasta"
+  - "Pasta"
   - "Schnell"
-  - "cremig"
+  - "Cremig"
   - "Tomaten"
   - "Knoblauch"
-  - "Hauptgericht"
-  - "unter 30 Minuten"
   - "ocr"
+  - "Einfach"
+  - "Tomatensauce"
+  - "Pflanzlich"
 servings: 2
 prepTime: 5
 cookTime: 20

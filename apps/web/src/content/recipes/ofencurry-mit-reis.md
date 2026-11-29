@@ -8,7 +8,7 @@ tags:
   - "Vegetarisch"
   - "Ofengericht"
   - "Reis"
-  - "Kokosmilch"
+  - "Kokos"
   - "Einfach"
   - "Indisch"
   - "Gemüse"

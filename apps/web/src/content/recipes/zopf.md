@@ -3,11 +3,10 @@ title: Zopf
 description: Das klassische Schweizer Sonntagsbrot – ein goldgelb geflochtener Hefeteig, der mit Butter und frischer Milch besonders zart wird.
 category: Brot & Gebäck
 tags:
-  - brot
-  - backen
-  - sonntagsbrot
-  - hefe
-  - traditional
+  - "Backen"
+  - "Sonntagsbrot"
+  - "Hefe"
+  - "Traditionell"
   - "ocr"
 servings: 8
 prepTime: 30

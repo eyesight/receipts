@@ -1,7 +1,7 @@
 ---
 title: "Spaghettoni mit geröstetem Blumenkohl"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

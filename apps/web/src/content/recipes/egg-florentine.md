@@ -1,7 +1,7 @@
 ---
 title: "Egg Florentine"
 description: ""
-category: "Breakfast"
+category: "Frühstück"
 tags:
   - "Samsung Food Import"
 servings: 2

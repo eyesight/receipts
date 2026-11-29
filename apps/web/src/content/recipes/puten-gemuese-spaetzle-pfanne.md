@@ -4,12 +4,12 @@ description: "Schnelles Kinderrezept nach der Schule/Kita. Eine herzhafte Pfanne
 category: "Hauptgericht"
 tags:
   - "Schnell"
-  - "Kinderrezept"
+  - "Kinderfreundlich"
   - "Pfannengericht"
   - "Pute"
   - "Spätzle"
   - "Familienküche"
-  - "Nach der Schule"
+  - "Brotbox"
   - "ocr"
 prepTime: 15
 cookTime: 35

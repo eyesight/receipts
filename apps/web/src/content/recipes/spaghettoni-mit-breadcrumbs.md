@@ -1,7 +1,7 @@
 ---
 title: "Spaghettoni mit Breadcrumbs"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

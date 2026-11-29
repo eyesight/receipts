@@ -4,13 +4,13 @@ description: "So gute weiße Bohnen hast du noch nie gegessen! Alle Zutaten einf
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "vegetarisch"
+  - "Vegetarisch"
   - "Ofengericht"
   - "Hülsenfrüchte"
-  - "schnell"
-  - "einfach"
+  - "Schnell"
+  - "Einfach"
   - "Reis"
-  - "italienisch inspiriert"
+  - "Italienisch"
 prepTime: 10
 cookTime: 35
 difficulty: easy

@@ -8,7 +8,6 @@ tags:
   - "Ofengericht"
   - "Kartoffeln"
   - "Comfort Food"
-  - "Hauptgericht"
   - "Deutsch"
 servings: 4
 prepTime: 10

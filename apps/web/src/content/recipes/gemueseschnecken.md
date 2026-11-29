@@ -1,15 +1,13 @@
 ---
 title: "Gemüseschnecken"
 description: "Schnelle Kinderrezepte nach der Schule/Kita. Gesunde Gemüseschnecken aus Brokkoli und Karotten – einfach, lecker und perfekt für Kinder."
-category: "Snacks & Fingerfood"
+category: "Vorspeise & Snack"
 tags:
-  - "Kinderrezept"
+  - "Kinderfreundlich"
   - "Gemüse"
   - "Schnell"
   - "Vegetarisch"
-  - "Fingerfood"
-  - "Snack"
-  - "Schulsnack"
+  - "Brotbox"
   - "Gesund"
   - "ocr"
 servings: 11

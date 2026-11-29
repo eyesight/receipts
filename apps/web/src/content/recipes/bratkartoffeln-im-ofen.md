@@ -1,7 +1,7 @@
 ---
 title: "Bratkartoffeln im Ofen"
 description: ""
-category: "Appetizers"
+category: "Beilage"
 tags:
   - "Samsung Food Import"
 servings: 2

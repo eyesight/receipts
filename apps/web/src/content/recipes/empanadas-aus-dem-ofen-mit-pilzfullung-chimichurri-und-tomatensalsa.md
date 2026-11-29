@@ -4,7 +4,7 @@ description: |
   Basisrezept von "My Name is Andong" auf Youtube, insbesondere für den Teig. Ich habe mittlerweile die Zuckermenge etwas reduziert und mich bei der Füllung von Empanadas inspirieren lassen, die ich in einem Pop-Up in Bern bekommen habe.
   
   Dank dem Agar Agar verdickt/gelatiert die Füllung, damit kann die Füllung in fester Form in die Teigtaschen abgefüllt werden. Beim backen verflüssigt sich die Füllung wieder, somit wird das Ganze schön saftig.
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 10

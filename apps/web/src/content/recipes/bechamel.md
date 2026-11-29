@@ -1,7 +1,7 @@
 ---
 title: "Bechamel"
 description: "Für 1 grosse Lasagne"
-category: "Condiments And Sauces"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 2

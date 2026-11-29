@@ -7,12 +7,11 @@ tags:
   - "Vegetarisch"
   - "Vegan"
   - "Naher Osten"
-  - "Meal-Prep"
+  - "Meal Prep"
   - "Schnell"
   - "Shawarma"
   - "Bowl"
   - "Gesund"
-  - "Mittagessen"
 prepTime: 15
 cookTime: 25
 difficulty: easy

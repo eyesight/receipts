@@ -1,7 +1,7 @@
 ---
 title: "Nährstoffreiches Twix Eis"
 description: "Ein gesundes, nährstoffreiches Twix Eis mit Karamellschicht und Schokolade. Cremig, proteinreich und mit versteckten Zutaten – Kinder werden es bestimmt nicht rausschmecken."
-category: "Dessert"
+category: "Kuchen & Dessert"
 tags:
   - "ocr"
   - "Eis"
@@ -12,7 +12,7 @@ tags:
   - "Zuckerfrei"
   - "Snack"
   - "Sommer"
-  - "Cashews"
+  - "Cashew"
   - "Karamell"
 prepTime: 20
 cookTime: 10

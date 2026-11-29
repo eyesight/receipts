@@ -1,7 +1,7 @@
 ---
 title: "Bananenkuchen mit Kokos, Zitronenglasur und Frischkäse-Frosting"
 description: "Saftiger Bananenkuchen mit Kokosraspeln und Zitrone, verfeinert mit einem Zitronenglasur-Guss und cremigem Frischkäse-Frosting."
-category: "Kuchen & Gebäck"
+category: "Kuchen & Dessert"
 tags:
   - "ocr"
   - "Bananenkuchen"

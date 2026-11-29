@@ -1,7 +1,7 @@
 ---
 title: "Zitronen Fenchel Erbsen Pasta"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 4

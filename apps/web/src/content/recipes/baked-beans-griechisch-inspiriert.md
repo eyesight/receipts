@@ -1,7 +1,7 @@
 ---
 title: "Baked Beans (Griechisch inspiriert)"
 description: ""
-category: "Side Dishes"
+category: "Beilage"
 tags:
   - "Samsung Food Import"
 servings: 6

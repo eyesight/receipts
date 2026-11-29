@@ -1,7 +1,7 @@
 ---
 title: "Ramen Tofu (by Vegantanmen)"
 description: ""
-category: "Snacks"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 4

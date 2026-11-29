@@ -4,15 +4,15 @@ description: "Eine cremige und herzhafte Hähnchen-Kartoffel-Pfanne mit Kochsahn
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "Kartoffel"
+  - "Kartoffeln"
   - "Hähnchen"
   - "Pfannengericht"
   - "Cremig"
-  - "Backofen"
+  - "Ofengericht"
   - "Familienküche"
   - "Deutsch"
   - "Einfach"
-  - "Alltagsgericht"
+  - "Alltagsküche"
 servings: 4
 prepTime: 15
 cookTime: 40

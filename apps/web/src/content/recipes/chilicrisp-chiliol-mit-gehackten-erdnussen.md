@@ -1,7 +1,7 @@
 ---
 title: "Chilicrisp – Chiliöl mit gehackten Erdnüssen"
 description: ""
-category: "Condiments And Sauces"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 2

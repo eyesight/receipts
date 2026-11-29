@@ -1,14 +1,13 @@
 ---
 title: "Vegane \"Thunfisch\" Knusprige Reishappen"
 description: "Ein veganer Twist auf den Nobu-inspirierten Trend: Marinierte Wassermelone als Thunfisch-Ersatz auf knusprigen Reisblöcken, garniert mit Avocado, scharfer Mayo und Sesam."
-category: "Vorspeise"
+category: "Vorspeise & Snack"
 tags:
   - "ocr"
   - "Vegan"
   - "Japanisch"
   - "Fusion"
-  - "Sushi-inspiriert"
-  - "Fingerfood"
+  - "Sushi"
   - "Wassermelone"
   - "Reis"
   - "Scharf"

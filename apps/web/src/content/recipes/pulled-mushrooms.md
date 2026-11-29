@@ -1,7 +1,7 @@
 ---
 title: "Pulled Mushrooms"
 description: ""
-category: "Appetizers"
+category: "Vorspeise & Snack"
 tags:
   - "Samsung Food Import"
 servings: 2

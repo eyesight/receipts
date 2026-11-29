@@ -1,7 +1,7 @@
 ---
 title: "Sauerteig-Cracker"
 description: ""
-category: "Snacks"
+category: "Vorspeise & Snack"
 tags:
   - "Samsung Food Import"
 servings: 2

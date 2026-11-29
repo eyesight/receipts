@@ -8,7 +8,6 @@ tags:
   - "Vegetarisch"
   - "Pasta"
   - "Schnell"
-  - "Feierabendküche"
   - "Auflauf"
   - "Italienisch"
 servings: 4

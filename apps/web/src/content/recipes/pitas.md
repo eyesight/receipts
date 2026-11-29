@@ -1,7 +1,7 @@
 ---
 title: "Pitas"
 description: ""
-category: "Breads"
+category: "Brot & Gebäck"
 tags:
   - "Samsung Food Import"
 servings: 2

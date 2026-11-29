@@ -1,9 +1,10 @@
 ---
 title: "\"Papayasalat\" mit Kohlrabi anstatt Papaya"
 description: ""
-category: "Soups And Stews"
+category: "Salat"
 tags:
   - "Samsung Food Import"
+  - "Als Hauptgericht"
 servings: 2
 prepTime: 10
 cookTime: 10
