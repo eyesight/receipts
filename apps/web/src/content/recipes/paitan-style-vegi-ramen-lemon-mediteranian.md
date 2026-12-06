@@ -1,7 +1,7 @@
 ---
 title: "Paitan Style Vegi Ramen – Lemon Mediteranian"
 description: ""
-category: "Dinner"
+category: "Suppe & Eintopf"
 tags:
   - "Samsung Food Import"
 servings: 3

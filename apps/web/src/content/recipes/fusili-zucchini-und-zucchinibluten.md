@@ -1,7 +1,7 @@
 ---
 title: "Fusili Zucchini und Zucchiniblüten"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

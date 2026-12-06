@@ -1,7 +1,7 @@
 ---
 title: "Spätzli mit Tomaten"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 4

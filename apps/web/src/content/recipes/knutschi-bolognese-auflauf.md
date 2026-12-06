@@ -4,11 +4,11 @@ description: "Ein kinderfreundlicher Bolognese-Auflauf mit Klößen und Mozzarel
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "Kinderrezept"
+  - "Kinderfreundlich"
   - "Auflauf"
   - "Bolognese"
   - "Klöße"
-  - "Familienessen"
+  - "Familienküche"
   - "Deutsch"
   - "Hackfleisch"
   - "Pasta"

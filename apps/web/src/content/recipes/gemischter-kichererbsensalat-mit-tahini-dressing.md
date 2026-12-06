@@ -1,7 +1,7 @@
 ---
 title: "Gemischter Kichererbsensalat mit Tahini-Dressing"
 description: ""
-category: "Salads"
+category: "Salat"
 tags:
   - "Samsung Food Import"
 servings: 2

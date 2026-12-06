@@ -1,7 +1,7 @@
 ---
 title: "Risotto mit Lauch und Fenchel"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 6

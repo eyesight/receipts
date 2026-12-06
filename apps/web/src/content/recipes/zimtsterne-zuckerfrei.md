@@ -1,20 +1,20 @@
 ---
 title: "Zimtsterne (zuckerfrei)"
 description: "Gesunde Zimtsterne ohne Industriezucker – perfekt fürs Frühstück oder die Brotbox. Mit natürlicher Süße aus Datteln, Proteinen und gesunden Fetten aus Nüssen. Ideal für Kinder und Eltern."
-category: "Gebäck"
+category: "Kuchen & Dessert"
 tags:
   - "ocr"
   - "Weihnachten"
   - "Plätzchen"
-  - "zuckerfrei"
-  - "glutenfrei"
-  - "gesund"
-  - "nussbasis"
-  - "Kinder"
+  - "Zuckerfrei"
+  - "Glutenfrei"
+  - "Gesund"
+  - "Nussbasis"
+  - "Kinderfreundlich"
   - "Frühstück"
   - "Brotbox"
   - "Advent"
-  - "ohne Industriezucker"
+  - "Ohne raffinierten Zucker"
 prepTime: 40
 cookTime: 12
 difficulty: easy

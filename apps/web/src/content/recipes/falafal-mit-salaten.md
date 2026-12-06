@@ -1,7 +1,7 @@
 ---
 title: "Falafal mit Salaten"
 description: ""
-category: "Appetizers"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 10

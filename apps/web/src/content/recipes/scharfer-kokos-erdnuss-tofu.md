@@ -9,7 +9,7 @@ tags:
   - "Asiatisch"
   - "Scharf"
   - "Tofu"
-  - "Kokosmilch"
+  - "Kokos"
   - "Schnell"
   - "Erdnuss"
   - "Curry"

@@ -1,7 +1,7 @@
 ---
 title: "Focaccia"
 description: ""
-category: "Snacks"
+category: "Brot & Gebäck"
 tags:
   - "Samsung Food Import"
 servings: 8

@@ -1,7 +1,7 @@
 ---
 title: "Rahmwirsing mit Pasta oder Gnocchi"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

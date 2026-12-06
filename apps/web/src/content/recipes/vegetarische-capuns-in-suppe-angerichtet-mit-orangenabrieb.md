@@ -1,7 +1,7 @@
 ---
 title: "Vegetarische Capuns, in Suppe angerichtet, mit Orangenabrieb"
 description: ""
-category: "Soups And Stews"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

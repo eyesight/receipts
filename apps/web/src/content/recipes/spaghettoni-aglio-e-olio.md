@@ -1,7 +1,7 @@
 ---
 title: "Spaghettoni Aglio e Olio"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 1

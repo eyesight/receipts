@@ -6,7 +6,7 @@ tags:
   - "ocr"
   - "Vegan"
   - "Asiatisch"
-  - "Nudeln"
+  - "Pasta"
   - "Tofu"
   - "Erdnuss"
   - "Schnell"

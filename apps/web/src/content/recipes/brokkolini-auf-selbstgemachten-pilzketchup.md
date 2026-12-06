@@ -1,7 +1,7 @@
 ---
 title: "Brokkolini auf selbstgemachten Pilzketchup"
 description: ""
-category: "Condiments And Sauces"
+category: "Vorspeise & Snack"
 tags:
   - "Samsung Food Import"
 servings: 4

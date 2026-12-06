@@ -10,7 +10,7 @@ tags:
   - "Italienisch"
   - "Einfach"
   - "Schnell"
-  - "Pflanzenbasiert"
+  - "Pflanzlich"
   - "Bolognese"
 servings: 2
 prepTime: 15

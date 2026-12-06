@@ -1,7 +1,7 @@
 ---
 title: "Patatas Bravas"
 description: ""
-category: "Dinner"
+category: "Beilage"
 tags:
   - "Samsung Food Import"
 servings: 4

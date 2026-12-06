@@ -1,7 +1,7 @@
 ---
 title: "Pilzsauce mit Apfelstücken"
 description: ""
-category: "Side Dishes"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 2

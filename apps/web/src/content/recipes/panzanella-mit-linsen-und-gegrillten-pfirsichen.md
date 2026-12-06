@@ -1,9 +1,10 @@
 ---
 title: "Panzanella mit Linsen und gegrillten Pfirsichen"
 description: ""
-category: "Dinner"
+category: "Salat"
 tags:
   - "Samsung Food Import"
+  - "Als Hauptgericht"
 servings: 2
 prepTime: ~
 cookTime: 15

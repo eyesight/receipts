@@ -1,7 +1,7 @@
 ---
 title: "Steinpilzcreme mit getrockneten Steinpilzen"
 description: ""
-category: "Appetizers"
+category: "Sauce & Dip"
 tags:
   - "Samsung Food Import"
 servings: 2

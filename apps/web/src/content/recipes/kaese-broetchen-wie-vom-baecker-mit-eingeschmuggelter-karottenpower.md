@@ -8,7 +8,7 @@ tags:
   - "Gemüseverstecker"
   - "Brötchen"
   - "Hefeteig"
-  - "Kinderrezept"
+  - "Kinderfreundlich"
   - "Vegetarisch"
   - "Backen"
 servings: 10

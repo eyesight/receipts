@@ -1,7 +1,7 @@
 ---
 title: "Knoblauch Blumenkohlsuppe"
 description: ""
-category: "Soups And Stews"
+category: "Suppe & Eintopf"
 tags:
   - "Samsung Food Import"
 servings: 2

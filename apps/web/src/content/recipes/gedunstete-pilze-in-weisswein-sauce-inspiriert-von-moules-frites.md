@@ -1,7 +1,7 @@
 ---
 title: "Gedünstete Pilze in Weisswein-Sauce – inspiriert von \"Moules-Frites\""
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

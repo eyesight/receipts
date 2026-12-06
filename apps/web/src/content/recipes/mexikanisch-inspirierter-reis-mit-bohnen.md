@@ -1,7 +1,7 @@
 ---
 title: "Mexikanisch inspirierter Reis mit Bohnen"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 6

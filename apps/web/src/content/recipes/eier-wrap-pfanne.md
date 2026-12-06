@@ -1,15 +1,14 @@
 ---
 title: "Eier-Wrap-Pfanne"
 description: "Eines der einfachsten und leckersten Mittagessen. Es dauert nur wenige Minuten und man hat das befriedigendste und köstlichste Mittagessen!"
-category: "Mittagessen"
+category: "Hauptgericht"
 tags:
   - "ocr"
   - "Schnell"
   - "Einfach"
-  - "Mittagessen"
   - "Eier"
   - "Gesund"
-  - "Low-Carb"
+  - "Low Carb"
   - "Wrap"
   - "Avocado"
 servings: 1

@@ -8,13 +8,12 @@ tags:
   - "Vegan"
   - "Curry"
   - "Asiatisch"
-  - "Einpfannengericht"
+  - "Ein-Pfannen-Gericht"
   - "Tofu"
   - "Mango"
   - "Kokos"
   - "Scharf"
   - "Schnell"
-  - "Abendessen"
 prepTime: 20
 cookTime: 25
 difficulty: easy

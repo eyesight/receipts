@@ -1,7 +1,7 @@
 ---
 title: "Vegetarische Chorizo mit Sojahack"
 description: ""
-category: "Appetizers"
+category: "Vorspeise & Snack"
 tags:
   - "Samsung Food Import"
 servings: 4

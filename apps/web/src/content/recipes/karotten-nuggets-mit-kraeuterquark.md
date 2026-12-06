@@ -4,12 +4,12 @@ description: "Gesunde Karotten-Nuggets aus einfachen Zutaten, die im Backofen, A
 category: "Hauptgericht"
 tags:
   - "ocr"
-  - "Kinderrezepte"
-  - "BLW"
+  - "Kinderfreundlich"
+  - "Babyfreundlich"
   - "Gemüse"
   - "Gesund"
   - "Schnell"
-  - "Familienrezepte"
+  - "Familienküche"
   - "Fingerfood"
   - "Vegetarisch"
 prepTime: 15

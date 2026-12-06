@@ -1,7 +1,7 @@
 ---
 title: "\"Clear Style\" Ramen – Mediterranean Lemon"
 description: ""
-category: "Appetizers"
+category: "Suppe & Eintopf"
 tags:
   - "Samsung Food Import"
 servings: 3

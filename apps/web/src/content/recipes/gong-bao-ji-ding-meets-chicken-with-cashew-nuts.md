@@ -1,7 +1,7 @@
 ---
 title: "Gong Bao Ji Ding meets Chicken with Cashew Nuts"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

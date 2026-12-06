@@ -1,7 +1,7 @@
 ---
 title: "Pilzlasagne – optional mit Spinat"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 6

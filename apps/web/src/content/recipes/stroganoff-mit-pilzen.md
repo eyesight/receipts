@@ -1,7 +1,7 @@
 ---
 title: "Stroganoff mit Pilzen"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

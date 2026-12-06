@@ -10,7 +10,7 @@ tags:
   - "Schnell"
   - "Einfach"
   - "Curry"
-  - "Indisch inspiriert"
+  - "Indisch"
   - "ocr"
 servings: 4
 prepTime: 10

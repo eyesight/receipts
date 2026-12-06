@@ -1,7 +1,7 @@
 ---
 title: "Vegetarische Reisnudelbowl (Bun)"
 description: ""
-category: "Dinner"
+category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
 servings: 2

@@ -1,7 +1,7 @@
 ---
 title: "Gurken Salat Chinesisch"
 description: ""
-category: "Salads"
+category: "Salat"
 tags:
   - "Samsung Food Import"
 servings: 4

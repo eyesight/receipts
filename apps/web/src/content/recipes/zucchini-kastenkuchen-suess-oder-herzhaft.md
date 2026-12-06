@@ -1,7 +1,7 @@
 ---
 title: "Zucchini-Kastenkuchen – süß oder herzhaft"
 description: "Ein vielseitiger Zucchini-Kastenkuchen, der deinen Gemüsestress löst. Wahlweise als süße oder herzhafte Variante zubereitet. Optional mit Kakaopulver bestreuen für einen Marmorkuchen-Effekt."
-category: "Kuchen & Gebäck"
+category: "Kuchen & Dessert"
 tags:
   - "ocr"
   - "Gemüsekuchen"
@@ -9,10 +9,10 @@ tags:
   - "Kastenkuchen"
   - "Familienküche"
   - "Gemüseverstecker"
-  - "gesund"
-  - "vegetarisch"
-  - "süß"
-  - "herzhaft"
+  - "Gesund"
+  - "Vegetarisch"
+  - "Süß"
+  - "Herzhaft"
   - "Backen"
 prepTime: 15
 cookTime: 45

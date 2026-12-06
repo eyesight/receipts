@@ -1,7 +1,7 @@
 ---
 title: "In Miso geschmorte weisse Spargeln"
 description: "Rezept von noahnachofen_ auf Instagram"
-category: "Snacks"
+category: "Vorspeise & Snack"
 tags:
   - "Samsung Food Import"
 servings: 1

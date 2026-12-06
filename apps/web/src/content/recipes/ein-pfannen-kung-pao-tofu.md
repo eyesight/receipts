@@ -13,7 +13,6 @@ tags:
   - "Proteinreich"
   - "Chinesisch"
   - "Kung Pao"
-  - "Abendessen"
 prepTime: 35
 cookTime: 20
 difficulty: easy

@@ -1,7 +1,7 @@
 ---
 title: "Veganer Lachsersatz"
 description: ""
-category: "Condiments And Sauces"
+category: "Beilage"
 tags:
   - "Samsung Food Import"
 servings: 4

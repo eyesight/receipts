@@ -1,16 +1,14 @@
 ---
 title: "Brokkoli Käse Häppchen"
 description: "Leckere Brokkoli-Mozzarella-Bällchen – was Kinder sich wünschen. Knusprig gebacken und warm serviert, perfekt als Snack oder Beilage."
-category: "Snack"
+category: "Vorspeise & Snack"
 tags:
   - "ocr"
   - "Brokkoli"
   - "Käse"
-  - "Kinderrezept"
-  - "Snack"
-  - "Fingerfood"
+  - "Kinderfreundlich"
   - "Vegetarisch"
-  - "Gebacken"
+  - "Ofengericht"
   - "Familienküche"
 servings: 12
 prepTime: 15

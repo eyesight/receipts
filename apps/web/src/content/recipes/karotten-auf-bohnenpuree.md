@@ -1,7 +1,7 @@
 ---
 title: "Karotten auf Bohnenpüree"
 description: ""
-category: "Side Dishes"
+category: "Beilage"
 tags:
   - "Samsung Food Import"
 servings: 2
