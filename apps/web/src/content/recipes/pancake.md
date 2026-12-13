@@ -14,19 +14,19 @@ ingredients:
     unit: "g"
     name: "Weissmehl"
     note: "125 g Weissmehl"
-  - amount: 1
-    unit: "Esslöffel"
+  - amount: 0.5
+    unit: "EL"
     name: "Zucker"
     note: "1/2 Esslöffel Zucker"
-  - amount: 1
-    unit: ~
-    name: "1/2 Teelöffel Backpulver"
+  - amount: 1.5
+    unit: "TL"
+    name: "Backpulver"
     note: "1 1/2 Teelöffel Backpulver"
   - amount: 1
     unit: ~
     name: "Ei"
     note: "1 Ei"
-  - amount: 1
+  - amount: 0.5
     unit: "Prise"
     name: "Salz"
     note: "1/2 Prise Salz"

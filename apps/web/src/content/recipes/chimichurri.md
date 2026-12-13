@@ -10,29 +10,29 @@ cookTime: 5
 difficulty: ~
 image: "/images/recipes/107fd86faf4999041dabdccbc2339adc1aa.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "– 1 Bündel Petersilie, sehr fein gehakt"
+  - amount: 1
+    unit: "Bund"
+    name: "Petersilie, sehr fein gehakt"
     note: "– 1 Bündel Petersilie, sehr fein gehakt"
-  - amount: ~
+  - amount: 60
+    unit: "ml"
+    name: "Olivenöl"
+    note: "ca., – ca. 60 ml (Oliven)öl"
+  - amount: 20
+    unit: "ml"
+    name: "Rotweinessig oder Weissweinessig"
+    note: "ca."
+  - amount: 3
     unit: ~
-    name: "– ca. 60 ml Olivenöl"
-    note: "– ca. 60 ml (Oliven)öl"
-  - amount: ~
-    unit: ~
-    name: "– ca. 20 ml Rotweinessig oder Weissweinessig"
-    note: "– ca. 20 ml Rotweinessig oder Weissweinessig"
-  - amount: ~
-    unit: ~
-    name: "– 3 Knoblauchzehen, sehr fein gehakt"
+    name: "Knoblauchzehen, sehr fein gehakt"
     note: "– 3 Knoblauchzehen, sehr fein gehakt"
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Oregano"
+  - amount: 1
+    unit: "TL"
+    name: "Oregano"
     note: "– 1 Teelöffel Oregano"
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Chilliflocken"
+  - amount: 1
+    unit: "TL"
+    name: "Chilliflocken"
     note: "– 1 Teelöffel Chilliflocken"
   - amount: 1
     unit: "Prise"
@@ -42,13 +42,13 @@ ingredients:
     unit: "Prise"
     name: "Pfeffer"
     note: "1 Prise Pfeffer"
-  - amount: ~
+  - amount: 1
     unit: ~
-    name: "– 1 Rote Zwiebel , fein gehackt"
+    name: "Rote Zwiebel , fein gehackt"
     note: "– 1 Rote Zwiebel , fein gehackt"
   - amount: ~
     unit: ~
-    name: "– frische Chilis, fein gehackt"
+    name: "frische Chilis, fein gehackt"
     note: "– frische Chilis, fein gehackt"
   - amount: ~
     unit: ~

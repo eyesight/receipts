@@ -19,7 +19,7 @@ ingredients:
     name: "Wasser"
     note: "1.5 l Wasser"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
   - amount: 50

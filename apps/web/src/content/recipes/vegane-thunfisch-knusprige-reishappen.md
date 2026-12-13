@@ -17,10 +17,10 @@ prepTime: 30
 cookTime: 20
 difficulty: medium
 ingredients:
-  - amount: "2"
-    unit: "Tassen"
+  - amount: 500
+    unit: "g"
     name: "Wassermelone"
-    note: "in Spalten oder Würfel geschnitten"
+    note: "2 Tassen, in Spalten oder Würfel geschnitten"
     group: "Wassermelonen-Marinade"
   - amount: "4"
     unit: "EL"
@@ -38,10 +38,10 @@ ingredients:
     unit: "EL"
     name: "Sesamsamen, geröstet"
     group: "Wassermelonen-Marinade"
-  - amount: "2"
-    unit: "Tassen"
+  - amount: 500
+    unit: "g"
     name: "Klebreis (Sushi-Reis oder Jasminreis)"
-    note: "1,5 bis 2 Tassen"
+    note: "2 Tassen, 1,5 bis 2 Tassen"
     group: "Knuspriger Reis"
   - amount: "2"
     unit: "EL"

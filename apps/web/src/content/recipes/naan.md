@@ -14,8 +14,8 @@ ingredients:
     unit: "g"
     name: "Wasser"
     note: "60 g Wasser"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Honig"
     note: "1/2 Teelöffel Honig"
   - amount: 3
@@ -30,8 +30,8 @@ ingredients:
     unit: "g"
     name: "Mehl"
     note: "140 g Mehl"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Salz"
     note: "1/2 Teelöffel Salz"
 steps:

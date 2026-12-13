@@ -27,11 +27,11 @@ ingredients:
     name: "Teelöffel Zwiebelpulver"
     note: "10 g Teelöffel Zwiebelpulver"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Pfeffer"
     note: "1 Teelöffel Pfeffer"
   - amount: 5
@@ -39,7 +39,7 @@ ingredients:
     name: "Knoblauchpulver"
     note: "5 g Knoblauchpulver"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver"
     note: "1 Teelöffel Paprikapulver"
   - amount: 100
@@ -67,11 +67,11 @@ ingredients:
     name: "Sojasauce"
     note: "5 g Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Senf"
     note: "1 Teelöffel Senf"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Misopaste"
     note: "0.5 Teelöffel Misopaste"
 steps:

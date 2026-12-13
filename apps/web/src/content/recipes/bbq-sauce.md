@@ -15,9 +15,9 @@ ingredients:
     name: "Ketchup"
     note: "70 g Ketchup"
   - amount: 12.5
-    unit: "Brauner"
-    name: "Zucker (oder 12 g Zucker + 1 g Ahornsirup)"
-    note: "12.5 Brauner Zucker (oder 12 g Zucker + 1 g Ahornsirup)"
+    unit: "g"
+    name: "Brauner Zucker"
+    note: "oder Ahornsirup"
   - amount: 1.75
     unit: "g"
     name: "Salz"
@@ -34,10 +34,10 @@ ingredients:
     unit: "g"
     name: "Wasser"
     note: "30 g Wasser"
-  - amount: ~
-    unit: ~
-    name: "ca. 3 g Knoblauchpulver"
-    note: "ca. 3 g Knoblauchpulver"
+  - amount: 3
+    unit: "g"
+    name: "Knoblauchpulver"
+    note: "ca."
   - amount: 3
     unit: "g"
     name: "Paprika, geräuchert"

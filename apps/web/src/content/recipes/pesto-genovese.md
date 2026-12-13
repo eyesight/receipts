@@ -31,7 +31,7 @@ ingredients:
     name: "Meersalz, (hilft zum Mörsern)"
     note: "3 g Meersalz, (hilft zum Mörsern)"
   - amount: 5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Olivenöl, bzw. nach Konsistenz"
     note: "5 Esslöffel Olivenöl, bzw. nach Konsistenz"
   - amount: 30

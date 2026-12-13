@@ -10,29 +10,29 @@ cookTime: 60
 difficulty: ~
 image: "/images/recipes/10721fef81396724e07bd673d0bff77b36c.jpg"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "25g Starter"
+  - amount: 25
+    unit: "g"
+    name: "Starter"
     note: "25g Starter"
-  - amount: ~
-    unit: ~
-    name: "20g Vollkornmehl (Roggen)"
+  - amount: 20
+    unit: "g"
+    name: "Vollkornmehl (Roggen)"
     note: "20g Vollkornmehl (Roggen)"
-  - amount: ~
-    unit: ~
-    name: "20g Weissmehl, Weizen oder Dinkel"
+  - amount: 20
+    unit: "g"
+    name: "Weissmehl, Weizen oder Dinkel"
     note: "20g Weissmehl, Weizen oder Dinkel"
-  - amount: ~
-    unit: ~
-    name: "40g Wasser, 25 Grad warm"
+  - amount: 40
+    unit: "g"
+    name: "Wasser, 25 Grad warm"
     note: "40g Wasser, 25 Grad warm"
   - amount: 370
     unit: "g"
     name: "Wasser, 25 Grad warm"
     note: "370 g Wasser, 25 Grad warm"
-  - amount: ~
-    unit: ~
-    name: "78.5g Starter, frischer"
+  - amount: 78.5
+    unit: "g"
+    name: "Starter, frischer"
     note: "78.5g Starter, frischer"
   - amount: 337
     unit: "g"
@@ -50,9 +50,9 @@ ingredients:
     unit: "g"
     name: "Weizengluten"
     note: "5 g Weizengluten"
-  - amount: ~
-    unit: ~
-    name: "10g salz"
+  - amount: 10
+    unit: "g"
+    name: "salz"
     note: "10g salz"
 steps:
   - order: 1

@@ -11,20 +11,18 @@ difficulty: ~
 image: "/images/recipes/107b7aaeba8009c46c0a559e7886ec1909e.png"
 ingredients:
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "3 Esslöffel Olivenöl"
   - amount: 1
-    unit: "Knoblauchzehe"
-    name: "pro Portion Spaghetti, sehr fein gehakt"
+    name: "Knoblauchzehe pro Portion Spaghetti, sehr fein gehakt"
     note: "1 Knoblauchzehe pro Portion Spaghetti, sehr fein gehakt"
   - amount: 0.5
     unit: "Bund"
     name: "Petersilie"
     note: "0.5 Bund Petersilie"
   - amount: 1
-    unit: "frische"
-    name: "Chili (Optional)"
+    name: "frische Chili (Optional)"
     note: "1 frische Chili (Optional)"
   - amount: 180
     unit: "g"

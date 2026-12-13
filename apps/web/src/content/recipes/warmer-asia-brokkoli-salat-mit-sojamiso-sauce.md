@@ -12,8 +12,7 @@ difficulty: ~
 image: "/images/recipes/1070acb126cf6c740f18d52145b3aa1fe76.png"
 ingredients:
   - amount: 1
-    unit: "Brokkoli"
-    name: "und/oder Blumenkohl"
+    name: "Brokkoli und/oder Blumenkohl"
     note: "1 Brokkoli und/oder Blumenkohl"
   - amount: 2
     unit: ~
@@ -27,16 +26,15 @@ ingredients:
     unit: ~
     name: "halbe Handvoll Geröstete Cashewkerne"
     note: "halbe Handvoll Geröstete Cashewkerne"
-  - amount: 1
-    unit: "bis"
-    name: "2 Knoblauchzehen fein gehackt, oder in Scheiben und fein geröstet"
-    note: "1 bis 2 Knoblauchzehen fein gehackt, oder in Scheiben und fein geröstet"
+  - amount: 2
+    name: "Knoblauchzehen fein gehackt, oder in Scheiben und fein geröstet"
+    note: "1–2"
   - amount: 10
     unit: "g"
     name: "Ingwer, fein gehackt"
     note: "10 g Ingwer, fein gehackt"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Misopaste"
     note: "1 Esslöffel Misopaste"
   - amount: 2
@@ -44,27 +42,27 @@ ingredients:
     name: "Frühlingszwiebeln oder 1 rote Zwiebel"
     note: "2 Frühlingszwiebeln oder 1 rote Zwiebel"
   - amount: 2.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Reisessig"
     note: "2.5 Esslöffel Reisessig"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sesamöl"
     note: "1 Esslöffel Sesamöl"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Honig oder Rohrzucker"
     note: "1 Teelöffel Honig oder Rohrzucker"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce (optional)"
     note: "1 Esslöffel Sojasauce (optional)"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Fischsauce (optional)"
     note: "1 Esslöffel Fischsauce (optional)"
   - amount: 1
-    unit: "Spritzer"
+    unit: "Schuss"
     name: "Zitronensaft (optional)"
     note: "1 Spritzer Zitronensaft (optional)"
   - amount: ~

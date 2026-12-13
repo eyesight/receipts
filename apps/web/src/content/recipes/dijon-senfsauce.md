@@ -12,7 +12,7 @@ difficulty: ~
 image: "/images/recipes/107f9cc76bbf93e4bf7a2059f0db2b428f3.png"
 ingredients:
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bratbutter"
     note: "1 Esslöffel Bratbutter"
   - amount: 1
@@ -24,7 +24,7 @@ ingredients:
     name: "Knoblauchzehe, sehr fein gehackt"
     note: "1 Knoblauchzehe, sehr fein gehackt"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sherry (oder Gognac)"
     note: "3 Esslöffel Sherry oder Gognac"
   - amount: 3
@@ -32,11 +32,11 @@ ingredients:
     name: "Gemüsebrühe, ohne Salz"
     note: "3 dl Gemüsebrühe, ohne Salz"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Dijonsenf, bzw. nach Geschmack"
     note: "1 Esslöffel Dijonsenf, bzw. nach Geschmack"
   - amount: 1
-    unit: "Teeölöffel"
+    unit: "TL"
     name: "Merettich, bzw. nach Geschmack (optional)"
     note: "1 Teeölöffel Merettich, bzw. nach Geschmack (optional)"
   - amount: 1
@@ -52,7 +52,7 @@ ingredients:
     name: "Salz bzw. nach Geschmack"
     note: "1 Prise Salz, bzw. nach Geschmack"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "kalte Butter"
     note: "1 Esslöffel kalte Butter"
 steps:

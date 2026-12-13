@@ -10,24 +10,24 @@ cookTime: 15
 difficulty: ~
 image: "/images/recipes/107feb87b251b5b48b192808069d9c03901.png"
 ingredients:
-  - amount: 1
-    unit: "bis"
-    name: "2 Scheiben Brot (alt, aber noch nicht komplett getrocknet), fein zerkleinert"
-    note: "1 bis 2 Scheiben Brot (alt, aber noch nicht komplett getrocknet), fein zerkleinert"
+  - amount: 2
+    unit: "Scheibe"
+    name: "Brot (alt, aber noch nicht komplett getrocknet), fein zerkleinert"
+    note: "1–2"
   - amount: 1
     unit: ~
     name: "Knoblauchzehe, sehr fein gehackt"
     note: "1 Knoblauchzehe, sehr fein gehackt"
   - amount: 4
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "4 Esslöffel Olivenöl"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chiliflocken"
     note: "0.5 Teelöffel Chiliflocken"
   - amount: 0.5
-    unit: "Bündel"
+    unit: "Bund"
     name: "Frische Petersilie, fein gehackt"
     note: "0.5 Bündel Frische Petersilie, fein gehackt"
   - amount: 340

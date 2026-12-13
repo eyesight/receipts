@@ -18,21 +18,21 @@ ingredients:
     unit: "g"
     name: "Chnöpflimehl"
     note: "150 g Chnöpflimehl"
-  - amount: 2
-    unit: "bis"
-    name: "3 Prisen Salz"
-    note: "2 bis 3 Prisen Salz"
-  - amount: ~
-    unit: ~
-    name: "– 1 Prise Paprikapulver"
+  - amount: 3
+    unit: "Prise"
+    name: "Salz"
+    note: "2–3"
+  - amount: 1
+    unit: "Prise"
+    name: "Paprikapulver"
     note: "– 1 Prise Paprikapulver"
-  - amount: ~
-    unit: ~
-    name: "– 1 Prise Cayenne"
+  - amount: 1
+    unit: "Prise"
+    name: "Cayenne"
     note: "– 1 Prise Cayenne"
-  - amount: ~
+  - amount: 3
     unit: ~
-    name: "– 3 Eier verquirlt"
+    name: "Eier verquirlt"
     note: "– 3 Eier verquirlt"
   - amount: 2
     unit: "dl"

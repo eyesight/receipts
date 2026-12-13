@@ -43,11 +43,11 @@ ingredients:
     name: "Feigen, in je 4 Stücke geschitten"
     note: "8 Feigen, in je 4 Stücke geschitten"
   - amount: 8
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Balsamico"
     note: "8 Esslöffel Balsamico"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Brauner Zucker (oder Ahornsirup + normaler Zucker)"
     note: "2 Esslöffel Brauner Zucker (oder Ahornsirup + normaler Zucker)"
 steps:

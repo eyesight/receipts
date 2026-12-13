@@ -15,8 +15,7 @@ ingredients:
     name: "Tomaten (was es grad Regionales gibt)"
     note: "1 kg Tomaten (was es grad Regionales gibt)"
   - amount: 1
-    unit: "Peperoni"
-    name: "(Optional)"
+    name: "Peperoni (Optional)"
     note: "1 Peperoni (Optional)"
   - amount: 1
     unit: ~
@@ -27,7 +26,7 @@ ingredients:
     name: "Knoblauchzehen"
     note: "5 Knoblauchzehen"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Basilikum"
     note: "1 Bündel Basilikum"
 steps:

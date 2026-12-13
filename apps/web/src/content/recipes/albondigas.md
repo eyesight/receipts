@@ -10,33 +10,33 @@ cookTime: 30
 difficulty: ~
 image: "/images/recipes/107fdbacd0f268943218905c3e16179f494.png"
 ingredients:
-  - amount: ~
+  - amount: 3
     unit: ~
-    name: "– 2 bis 3 Knoblauchzehen, sehr fein gehakt"
-    note: "– 2 bis 3 Knoblauchzehen, sehr fein gehakt"
-  - amount: ~
+    name: "Knoblauchzehen, sehr fein gehakt"
+    note: "2–3"
+  - amount: 1
     unit: ~
-    name: "– 1 Zwiebel, fein gehackt"
+    name: "Zwiebel, fein gehackt"
     note: "– 1 Zwiebel, fein gehackt"
   - amount: ~
     unit: ~
-    name: "– etwas frische Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
+    name: "etwas frische Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
     note: "– etwas frische Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Chiliflocken"
     note: "1/2 Teelöffel Chiliflocken"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1 Teelöffel Paprika, geräuchert"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Pelati (800 g)"
     note: "1 Büchse Pelati (800 g)"
   - amount: ~
     unit: ~
-    name: "– eine gute Prise Salz, bzw. nach Geschmack"
+    name: "eine gute Prise Salz, bzw. nach Geschmack"
     note: "– eine gute Prise Salz, bzw. nach Geschmack"
   - amount: ~
     unit: ~

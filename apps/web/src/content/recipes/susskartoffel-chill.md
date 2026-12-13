@@ -15,7 +15,7 @@ ingredients:
     name: "Süsskartoffeln, grob, in grosse Würfel, am besten mit Schale"
     note: "700 g Süsskartoffeln, grob, in grosse Würfel, am besten mit Schale"
   - amount: 2
-    unit: "Büchsen"
+    unit: "Dose"
     name: "Kidneybohnen, abgespült"
     note: "2 Büchsen Kidneybohnen, abgespült"
   - amount: 800
@@ -23,47 +23,43 @@ ingredients:
     name: "Pelati"
     note: "800 g Pelati"
   - amount: 2
-    unit: "Zwiebeln"
-    name: "in grobe Würfel"
+    name: "Zwiebeln in grobe Würfel"
     note: "2 Zwiebeln in grobe Würfel"
   - amount: 3
-    unit: "Knoblauchzehen"
-    name: "in feine Scheiben"
+    name: "Knoblauchzehen in feine Scheiben"
     note: "3 Knoblauchzehen in feine Scheiben"
   - amount: 1
     unit: "Büschel"
     name: "Koriander"
     note: "1 Büschel Koriander"
   - amount: 3
-    unit: "frische"
-    name: "Chilis"
+    name: "frische Chilis"
     note: "3 frische Chilis"
   - amount: 1
     unit: ~
     name: "Peperoni"
     note: "1 Peperoni"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprikapulver"
     note: "1/2 Teelöffel Paprikapulver"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chillipulver"
     note: "0.5 Teelöffel Chillipulver"
   - amount: ~
     unit: ~
-    name: "– ein paar getrocknete Chilis"
+    name: "ein paar getrocknete Chilis"
     note: "– ein paar getrocknete Chilis"
   - amount: 1
     unit: "Prise"
     name: "schwarzer Pfeffer"
     note: "1 Prise schwarzer Pfeffer"
   - amount: 1
-    unit: "kleine"
     name: "Zimtstange"
-    note: "1 kleine Zimtstange"
+    note: "kleine"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "0.5 Teelöffel Kreuzkümmel"
   - amount: ~

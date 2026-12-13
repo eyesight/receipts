@@ -30,11 +30,11 @@ ingredients:
     isOptional: true
     group: "Tofu"
   -
-    unit: "Spritzer"
+    unit: "Schuss"
     name: "Sesamöl"
     group: "Orangensauce"
   - amount: "3"
-    unit: "Zehen"
+    unit: "Zehe"
     name: "Knoblauch"
     note: "gehackt, 2-3 Zehen"
     group: "Orangensauce"

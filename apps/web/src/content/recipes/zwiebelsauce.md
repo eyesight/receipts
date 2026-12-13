@@ -23,11 +23,11 @@ ingredients:
     name: "Portwein, optional"
     note: "1 dl Portwein, optional"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mehl"
     note: "1 Esslöffel Mehl"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenmark"
     note: "1 Esslöffel Tomatenmark"
   - amount: 4

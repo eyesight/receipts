@@ -39,9 +39,8 @@ ingredients:
     name: "Petersilie, grob gehackt"
     note: "15 g Petersilie, grob gehackt"
   - amount: 1
-    unit: "kleine"
     name: "Knoblauchzehe, zerdrückt"
-    note: "1 kleine Knoblauchzehe, zerdrückt"
+    note: "kleine"
   - amount: 3
     unit: "EL"
     name: "Zitronensaft"

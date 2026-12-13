@@ -10,17 +10,17 @@ cookTime: 30
 difficulty: ~
 image: "/images/recipes/107c19b3e4e90ef48cca77d9cbc4941afdd.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "– 300 g Bärlauch, grob hacken, danach in Portionen in Mörser zerstossen"
+  - amount: 300
+    unit: "g"
+    name: "Bärlauch, grob hacken, danach in Portionen in Mörser zerstossen"
     note: "– 300 g Bärlauch, grob hacken, danach in Portionen in Mörser zerstossen"
+  - amount: 30
+    unit: "g"
+    name: "Parmesan"
+    note: "ca."
   - amount: ~
     unit: ~
-    name: "– ca. 30 g Parmesan"
-    note: "– ca. 30 g Parmesan"
-  - amount: ~
-    unit: ~
-    name: "– Meersalz ca. 1 Teelöffel bzw. nach Geschmack"
+    name: "Meersalz ca. 1 Teelöffel bzw. nach Geschmack"
     note: "– Meersalz ca. 1 Teelöffel bzw. nach Geschmack"
   - amount: 1
     unit: "Prise"
@@ -32,7 +32,7 @@ ingredients:
     note: "1 Schuss Reisessig"
   - amount: ~
     unit: ~
-    name: "– geröstete Pinienkerne"
+    name: "geröstete Pinienkerne"
     note: "– geröstete Pinienkerne"
   - amount: 2
     unit: ~
@@ -46,8 +46,8 @@ ingredients:
     unit: ~
     name: "Pistazien, geröstet"
     note: "5 Pistazien, geröstet"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Chiliflocken oder 1 frische Chilis"
     note: "1/2 Teelöffel Chiliflocken oder 1 frische Chilis"
   - amount: ~

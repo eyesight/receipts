@@ -15,7 +15,7 @@ ingredients:
     name: "Fenchelknollen, in Scheiben oder kleiner geschnitten"
     note: "2 Fenchelknollen, in Scheiben oder kleiner geschnitten"
   - amount: 2
-    unit: "Blöcke"
+    unit: "Block"
     name: "Tofu"
     note: "2 Blöcke Tofu"
   - amount: 2
@@ -23,27 +23,26 @@ ingredients:
     name: "Knoblauchzehen, fein gehackt"
     note: "2 Knoblauchzehen, fein gehackt"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, sehr fein gehackt"
+    name: "rote Zwiebel, sehr fein gehackt"
     note: "1 rote Zwiebel, sehr fein gehackt"
   - amount: 2
     unit: ~
     name: "Zitronen, in Scheiben"
     note: "2 Zitronen, in Scheiben"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Honig"
     note: "3 Teelöffel Honig"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kapern"
     note: "2 Teelöffel Kapern"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Senf"
     note: "1 Teelöffel Senf"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Fischsauce"
     note: "1 Esslöffel Fischsauce"
   - amount: 1

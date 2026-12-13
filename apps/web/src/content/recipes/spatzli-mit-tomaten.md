@@ -18,45 +18,44 @@ ingredients:
     unit: ~
     name: "Knoblauchzehe, fein gehackt"
     note: "1 Knoblauchzehe, fein gehackt"
-  - amount: ~
-    unit: ~
-    name: "– 1 kg frische Tomaten, gehackt"
+  - amount: 1
+    unit: "kg"
+    name: "frische Tomaten, gehackt"
     note: "– 1 kg frische Tomaten, gehackt"
   - amount: 2
     unit: ~
     name: "Peperoni, gewürfelt"
     note: "2 Peperoni, gewürfelt"
   - amount: 1
-    unit: "getrocknete"
-    name: "Chili, entkernt"
+    name: "getrocknete Chili, entkernt"
     note: "1 getrocknete Chili, entkernt"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Oregano"
     note: "1 Teelöffel Oregano"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Rosmarin"
     note: "1 Teelöffel Rosmarin"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Thymian"
     note: "1 Teelöffel Thymian"
-  - amount: ~
+  - amount: 2
     unit: ~
-    name: "2 Lorbeerblätter"
+    name: "Lorbeerblätter"
     note: "– 2 Lorbeerblätter"
   - amount: 1
     unit: "Handvoll"
     name: "frischer Basilkum (optional)"
     note: "1 Handvoll frischer Basilkum (optional)"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Butter"
+  - amount: 1
+    unit: "EL"
+    name: "Butter"
     note: "– 1 Esslöffel Butter"
   - amount: 1
     unit: "Prise"

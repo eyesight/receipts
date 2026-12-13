@@ -11,15 +11,14 @@ difficulty: ~
 image: "/images/recipes/1070188d02cbae679269476333144cebde6.png"
 ingredients:
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Butter"
     note: "1 Esslöffel Butter"
   - amount: 1
-    unit: "grosse"
     name: "Zwiebel, dünn geschnitten"
-    note: "1 grosse Zwiebel, dünn geschnitten"
+    note: "grosse"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
   - amount: 2

@@ -18,7 +18,7 @@ ingredients:
     unit: ~
     name: "Getrocknete Tomaten, sehr fein gehackt (optional)"
     note: "Getrocknete Tomaten, sehr fein gehackt (optional)"
-  - amount: 1
+  - amount: 0.5
     unit: "Bund"
     name: "Petersilie, fein gehackt"
     note: "1/2 Bund Petersilie, fein gehackt"
@@ -46,8 +46,8 @@ ingredients:
     unit: "Handvoll"
     name: "frischer Salbei, fein gehackt, mitgedünstet"
     note: "1 Handvoll frischer Salbei, fein gehackt, mitgedünstet"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Orangenabrieb, frisch oder getrocknet"
     note: "1/2 Teelöffel Orangenabrieb, frisch oder getrocknet"
   - amount: 150
@@ -98,20 +98,19 @@ ingredients:
     unit: ~
     name: "Pfeffer, nach Geschmack"
     note: "Pfeffer, nach Geschmack"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Orangenabrieb"
     note: "1/2 Teelöffel Orangenabrieb"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zitronenabrieb"
     note: "0.5 Teelöffel Zitronenabrieb"
   - amount: 1
-    unit: "Eigelb"
-    name: "(Optional)"
+    name: "Eigelb (Optional)"
     note: "1 Eigelb (optional)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Butter"
     note: "1 Teelöffel Butter"
   - amount: ~
@@ -119,7 +118,7 @@ ingredients:
     name: "Blüten, zur Dekoration"
     note: "Blüten, zur Dekoration"
   - amount: 2
-    unit: "Scheiben"
+    unit: "Scheibe"
     name: "Orangen (getrocknete)"
     note: "2 Scheiben Orangen (getrocknete)"
 steps:

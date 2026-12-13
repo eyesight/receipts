@@ -16,10 +16,10 @@ ingredients:
     name: "Brokkoli, in mundgerechte Röschen, Strünke in Streifen"
     note: "1 Brokkoli, in mundgerechte Röschen, Strünke in Streifen"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Apfelessig"
     note: "3 Esslöffel Apfelessig"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Chili, in feine Streifen"
     note: "1/2 Chili, in feine Streifen"
@@ -28,19 +28,19 @@ ingredients:
     name: "Sojasauce (helle)"
     note: "17 g Sojasauce (helle)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zucker"
     note: "1 Teelöffel Zucker"
   - amount: ~
     unit: ~
     name: "Öl zum frittieren/braten der Brokkoli"
     note: "Öl zum frittieren/braten der Brokkoli"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Kreuzkümmel, geröstet"
     note: "1/2 Teelöffel Kreuzkümmel, geröstet"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Salz"
     note: "1/2 Teelöffel Salz"
   - amount: ~

@@ -15,7 +15,7 @@ ingredients:
     name: "Spaghetti (oder Spaghettoni)"
     note: "180 g Spaghetti (oder Spaghettoni)"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Etwas Bratbutter, zum Braten"
     note: "1 Esslöffel Etwas Bratbutter, zum Braten"
   - amount: 1
@@ -23,15 +23,15 @@ ingredients:
     name: "Karotte, in Streifen mit Schäler"
     note: "1 Karotte, in Streifen mit Schäler"
   - amount: 0.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mehl"
     note: "0.5 Esslöffel Mehl"
-  - amount: ~
-    unit: ~
-    name: "1.5dl Gemüsebrühe"
+  - amount: 1.5
+    unit: "dl"
+    name: "Gemüsebrühe"
     note: "1.5dl Gemüsebrühe"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Safran"
     note: "1/2 Teelöffel Safran"
   - amount: 1

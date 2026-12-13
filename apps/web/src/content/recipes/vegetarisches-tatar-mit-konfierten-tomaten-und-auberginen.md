@@ -14,20 +14,20 @@ ingredients:
     unit: "g"
     name: "Tomaten, halbiert, entkernt"
     note: "1000 g Tomaten, halbiert, entkernt"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.25
+    unit: "TL"
     name: "Zucker"
     note: "1/4 Teelöffel Zucker"
   - amount: 1
-    unit: "paar"
-    name: "Schuss Olivenöl"
+    unit: "Schuss"
+    name: "Olivenöl"
     note: "1 paar Schuss Olivenöl"
   - amount: 2
     unit: "Prise"
     name: "Salz"
     note: "2 Prise Salz"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Pfeffer"
     note: "2 Prisen Pfeffer"
   - amount: 2
@@ -35,8 +35,7 @@ ingredients:
     name: "Auberginen, mit Gabel eingestochen"
     note: "2 Auberginen, mit Gabel eingestochen"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, sehr fein gehackt"
+    name: "rote Zwiebel, sehr fein gehackt"
     note: "1 rote Zwiebel, sehr fein gehackt"
   - amount: 6
     unit: ~
@@ -47,27 +46,27 @@ ingredients:
     name: "Kapern, sehr fein gehackt"
     note: "10 Kapern, sehr fein gehackt"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "scharfer Senf, bzw. nach Geschmack"
     note: "1 Teelöffel scharfer Senf, bzw. nach Geschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert, bzw. nach Geschmack"
     note: "1 Teelöffel Paprika, geräuchert, bzw. nach Geschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver, bzw. nach Geschmack"
     note: "1 Teelöffel Paprikapulver, bzw. nach Geschmack"
-  - amount: 1
-    unit: "Esslöffel"
+  - amount: 0.5
+    unit: "EL"
     name: "olivenöl"
     note: "1/2 Esslöffel Olivenöl"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Pfeffer, bzw. nach Geschmack"
     note: "2 Prisen Pfeffer, bzw. nach Geschmack"
   - amount: 1
@@ -79,7 +78,7 @@ ingredients:
     name: "ein Schuss Worcestershire-Sauce (optional)"
     note: "ein Schuss Worcestershire-Sauce (optional)"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Misopaste, optional"
     note: "0.5 Teelöffel Misopaste, optional"
   - amount: 20
@@ -91,7 +90,7 @@ ingredients:
     name: "heisses Wasser"
     note: "Heisses Wasser"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "1 Esslöffel Sojasauce"
 steps:

@@ -19,8 +19,7 @@ ingredients:
     name: "Heisses Wasser (im Messbecher bis zu Marke 400)"
     note: "Heisses Wasser (im Messbecher bis zu Marke 400)"
   - amount: 1
-    unit: "Zwiebel"
-    name: "fein gehackt"
+    name: "Zwiebel fein gehackt"
     note: "1 Zwiebel fein gehackt"
   - amount: 1
     unit: ~
@@ -31,15 +30,15 @@ ingredients:
     name: "weisswein"
     note: "1 dl Weisswein"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Senf"
     note: "1 Teelöffel Senf"
-  - amount: 1
-    unit: "bis"
-    name: "2 Prisen Thymian"
-    note: "1 bis 2 Prisen Thymian"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
+    name: "Thymian"
+    note: "1–2"
+  - amount: 2
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 1
@@ -51,15 +50,15 @@ ingredients:
     name: "Pfeffer, bzw. nach Geschmack"
     note: "1 Prise Pfeffer, bzw. nach Geschmack"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bratbutter"
     note: "1 Esslöffel Bratbutter"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Butter, zum verfeiner"
     note: "1 Teelöffel Butter, zum verfeiner"
   - amount: 0.25
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie, fein gehackt"
     note: "0.25 Bündel Petersilie, fein gehackt"
 steps:

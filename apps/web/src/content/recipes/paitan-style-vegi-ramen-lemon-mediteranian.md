@@ -10,21 +10,21 @@ cookTime: 25
 difficulty: ~
 image: "/images/recipes/107d16573b8bbc540afbd9e2013ef3fd4cf.jpg"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "0.5l Gemüsebrühe, selbstgemachte, ohne Salz"
+  - amount: 0.5
+    unit: "l"
+    name: "Gemüsebrühe, selbstgemachte, ohne Salz"
     note: "0.5l Gemüsebrühe, selbstgemachte, ohne Salz"
   - amount: 0.5
     unit: "l"
     name: "Wasser für Dashi"
     note: "0.5 l Wasser, für Dashi"
-  - amount: ~
-    unit: ~
-    name: "5g Shiitake, für Dashi"
+  - amount: 5
+    unit: "g"
+    name: "Shiitake, für Dashi"
     note: "5g Shiitake, für Dashi"
-  - amount: ~
-    unit: ~
-    name: "5g Kombu, für Dashi"
+  - amount: 5
+    unit: "g"
+    name: "Kombu, für Dashi"
     note: "5g Kombu, für Dashi"
   - amount: 0.5
     unit: "l"
@@ -103,7 +103,7 @@ ingredients:
     name: "Tofu, geröstet"
     note: "Tofu, geröstet"
   - amount: 360
-    unit: ~
+    unit: "g"
     name: "Ramennudeln"
     note: "360 Ramennudeln"
 steps:

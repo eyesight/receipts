@@ -11,23 +11,21 @@ difficulty: ~
 image: "/images/recipes/1073900802c05764e4e8a4e87e1c1a9e7e9.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
+  - amount: 2
+    name: "Räuchertofu oder normaler fester Tofu, in kleine Würfel"
+    note: "1–2"
   - amount: 1
-    unit: "bis"
-    name: "2 Räuchertofu oder normaler fester Tofu, in kleine Würfel"
-    note: "1 bis 2 Räuchertofu oder normaler fester Tofu, in kleine Würfel"
-  - amount: 1
-    unit: "frische"
-    name: "Chili, halbiert, entkernt in feine Ringe"
+    name: "frische Chili, halbiert, entkernt in feine Ringe"
     note: "1 frische Chili, halbiert, entkernt in feine Ringe"
   - amount: 8
     unit: ~
     name: "Knoblauchzehen, in feinen Scheiben"
     note: "8 Knoblauchzehen, in feinen Scheiben"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1/2 Teelöffel Paprika, geräuchert"
   - amount: ~

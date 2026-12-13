@@ -11,9 +11,8 @@ difficulty: ~
 image: "/images/recipes/1070dee1d9d235b4bdfb8fdc0641bc26671.png"
 ingredients:
   - amount: 2
-    unit: "grosse"
     name: "Steinpilze, Stile gewürfelt, Kappe in Scheiben"
-    note: "2 grosse Steinpilze, Stile gewürfelt, Kappe in Scheiben"
+    note: "grosse"
   - amount: 350
     unit: "g"
     name: "Risottoreis"
@@ -47,7 +46,7 @@ ingredients:
     name: "weisswein"
     note: "2 dl Weisswein"
   - amount: 2
-    unit: "Zweige"
+    unit: "Zweig"
     name: "Thymian"
     note: "2 Zweige Thymian"
   - amount: ~

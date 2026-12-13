@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/107b20aa33296e84362aadacb104cdccbe2.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Olivenöl zum andünsten"
     note: "2 Esslöffel Olivenöl zum andünsten"
   - amount: 350
@@ -55,11 +55,11 @@ ingredients:
     name: "Knoblauchzehe, gepresst"
     note: "1 Knoblauchzehe, gepresst"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "2 Prisen Salz"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Bratbutter"
     note: "1 Teelöffel Bratbutter"
 steps:

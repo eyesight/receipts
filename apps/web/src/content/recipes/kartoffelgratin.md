@@ -19,15 +19,15 @@ ingredients:
     name: "Zwiebeln"
     note: "1 Zwiebeln"
   - amount: 1
-    unit: "Kg"
+    unit: "kg"
     name: "mehlig kochende Kartoffeln"
     note: "1 Kg mehlig kochende Kartoffeln"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Pfeffer"
     note: "2 Prisen Pfeffer"
   - amount: 3
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "3 Prisen Salz"
   - amount: 6

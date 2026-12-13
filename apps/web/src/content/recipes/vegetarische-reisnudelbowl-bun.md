@@ -24,7 +24,7 @@ ingredients:
     note: "– Sriracha-Sauce"
   - amount: ~
     unit: ~
-    name: "– Koriander, gezupfte Blätter"
+    name: "Koriander, gezupfte Blätter"
     note: "– Koriander, gezupfte Blätter"
   - amount: ~
     unit: ~
@@ -44,7 +44,7 @@ ingredients:
     note: "Tofu, gehackt und gebraten"
   - amount: ~
     unit: ~
-    name: "– Zucchini, in dünne Scheiben, kurz angebraten"
+    name: "Zucchini, in dünne Scheiben, kurz angebraten"
     note: "– Zucchini, in dünne Scheiben, kurz angebraten"
   - amount: ~
     unit: ~
@@ -54,33 +54,33 @@ ingredients:
     unit: ~
     name: "Erdnüsse, mit dem Mörser zerstossen"
     note: "Erdnüsse, mit dem Mörser zerstossen"
-  - amount: ~
-    unit: ~
-    name: "– 1 cm Ingwer, sehr fein gehackt"
+  - amount: 1
+    unit: "cm"
+    name: "Ingwer, sehr fein gehackt"
     note: "– 1 cm Ingwer, sehr fein gehackt"
-  - amount: ~
+  - amount: 1
     unit: ~
-    name: "– 1 Knoblauchzehe, sehr fein gehackt (nur nötig, falls keine Koriandersauce da ist)"
+    name: "Knoblauchzehe, sehr fein gehackt (nur nötig, falls keine Koriandersauce da ist)"
     note: "– 1 Knoblauchzehe, sehr fein gehackt (nur nötig, falls keine Koriandersauce da ist)"
-  - amount: ~
+  - amount: 1
     unit: ~
-    name: "– 1 Chili (nur nötig, falls keine Sriracha-Sauce da ist)"
+    name: "Chili (nur nötig, falls keine Sriracha-Sauce da ist)"
     note: "– 1 Chili (nur nötig, falls keine Sriracha-Sauce da ist)"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Ahornsirup"
+  - amount: 1
+    unit: "EL"
+    name: "Ahornsirup"
     note: "– 1 Esslöffel Ahornsirup"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "1 Esslöffel Sojasauce"
   - amount: 1.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Fischsauce, vegetarische"
     note: "1.5 Esslöffel Fischsauce, vegetarische"
-  - amount: ~
-    unit: ~
-    name: "– 2 Esslöffel Reisessig"
+  - amount: 2
+    unit: "EL"
+    name: "Reisessig"
     note: "– 2 Esslöffel Reisessig"
   - amount: ~
     unit: ~
@@ -90,68 +90,68 @@ ingredients:
     unit: "g"
     name: "Kräuterseitling"
     note: "200 g Kräuterseitling"
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Zwiebelpulver"
+  - amount: 1
+    unit: "TL"
+    name: "Zwiebelpulver"
     note: "– 1 Teelöffel Zwiebelpulver"
-  - amount: ~
-    unit: ~
-    name: "– 1/2 Teelöffel Knoblauchpulver"
+  - amount: 0.5
+    unit: "TL"
+    name: "Knoblauchpulver"
     note: "– 1/2 Teelöffel Knoblauchpulver"
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Paprika, geräuchert"
+  - amount: 1
+    unit: "TL"
+    name: "Paprika, geräuchert"
     note: "– 1 Teelöffel Paprika, geräuchert"
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Kreuzkümmel"
+  - amount: 1
+    unit: "TL"
+    name: "Kreuzkümmel"
     note: "– 1 Teelöffel Kreuzkümmel"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Sojasauce"
+  - amount: 1
+    unit: "EL"
+    name: "Sojasauce"
     note: "– 1 Esslöffel Sojasauce"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Ahornsirup"
+  - amount: 1
+    unit: "EL"
+    name: "Ahornsirup"
     note: "– 1 Esslöffel Ahornsirup"
-  - amount: ~
-    unit: ~
-    name: "– 2 Teelöffel Tomatenmark"
+  - amount: 2
+    unit: "TL"
+    name: "Tomatenmark"
     note: "– 2 Teelöffel Tomatenmark"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Öl"
+  - amount: 1
+    unit: "EL"
+    name: "Öl"
     note: "– 1 Esslöffel Öl"
   - amount: 2
-    unit: "Bündel"
+    unit: "Bund"
     name: "Koriander, sehr fein gehackt"
     note: "2 Bündel Koriander, sehr fein gehackt"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie, sehr fein gehackt"
     note: "1 Bündel Petersilie, sehr fein gehackt"
   - amount: ~
     unit: ~
-    name: "– etwas Minze (optional)"
+    name: "etwas Minze (optional)"
     note: "– etwas Minze (optional)"
-  - amount: ~
+  - amount: 3
     unit: ~
-    name: "– 3 Knoblauchzehen, sehr fein gehackt"
+    name: "Knoblauchzehen, sehr fein gehackt"
     note: "– 3 Knoblauchzehen, sehr fein gehackt"
   - amount: ~
     unit: ~
-    name: "– eine frische Chili oder Chiliflocken"
+    name: "eine frische Chili oder Chiliflocken"
     note: "– eine frische Chili oder Chiliflocken"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Kreuzkümmel, gemörsert"
     note: "1/2 Teelöffel Kreuzkümmel, gemörsert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Kardamom, zerstossen, kerne"
     note: "1/2 Teelöffel Kardamom, zerstossen, kerne"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Koriandersamen, gemörsert"
     note: "1/2 Teelöffel Koriandersamen, gemörsert"
   - amount: ~
@@ -166,9 +166,9 @@ ingredients:
     unit: ~
     name: "Pfeffer"
     note: "– Pfeffer"
-  - amount: ~
-    unit: ~
-    name: "– 30 g Zitronensaft"
+  - amount: 30
+    unit: "g"
+    name: "Zitronensaft"
     note: "– 30 g Zitronensaft"
   - amount: 300
     unit: "g"
@@ -191,19 +191,19 @@ ingredients:
     name: "Sojasauce"
     note: "1 Schuss Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel, mit dem Mörser fein zerstossen"
     note: "1 Teelöffel Kreuzkümmel, mit dem Mörser fein zerstossen"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1 Teelöffel Paprika, geräuchert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Zwiebelgranulat"
     note: "1/2 Teelöffel Zwiebelgranulat"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Knoblauchpulver"
     note: "1/2 Teelöffel Knoblauchpulver"
   - amount: 1
@@ -211,11 +211,11 @@ ingredients:
     name: "Tomatenmark"
     note: "1 Schuss Tomatenmark"
   - amount: 1
-    unit: "kleiner"
-    name: "Schuss Ahornsirup"
-    note: "1 kleiner Schuss Ahornsirup"
-  - amount: 1
-    unit: "Teelöffel"
+    unit: "Schuss"
+    name: "Ahornsirup"
+    note: "kleiner"
+  - amount: 0.5
+    unit: "TL"
     name: "Misopaste"
     note: "1/2 Teelöffel Misopaste"
 steps:

@@ -15,7 +15,7 @@ ingredients:
     name: "Weichkochende Kartoffel, schälen und in Würfel schneiden"
     note: "1 kg Weichkochende Kartoffel, schälen und in Würfel schneiden"
   - amount: 6
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Butter, bzw. nach Geschmack"
     note: "6 Esslöffel Butter, bzw. nach Geschmack"
   - amount: 240
@@ -43,27 +43,27 @@ ingredients:
     name: "Rotwein"
     note: "250 ml Rotwein"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Rotweinessig"
     note: "2 Esslöffel Rotweinessig"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zucker"
     note: "1 Teelöffel Zucker"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Ahornsirup"
     note: "1 Teelöffel Ahornsirup"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Fenchelsamen"
     note: "1 Teelöffel Fenchelsamen"
   - amount: 2
-    unit: "Zweige"
+    unit: "Zweig"
     name: "Thymian"
     note: "2 Zweige Thymian"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "gehackte Petersilie"
     note: "1 Esslöffel gehackte Petersilie"
   - amount: ~

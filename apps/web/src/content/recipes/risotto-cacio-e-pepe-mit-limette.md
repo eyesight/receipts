@@ -19,11 +19,11 @@ ingredients:
     name: "Pecorino Romano"
     note: "20 g Pecorino Romano"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Pfeffer schwarz"
     note: "1/2 Esslöffel Pfeffer, schwarz"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
   - amount: 850
@@ -34,9 +34,9 @@ ingredients:
     unit: "g"
     name: "Risottoreis"
     note: "300 g Risottoreis"
-  - amount: ~
-    unit: ~
-    name: "680g Brühe, direkt beigeben, das restliche nach und nach"
+  - amount: 680
+    unit: "g"
+    name: "Brühe, direkt beigeben, das restliche nach und nach"
     note: "680g Brühe, direkt beigeben, das restliche nach und nach"
   - amount: 80
     unit: "g"

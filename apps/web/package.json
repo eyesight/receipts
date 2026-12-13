@@ -23,7 +23,8 @@
     "admin:tag-samsung": "tsx src/scripts/admin/tag-samsung-imports.ts",
     "admin:tag-samsung-files": "tsx src/scripts/admin/tag-samsung-files.ts",
     "admin:tag-ocr-files": "tsx src/scripts/admin/tag-ocr-files.ts",
-    "admin:normalize": "tsx src/scripts/admin/normalize-recipes.ts"
+    "admin:normalize": "tsx src/scripts/admin/normalize-recipes.ts",
+    "admin:normalize-units": "tsx src/scripts/admin/normalize-units.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",

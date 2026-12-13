@@ -53,7 +53,7 @@ ingredients:
     name: "Mehl"
     group: "Für den Teig"
   - amount: "1"
-    unit: "Pck."
+    unit: "Packung"
     name: "Backpulver"
     group: "Für den Teig"
   - amount: "200"

@@ -11,15 +11,15 @@ difficulty: ~
 image: "/images/recipes/107018b7d72154971cba502d34cdd4be95f.png"
 ingredients:
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Harissa"
     note: "2 Teelöffel Harissa"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Öl"
     note: "1 Esslöffel Öl"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Ahornsirup"
     note: "1 Teelöffel Ahornsirup"
   - amount: 250
@@ -30,11 +30,11 @@ ingredients:
     unit: ~
     name: "Knoblauchzehe"
     note: "1 Knoblauchzehe"
-  - amount: 1
+  - amount: 0.25
     unit: ~
     name: "Zitrone,. Saft"
     note: "1/4 Zitrone,. Saft"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Zwiebel, fein gehackt"
     note: "1/2 Zwiebel, fein gehackt"
@@ -51,15 +51,15 @@ ingredients:
     name: "Koriander"
     note: "Koriander"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tahini"
     note: "2 Esslöffel Tahini"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "1 Esslöffel Sojasauce"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Wasser"
     note: "3 Esslöffel Wasser"
 steps:

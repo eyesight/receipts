@@ -10,9 +10,9 @@ cookTime: 30
 difficulty: ~
 image: "/images/recipes/1070188bbb8f3db7d2ab79e742763f8902f.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "100g vegetarischer Hack (alternativ: Sojahack, Tofu, Planted Chicken, Bulgur, Linsen... )"
+  - amount: 100
+    unit: "g"
+    name: "vegetarischer Hack (alternativ: Sojahack, Tofu, Planted Chicken, Bulgur, Linsen... )"
     note: "100g vegetarischer Hack (alternativ: Sojahack, Tofu, Planted Chicken, Bulgur, Linsen... )"
   - amount: 1
     unit: "cm"
@@ -23,23 +23,23 @@ ingredients:
     name: "Sake"
     note: "1 Schuss Sake"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "1 Teelöffel Sojasauce"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Misopaste"
     note: "0.5 Teelöffel Misopaste"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chiliöl"
     note: "1 Teelöffel Chiliöl"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Mirin"
     note: "1 Teelöffel Mirin"
   - amount: 1
-    unit: "esslöffel"
+    unit: "EL"
     name: "Wasser"
     note: "1 esslöffel wasser"
   - amount: 1
@@ -47,43 +47,43 @@ ingredients:
     name: "Knoblauchzehe, fein gehackt"
     note: "1 Knoblauchzehe, fein gehackt"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Tenmenjan, optional"
     note: "1 Teelöffel Tenmenjan, optional"
-  - amount: ~
-    unit: ~
-    name: "50g mais aus der dose"
+  - amount: 50
+    unit: "g"
+    name: "mais aus der dose"
     note: "50g mais aus der dose"
   - amount: 1
     unit: ~
     name: "Ei, Ramenei, oder Onsen"
     note: "1 Ei, Ramenei, oder Onsen"
-  - amount: ~
-    unit: ~
-    name: "5g Erdnüsse, gestossen"
+  - amount: 5
+    unit: "g"
+    name: "Erdnüsse, gestossen"
     note: "5g Erdnüsse, gestossen"
   - amount: 1
-    unit: "Pack"
+    unit: "Packung"
     name: "Ramen Nudeln, selbstgemachte aus dem Gefrierfach, oder gekaufte frische vom Ramenshop"
     note: "1 Pack Ramen Nudeln, selbstgemachte aus dem Gefrierfach, oder gekaufte frische vom Ramenshop"
   - amount: 0.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sesampaste"
     note: "0.5 Esslöffel Sesampaste"
   - amount: 0.75
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "0.75 Esslöffel Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Rayu"
     note: "1 Teelöffel Rayu"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sesamöl"
     note: "1 Teelöffel Sesamöl"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sesamsamen, geröstet und gemörsert"
     note: "1 Teelöffel Sesamsamen, geröstet und gemörsert"
   - amount: 30
@@ -91,11 +91,11 @@ ingredients:
     name: "Wasser, kochend"
     note: "30 ml Wasser, kochend"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Mirin"
     note: "0.5 Teelöffel Mirin"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Ahornsirup"
     note: "0.5 Teelöffel Ahornsirup"
   - amount: 1

@@ -28,15 +28,15 @@ ingredients:
     name: "Petersilie"
     note: "100 g Petersilie"
   - amount: 3.5
-    unit: "Stängel"
+    unit: "Zweig"
     name: "Minze"
     note: "3.5 Stängel Minze"
   - amount: 0.75
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenpaste"
     note: "0.75 Esslöffel Tomatenpaste"
   - amount: 0.75
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Paprikapaste"
     note: "0.75 Esslöffel Paprikapaste"
   - amount: 1
@@ -44,19 +44,19 @@ ingredients:
     name: "Pfeffer"
     note: "1 Prise Pfeffer"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "0.5 Teelöffel Salz"
   - amount: 0.75
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "0.75 Teelöffel Kreuzkümmel"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "3 Esslöffel Olivenöl"
   - amount: 2.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Granatapfelsaft"
     note: "2.5 Esslöffel Granatapfelsaft"
   - amount: ~

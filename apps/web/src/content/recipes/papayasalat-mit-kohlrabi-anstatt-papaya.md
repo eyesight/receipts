@@ -12,23 +12,21 @@ difficulty: ~
 image: "/images/recipes/107ec3660cd256b4ce595494f65441ec31a.png"
 ingredients:
   - amount: 1
-    unit: "grosser"
     name: "Kohlrabi, in Julienne geschnitten"
-    note: "1 grosser Kohlrabi, in Julienne geschnitten"
+    note: "grosser"
   - amount: 2
     unit: ~
     name: "Karotten, in Julienne geschnitten"
     note: "2 Karotten, in Julienne geschnitten"
-  - amount: 2
-    unit: "bis"
-    name: "3 Schlangenbohnen, in Stücke von ca. 4 cm"
-    note: "2 bis 3 Schlangenbohnen, in Stücke von ca. 4 cm"
+  - amount: 3
+    name: "Schlangenbohnen, in Stücke von ca. 4 cm"
+    note: "2–3"
   - amount: 8
     unit: ~
     name: "Cherrytomaten"
     note: "8 Cherrytomaten"
   - amount: 4
-    unit: "Esslöffel"
+    unit: "EL"
     name: "geröstete Erdnüsse"
     note: "4 Esslöffel geröstete Erdnüsse"
   - amount: 2
@@ -36,17 +34,16 @@ ingredients:
     name: "Knoblauchzehen"
     note: "2 Knoblauchzehen"
   - amount: 0.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Ahornsirup"
     note: "0.5 Esslöffel Ahornsirup"
   - amount: 1
-    unit: "Limette"
-    name: "(saft)"
+    name: "Limette (saft)"
     note: "1 Limette (saft)"
-  - amount: 2
-    unit: "bis"
-    name: "3 Esslöffel Fischsauce"
-    note: "2 bis 3 Esslöffel Fischsauce"
+  - amount: 3
+    unit: "EL"
+    name: "Fischsauce"
+    note: "2–3"
   - amount: 2
     unit: ~
     name: "Chilis, je nach schärfe mehr oder weniger, nach Geschmack"

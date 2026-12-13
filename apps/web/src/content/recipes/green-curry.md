@@ -11,36 +11,36 @@ difficulty: ~
 image: "/images/recipes/10717991594b8c94133b24fd5dbe2aeb5ed.png"
 ingredients:
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Grüne Curry Paste vom Asia-Shop"
     note: "3 Esslöffel Grüne Curry Paste vom Asia-Shop"
-  - amount: ~
-    unit: ~
-    name: "– 400 ml Kokosmilch"
+  - amount: 400
+    unit: "ml"
+    name: "Kokosmilch"
     note: "– 400 ml Kokosmilch"
-  - amount: ~
-    unit: ~
-    name: "– 200 ml Gemüsebrühe"
+  - amount: 200
+    unit: "ml"
+    name: "Gemüsebrühe"
     note: "– 200 ml Gemüsebrühe"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Palmzucker"
+  - amount: 1
+    unit: "EL"
+    name: "Palmzucker"
     note: "– 1 Esslöffel Palmzucker"
   - amount: 4
     unit: ~
     name: "Krachaiwurzeln, mit Messer sauber geschabt, in feine Streife geschnitten"
     note: "4 Krachaiwurzeln, mit Messer sauber geschabt, in feine Streife geschnitten"
-  - amount: ~
+  - amount: 2
     unit: ~
-    name: "– 1 bis 2 Chilis, in Ringe geschnitten"
-    note: "– 1 bis 2 Chilis, in Ringe geschnitten"
+    name: "Chilis, in Ringe geschnitten"
+    note: "1–2"
   - amount: 1
     unit: "Handvoll"
     name: "Thaibasilikum (Blätter abgezupft)"
     note: "1 Handvoll Thaibasilikum, Blätter abgezupft"
-  - amount: ~
-    unit: ~
-    name: "– 2 Esslöffel Fischsauce"
+  - amount: 2
+    unit: "EL"
+    name: "Fischsauce"
     note: "– 2 Esslöffel Fischsauce"
   - amount: 200
     unit: "g"
@@ -51,12 +51,11 @@ ingredients:
     name: "Zucchini (ca. 4-5 Minuten mitkochen)"
     note: "Zucchini (ca. 4-5 Minuten mitkochen)"
   - amount: 1
-    unit: "Brokkoli"
-    name: "(ca. 8-10 Minuten mitkochen)"
+    name: "Brokkoli (ca. 8-10 Minuten mitkochen)"
     note: "1 Brokkoli (ca. 8-10 Minuten mitkochen)"
   - amount: ~
     unit: ~
-    name: "– Blumenkohl (ca. 8-10 Minuten mitkochen)"
+    name: "Blumenkohl (ca. 8-10 Minuten mitkochen)"
     note: "– Blumenkohl (ca. 8-10 Minuten mitkochen)"
   - amount: ~
     unit: ~

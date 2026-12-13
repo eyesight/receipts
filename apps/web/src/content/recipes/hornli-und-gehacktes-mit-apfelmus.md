@@ -30,24 +30,24 @@ ingredients:
     unit: ~
     name: "Knoblauchzehe, fein gehackt"
     note: "1 Knoblauchzehe, fein gehackt"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.333
+    unit: "TL"
     name: "Thymian"
     note: "1/3 Teelöffel Thymian"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenmark"
     note: "1 Esslöffel Tomatenmark"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mehl"
     note: "1 Esslöffel Mehl"
   - amount: 1
     unit: "dl"
     name: "Rotwein, oder Weisswein"
     note: "1 dl Rotwein, oder Weisswein"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.333
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "1/3 Teelöffel Kreuzkümmel"
   - amount: 250
@@ -59,11 +59,11 @@ ingredients:
     name: "Apfel"
     note: "400 g Äpfel"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Zucker"
     note: "1 Esslöffel Zucker"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Zitronensaft"
     note: "1 Esslöffel Zitronensaft"
   - amount: 1

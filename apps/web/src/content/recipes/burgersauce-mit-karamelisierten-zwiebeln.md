@@ -15,7 +15,7 @@ ingredients:
     name: "Zwiebel, grosse, fein gehackt"
     note: "1 Zwiebel, grosse, fein gehackt"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bratbutter, zum dünsten der Zwiebeln"
     note: "1 Esslöffel Bratbutter, zum dünsten der Zwiebeln"
   - amount: 1
@@ -47,7 +47,7 @@ ingredients:
     name: "Pfeffer, nach Geschmack"
     note: "Pfeffer, nach Geschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Senf"
     note: "1 Teelöffel Senf"
 steps:

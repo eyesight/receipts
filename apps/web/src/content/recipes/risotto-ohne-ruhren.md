@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/107c15d6c5fb5314e1f8bdc9cab4bd90ce1.png"
 ingredients:
   - amount: 2
-    unit: "esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 esslöffel olivenöl"
   - amount: 1
@@ -22,29 +22,29 @@ ingredients:
     unit: "dl"
     name: "weisswein"
     note: "1 dl weisswein"
-  - amount: ~
-    unit: ~
-    name: "350g Reis (175 g pro Person)"
+  - amount: 350
+    unit: "g"
+    name: "Reis (175 g pro Person)"
     note: "350g Reis (175 g pro Person)"
-  - amount: ~
-    unit: ~
-    name: "790g Gemüsebrühe"
+  - amount: 790
+    unit: "g"
+    name: "Gemüsebrühe"
     note: "790g Gemüsebrühe"
-  - amount: ~
-    unit: ~
-    name: "4g salz"
+  - amount: 4
+    unit: "g"
+    name: "salz"
     note: "4g salz"
-  - amount: ~
-    unit: ~
-    name: "15g Butter, zum Unterheben"
+  - amount: 15
+    unit: "g"
+    name: "Butter, zum Unterheben"
     note: "15g Butter, zum Unterheben"
   - amount: 1
     unit: "Prise"
     name: "Pfeffer"
     note: "1 Prise Pfeffer"
-  - amount: ~
-    unit: ~
-    name: "100g Parmesan, zum Unterheben"
+  - amount: 100
+    unit: "g"
+    name: "Parmesan, zum Unterheben"
     note: "100g Parmesan, zum Unterheben"
   - amount: ~
     unit: ~

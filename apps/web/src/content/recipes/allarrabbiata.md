@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/1071daa05f116fd420cbac6cf0dd1211c7a.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 2
@@ -23,19 +23,18 @@ ingredients:
     name: "Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
     note: "1 Bund Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
   - amount: 2
-    unit: "frische"
-    name: "Chilis (bzw. je nach gewünschter Schärfe/Geschmack)"
+    name: "frische Chilis (bzw. je nach gewünschter Schärfe/Geschmack)"
     note: "2 frische Chilis (bzw. je nach gewünschter Schärfe/Geschmack)"
   - amount: 800
     unit: "g"
     name: "Pelati"
     note: "800 g Pelati"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Pfeffer, bzw. nach Geschmack"
     note: "2 Prisen Pfeffer, bzw. nach Geschmack"
 steps:

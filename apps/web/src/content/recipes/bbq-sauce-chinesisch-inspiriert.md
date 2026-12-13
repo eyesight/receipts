@@ -15,9 +15,9 @@ ingredients:
     name: "Ketchup"
     note: "80 g Ketchup"
   - amount: 16
-    unit: "Brauner"
-    name: "Zucker (oder 14 g Zucker + 2 g Ahornsirup)"
-    note: "16 Brauner Zucker (oder 14 g Zucker + 2 g Ahornsirup)"
+    unit: "g"
+    name: "Brauner Zucker"
+    note: "oder Ahornsirup"
   - amount: 8
     unit: "g"
     name: "Sojasauce"
@@ -47,7 +47,7 @@ ingredients:
     name: "Liquid Smoke"
     note: "1 g Liquid Smoke"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bohnenpaste (rote, optional)"
     note: "1 Esslöffel Bohnenpaste (rote, optional)"
 steps:

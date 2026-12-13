@@ -46,9 +46,9 @@ ingredients:
     unit: ~
     name: "Olivenöl, nach Geschmack"
     note: "Olivenöl, nach Geschmack"
-  - amount: ~
-    unit: ~
-    name: "350g Risottoreis"
+  - amount: 350
+    unit: "g"
+    name: "Risottoreis"
     note: "350g Risottoreis"
 steps:
   - order: 1

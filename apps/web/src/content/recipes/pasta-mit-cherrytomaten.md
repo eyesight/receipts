@@ -26,16 +26,16 @@ ingredients:
     unit: ~
     name: "Frühlingszwiebel"
     note: "1 Frühlingszwiebel"
-  - amount: ~
+  - amount: 1
     unit: ~
-    name: "– 1 Knoblauchzehe"
+    name: "Knoblauchzehe"
     note: "– 1 Knoblauchzehe"
   - amount: 1
     unit: ~
     name: "Chili, entkernt"
     note: "1 Chili, entkernt"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: ~

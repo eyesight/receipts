@@ -19,33 +19,31 @@ ingredients:
     name: "Gemüsebrühe (2.5-faches Gewicht vom Reis)"
     note: "750 ml Gemüsebrühe (2.5-faches Gewicht vom Reis)"
   - amount: 1
-    unit: "Zwiebel"
-    name: "fein gewürfelt"
+    name: "Zwiebel fein gewürfelt"
     note: "1 Zwiebel fein gewürfelt"
   - amount: 4
-    unit: "Zehen"
+    unit: "Zehe"
     name: "Knoblauch, fein gehackt"
     note: "4 Zehen Knoblauch fein gehackt"
   - amount: 2
-    unit: "Tomaten"
-    name: "(alternativ 1 Tomate aus der Dose oder etwas Tomatenkonzentrat)"
+    name: "Tomaten (alternativ 1 Tomate aus der Dose oder etwas Tomatenkonzentrat)"
     note: "2 Tomaten (alternativ 1 Tomate aus der Dose oder etwas Tomatenkonzentrat)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "geräucherter Paprika"
     note: "1 Teelöffel geräucherter Paprika"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Safran"
     note: "1/2 Teelöffel Safran"
   - amount: 1
     unit: "Prise"
     name: "schwarzer Pfeffer"
     note: "1 Prise schwarzer Pfeffer"
-  - amount: 6
-    unit: "bis"
-    name: "8 g Salz (3 bis 4 grosse Prisen)"
-    note: "6 bis 8 g Salz (3 bis 4 grosse Prisen)"
+  - amount: 8
+    unit: "g"
+    name: "Salz (3 bis 4 grosse Prisen)"
+    note: "6–8"
   - amount: ~
     unit: ~
     name: "Ein Schuss Olivenöl"

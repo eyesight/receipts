@@ -18,8 +18,8 @@ ingredients:
     unit: ~
     name: "Apfel, in Scheiben geschnitten"
     note: "1 Apfel, in Scheiben geschnitten"
-  - amount: 1
-    unit: "Bündel"
+  - amount: 0.5
+    unit: "Bund"
     name: "Petersilie, fein gehackt"
     note: "1/2 Bündel Petersilie, fein gehackt"
   - amount: 3
@@ -27,7 +27,7 @@ ingredients:
     name: "Knoblauchzehen, sehr fein gehackt"
     note: "3 Knoblauchzehen, sehr fein gehackt"
   - amount: 1
-    unit: "Teelöfffel"
+    unit: "TL"
     name: "Bratbutter"
     note: "1 Teelöfffel Bratbutter"
   - amount: 100
@@ -39,15 +39,15 @@ ingredients:
     name: "Halbrahm"
     note: "200 ml Halbrahm"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "1 Teelöffel Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1 Teelöffel Paprika, geräuchert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Thymian, getrocknet"
     note: "1/2 Teelöffel Thymian, getrocknet"
   - amount: ~

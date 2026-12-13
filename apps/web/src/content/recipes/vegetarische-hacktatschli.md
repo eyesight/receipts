@@ -31,7 +31,7 @@ ingredients:
     name: "Haferflocken"
     note: "1 Handvoll Haferflocken"
   - amount: 50
-    unit: ~
+    unit: "g"
     name: "Erbsenprotein-Hack, (ca. 150 g, wenn rehydriert)"
     note: "50 Erbsenprotein-Hack, (ca. 150 g, wenn rehydriert)"
   - amount: ~
@@ -51,9 +51,9 @@ ingredients:
     name: "Pfeffer, eine Prise"
     note: "Pfeffer, eine Prise"
   - amount: 1
-    unit: "grosser"
-    name: "Bund Petersilie, sehr fein gehackt"
-    note: "1 grosser Bund Petersilie, sehr fein gehackt"
+    unit: "Bund"
+    name: "Petersilie, sehr fein gehackt"
+    note: "grosser"
   - amount: ~
     unit: ~
     name: "eine grosse Prise Oregano"
@@ -63,27 +63,27 @@ ingredients:
     name: "eine grosse Prise Thymian"
     note: "eine grosse Prise Thymian"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "2 Teelöffel Sojasauce"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Ahornsirup"
     note: "2 Teelöffel Ahornsirup"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Weizengluten"
     note: "3 Teelöffel Weizengluten"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Worcestershire-Sauce, bzw. nach Geschmack"
     note: "2 Teelöffel Worcestershire-Sauce, bzw. nach Geschmack"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, bzw. nach Geschmack"
     note: "3 Teelöffel Paprika, bzw. nach Geschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert, bzw. nach Geschmack"
     note: "1 Teelöffel Paprika, geräuchert, bzw. nach Geschmack"
   - amount: 3
@@ -106,12 +106,12 @@ ingredients:
     unit: "Handvoll"
     name: "schwarze Linsen, gekocht"
     note: "1 Handvoll schwarze Linsen, gekocht"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Chilipulver (optional)"
     note: "1/2 Teelöffel Chilipulver (optional)"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Chiliflocken (optional)"
     note: "1/2 Teelöffel Chiliflocken (optional)"
   - amount: 20
@@ -119,7 +119,7 @@ ingredients:
     name: "Pinienkerne, grob gehackt (optional)"
     note: "20 g Pinienkerne, grob gehackt (optional)"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Misopaste, optional"
     note: "2 Teelöffel Misopaste (optional)"
   - amount: 1

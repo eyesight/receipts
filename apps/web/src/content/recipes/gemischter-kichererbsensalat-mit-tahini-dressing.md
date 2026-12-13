@@ -15,19 +15,17 @@ ingredients:
     name: "Kirschtomaten, halbiert"
     note: "200 g Kirschtomaten, halbiert"
   - amount: 2
-    unit: "libanesische"
-    name: "Gurken, entkernt und gewürfelt"
+    name: "libanesische Gurken, entkernt und gewürfelt"
     note: "2 libanesische Gurken, entkernt und gewürfelt"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, gewürfelt"
+    name: "rote Zwiebel, gewürfelt"
     note: "1 rote Zwiebel, gewürfelt"
   - amount: 1
     unit: "Bund"
     name: "Spargel, (grüne, in sehr dünne Scheiben geschnitten)"
     note: "1 Bund Spargel, (grüne, in sehr dünne Scheiben geschnitten)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Olivenöl, zum Braten"
     note: "2 Esslöffel Olivenöl, zum Braten"
   - amount: 1
@@ -35,7 +33,7 @@ ingredients:
     name: "Knoblauchzehe, fein gerieben"
     note: "1 Knoblauchzehe, fein gerieben"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Honig"
     note: "1 Esslöffel Honig"
   - amount: ~
@@ -43,11 +41,11 @@ ingredients:
     name: "Salz, zum Abschmecken"
     note: "Salz, zum Abschmecken"
   - amount: 2
-    unit: "Dosen"
+    unit: "Dose"
     name: "Kichererbsen, abgetropft, gewaschen und getrocknet"
     note: "2 Dosen Kichererbsen, abgetropft, gewaschen und getrocknet"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "gemahlener Kreuzkümmel"
     note: "1 Esslöffel gemahlener Kreuzkümmel"
   - amount: 100
@@ -55,27 +53,26 @@ ingredients:
     name: "Pinienkerne"
     note: "100 g Pinienkerne"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tahini"
     note: "2 Esslöffel Tahini"
-  - amount: 1
+  - amount: 0.5
     unit: "Bund"
     name: "Basilikum, zerrissen"
     note: "1/2 Bund Basilikum, zerrissen"
   - amount: 2
-    unit: "Zitronen"
-    name: "(saft)"
+    name: "Zitronen (saft)"
     note: "2 Zitronen (Saft)"
   - amount: 1
-    unit: "Pack"
+    unit: "Packung"
     name: "Planted Chicken"
     note: "1 Pack Planted Chicken"
   - amount: ~
     unit: ~
     name: "Pfeffer, zum Abschmecken"
     note: "Pfeffer, zum Abschmecken"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprikapulver"
     note: "1/2 Teelöffel Paprikapulver"
 steps:

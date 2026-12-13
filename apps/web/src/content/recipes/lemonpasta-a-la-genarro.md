@@ -15,22 +15,22 @@ ingredients:
     name: "Zitrone, Haut abgerieben, Saft aufgefangen"
     note: "1 Zitrone, Haut abgerieben, Saft aufgefangen"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 0.5
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie, fein gehackt"
     note: "0.5 Bündel Petersilie, fein gehackt"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Butter"
     note: "1 Esslöffel Butter"
   - amount: 1
     unit: ~
     name: "Knoblauchzehe, in feinen Scheiben"
     note: "1 Knoblauchzehe, in feinen Scheiben"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Chili, in feinen Ringen"
     note: "1/2 Chili, in feinen Ringen"

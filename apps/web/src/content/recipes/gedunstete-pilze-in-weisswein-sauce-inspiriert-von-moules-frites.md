@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/107db1277cd5e844a579689f62b011628eb.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bratbutter"
     note: "2 Esslöffel Bratbutter"
   - amount: 1
@@ -23,7 +23,7 @@ ingredients:
     name: "Lorbeerblätter"
     note: "2 Lorbeerblätter"
   - amount: 2
-    unit: "Zweige"
+    unit: "Zweig"
     name: "Thymian"
     note: "2 Zweige Thymian"
   - amount: 1
@@ -43,7 +43,7 @@ ingredients:
     name: "Zwiebel, fein gehackt"
     note: "1 Zwiebel, fein gehackt"
   - amount: 3
-    unit: "Zehen"
+    unit: "Zehe"
     name: "Knoblauch, gequetscht"
     note: "3 Zehen Knoblauch, gequetscht"
   - amount: 2
@@ -54,10 +54,9 @@ ingredients:
     unit: "g"
     name: "Champignons, kleine Würfel"
     note: "250 g Champignons, kleine Würfel"
-  - amount: 2
-    unit: "bis"
-    name: "3 getrocknete Shiitakepilze, eingeweicht, in kleine Würfel"
-    note: "2 bis 3 getrocknete Shiitakepilze, eingeweicht, in kleine Würfel"
+  - amount: 3
+    name: "getrocknete Shiitakepilze, eingeweicht, in kleine Würfel"
+    note: "2–3"
   - amount: 3
     unit: "dl"
     name: "Weisswein (Menge nach belieben)"
@@ -66,24 +65,24 @@ ingredients:
     unit: "Blatt"
     name: "Nori, in Küchensieb"
     note: "1 Blatt Nori, in Küchensieb"
+  - amount: 2
+    unit: "dl"
+    name: "Rahm (optional)"
+    note: "1–2"
   - amount: 1
-    unit: "bis"
-    name: "2 dl Rahm (optional)"
-    note: "1 bis 2 dl Rahm (optional)"
-  - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Hefeflocken"
     note: "1 Teelöffel Hefeflocken"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Zucker"
     note: "1/2 Teelöffel Zucker"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Pfeffer, bzw. nach Geschmack"
     note: "2 Prisen Pfeffer, bzw. nach Geschmack"
   - amount: ~
@@ -99,7 +98,7 @@ ingredients:
     name: "Lauch"
     note: "Lauch"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Fischsauce, vegetarisch"
     note: "1 Esslöffel Fischsauce, vegetarisch"
 steps:

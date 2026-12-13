@@ -18,10 +18,10 @@ ingredients:
     unit: "g"
     name: "Gemüsebrühe (separat erhitzen, mit 1 Teelöffel Salz > falls selbst gemacht)"
     note: "790 g Gemüsebrühe (separat erhitzen, mit 1 Teelöffel Salz > falls selbst gemacht)"
-  - amount: ~
-    unit: ~
-    name: "ca. 1dl Weisswein"
-    note: "ca. 1dl Weisswein"
+  - amount: 1
+    unit: "dl"
+    name: "Weisswein"
+    note: "ca."
   - amount: 1
     unit: ~
     name: "Lauch"
@@ -35,19 +35,17 @@ ingredients:
     name: "Zitrone"
     note: "1 Zitrone"
   - amount: 1
-    unit: "grosse"
     name: "Zwiebel"
-    note: "1 grosse Zwiebel"
+    note: "grosse"
+  - amount: 3
+    name: "Knoblauchzehen"
+    note: "2–3"
   - amount: 2
-    unit: "bis"
-    name: "3 Knoblauchzehen"
-    note: "2 bis 3 Knoblauchzehen"
-  - amount: 1
-    unit: "bis"
-    name: "2 Esslöffel Butter (bzw. je nach gewünschten Geschmack)"
-    note: "1 bis 2 Esslöffel Butter (bzw. je nach gewünschten Geschmack)"
+    unit: "EL"
+    name: "Butter (bzw. je nach gewünschten Geschmack)"
+    note: "1–2"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 50
@@ -59,7 +57,7 @@ ingredients:
     name: "Pfeffer"
     note: "1 Prise Pfeffer"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "2 Prisen Salz"
   - amount: 1

@@ -15,9 +15,8 @@ ingredients:
     name: "Zucker, in Pfanne karemalisiert"
     note: "33 g Zucker, in Pfanne karemalisiert"
   - amount: 1
-    unit: "kleine"
     name: "Zwiebel, grob gehackt"
-    note: "1 kleine Zwiebel, grob gehackt"
+    note: "kleine"
   - amount: 400
     unit: "g"
     name: "Pelati, püriert, entkernt"
@@ -31,18 +30,18 @@ ingredients:
     name: "Rotweinessig"
     note: "40 g Rotweinessig"
   - amount: 1
-    unit: "Messerspitze"
+    unit: "Prise"
     name: "Zimt"
     note: "1 Messerspitze Zimt"
   - amount: 1
-    unit: "Messerspitze"
+    unit: "Prise"
     name: "Chilipulver"
     note: "1 Messerspitze Chilipulver"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz bzw. nach Geschmack"
     note: "1/2 Teelöffel Salz, bzw. nach Geschmack"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Paprika, geröstet und Geschält"
     note: "1/2 Paprika, geröstet und Geschält"

@@ -33,11 +33,13 @@ ingredients:
     name: "Spinat"
     note: "gehackt"
   -
-    unit: "eine Handvoll"
+    amount: 1
+    unit: "Handvoll"
     name: "Kirschtomaten"
     note: "halbiert"
   -
-    unit: "eine Handvoll"
+    amount: 1
+    unit: "Handvoll"
     name: "Frühlingszwiebeln"
     note: "in Scheiben geschnitten"
   -

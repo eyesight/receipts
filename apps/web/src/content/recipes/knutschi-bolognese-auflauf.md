@@ -26,7 +26,7 @@ ingredients:
   - amount: "2"
     name: "Karotten"
   - amount: "3"
-    unit: "Stangen"
+    unit: "Stange"
     name: "Stangensellerie"
   - amount: "1"
     name: "Zwiebel"

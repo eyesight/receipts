@@ -11,11 +11,11 @@ difficulty: ~
 image: "/images/recipes/107225c531d43544a02bdcfc94595d48f19.png"
 ingredients:
   - amount: 4
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mayonaise"
     note: "4 Esslöffel Mayonaise"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1 Teelöffel Paprika, geräuchert"
   - amount: 1
@@ -31,11 +31,11 @@ ingredients:
     name: "Eine Prise Pfeffer, bzw. nach Gaschmack"
     note: "Eine Prise Pfeffer, bzw. nach Gaschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Essig"
     note: "1 Teelöffel Essig"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Tomatenmark"
     note: "1/2 Teelöffel Tomatenmark"
 steps:

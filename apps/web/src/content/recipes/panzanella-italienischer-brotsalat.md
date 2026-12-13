@@ -39,9 +39,9 @@ ingredients:
     unit: "g"
     name: "Tomaten, verschiedene"
     note: "150 g Tomaten, verschiedene"
-  - amount: ~
+  - amount: 1
     unit: ~
-    name: "– 1 Knoblauchzehen, fein gehackt"
+    name: "Knoblauchzehen, fein gehackt"
     note: "– 1 Knoblauchzehen, fein gehackt"
   - amount: 10
     unit: "g"

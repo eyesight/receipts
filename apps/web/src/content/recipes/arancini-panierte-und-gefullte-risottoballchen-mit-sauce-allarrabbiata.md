@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/107a40f619186184d8f943519e4389cfb7b.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 1
@@ -68,7 +68,7 @@ ingredients:
     note: "Bratbutter"
   - amount: ~
     unit: ~
-    name: "– Kaltes Risottoreis, vom Vortag oder 2 bis 3 Stunden abgekühlt"
+    name: "Kaltes Risottoreis, vom Vortag oder 2 bis 3 Stunden abgekühlt"
     note: "– Kaltes Risottoreis, vom Vortag oder 2 bis 3 Stunden abgekühlt"
   - amount: 0.5
     unit: ~
@@ -91,25 +91,24 @@ ingredients:
     name: "Wasser, zum benetzen/waschen der Hände"
     note: "1 Schale Wasser, zum benetzen/waschen der Hände"
   - amount: 2
-    unit: "Knoblauchzehen"
-    name: "sehr fein gehakt"
+    name: "Knoblauchzehen sehr fein gehakt"
     note: "2 Knoblauchzehen sehr fein gehakt"
-  - amount: ~
-    unit: ~
-    name: "– ca. 1 Bund Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
-    note: "– ca. 1 Bund Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
+  - amount: 1
+    unit: "Bund"
+    name: "Petersilie. Stile sehr fein gehakt, Blätter fein gehakt zum dekorieren"
+    note: "ca."
   - amount: 3
     unit: ~
     name: "Chilis, sehr fein gehackt"
     note: "3 Chilis, sehr fein gehackt"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Pelati (800 g)"
     note: "1 Büchse Pelati (800 g)"
   - amount: 3
-    unit: "grosse"
-    name: "Prisen Salz"
-    note: "3 grosse Prisen Salz"
+    unit: "Prise"
+    name: "Salz"
+    note: "grosse"
   - amount: ~
     unit: ~
     name: "Pfeffer"

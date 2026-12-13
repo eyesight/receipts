@@ -16,7 +16,7 @@ ingredients:
     name: "Bulgur, ca. 0.5 h eingeweicht (bzw. bis Bissfest) in Mischung von Wasser und Zitronensaft"
     note: "250 g Bulgur, ca. 0.5 h eingeweicht (bzw. bis Bissfest) in Mischung von Wasser und Zitronensaft"
   - amount: 3
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie, sehr fein gehackt"
     note: "3 Bündel Petersilie, sehr fein gehackt"
   - amount: 2
@@ -27,16 +27,16 @@ ingredients:
     unit: ~
     name: "Etwas Minze, grob gehackt"
     note: "Etwas Minze, grob gehackt"
-  - amount: ~
-    unit: ~
-    name: "ca. 300 g Tomaten, entkernt und sehr klein gewürfelt"
-    note: "ca. 300 g Tomaten, entkernt und sehr klein gewürfelt"
+  - amount: 300
+    unit: "g"
+    name: "Tomaten, entkernt und sehr klein gewürfelt"
+    note: "ca."
   - amount: 1
     unit: ~
     name: "Gurke, sehr klein gewürfelt (optional)"
     note: "1 Gurke, sehr klein gewürfelt (optional)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz bzw. nach Geschmack"
     note: "1 Teelöffel Salz, bzw. nach Geschmack"
   - amount: ~
@@ -44,15 +44,15 @@ ingredients:
     name: "Pfeffer, nach Geschmack"
     note: "Pfeffer, nach Geschmack"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenmark"
     note: "2 Esslöffel Tomatenmark"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver"
     note: "1 Teelöffel Paprikapulver"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel, gemörsert"
     note: "1 Teelöffel Kreuzkümmel, gemörsert"
   - amount: ~
@@ -64,11 +64,11 @@ ingredients:
     name: "Etwas Olivenöl"
     note: "Etwas Olivenöl"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Koriander"
     note: "1 Bündel Koriander"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zwiebelpulver"
     note: "1 Teelöffel Zwiebelpulver"
   - amount: 1

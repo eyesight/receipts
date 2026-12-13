@@ -27,7 +27,7 @@ ingredients:
     name: "Knoblauchzehe"
     note: "1 Knoblauchzehe"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "1 Esslöffel Olivenöl"
   - amount: 1
@@ -43,7 +43,7 @@ ingredients:
     name: "Zitronensaft, bzw. nach Geschmack"
     note: "1 Schuss Zitronensaft, bzw. nach Geschmack"
   - amount: 5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Wasser, aufgefangenes Pilzwasser"
     note: "5 Esslöffel Wasser, aufgefangenes Pilzwasser"
 steps:

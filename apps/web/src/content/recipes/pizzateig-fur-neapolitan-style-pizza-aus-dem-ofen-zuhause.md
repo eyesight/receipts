@@ -18,10 +18,10 @@ ingredients:
     unit: "g"
     name: "Trockenhefe"
     note: "3 g Trockenhefe"
-  - amount: 3
-    unit: "bis"
-    name: "4 g flüssiger Honig"
-    note: "3 bis 4 g flüssiger Honig"
+  - amount: 4
+    unit: "g"
+    name: "flüssiger Honig"
+    note: "3–4"
   - amount: 470
     unit: "g"
     name: "Pizzamehl"
@@ -39,11 +39,10 @@ ingredients:
     name: "Pizzamehl"
     note: "248 g Pizzamehl"
   - amount: 2
-    unit: "Pelati"
-    name: "(aus der Dose, ca. 300g)"
+    name: "Pelati (aus der Dose, ca. 300g)"
     note: "2 Pelati (aus der Dose, ca. 300g)"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "2 Prisen Salz"
   - amount: ~

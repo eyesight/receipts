@@ -11,19 +11,19 @@ difficulty: ~
 image: "/images/recipes/107e1408b925b3941d0b045320787b7d50c.png"
 ingredients:
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Essig"
     note: "1 Esslöffel Essig"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zucker"
     note: "2 Teelöffel Zucker"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Salz"
     note: "1/2 Teelöffel Salz"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Oystersauce"
     note: "1 Teelöffel Oystersauce"
   - amount: 140
@@ -31,7 +31,7 @@ ingredients:
     name: "Orangensaft"
     note: "140 ml Orangensaft"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "stärke in Wasser aufgelöst"
     note: "1 Teelöffel stärke in Wasser aufgelöst"
   - amount: ~
@@ -39,11 +39,11 @@ ingredients:
     name: "Orangenschale, in feine Streifen"
     note: "Orangenschale, in feine Streifen"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mehl"
     note: "3 Esslöffel Mehl"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Stärke"
     note: "1 Esslöffel Stärke"
   - amount: 0.5
@@ -51,7 +51,7 @@ ingredients:
     name: "Eier"
     note: "0.5 Eier"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Öl"
     note: "1 Esslöffel Öl"
   - amount: ~

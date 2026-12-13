@@ -11,35 +11,35 @@ difficulty: ~
 image: "/images/recipes/1074aee7ecb863c4cec8e19024279dfa4ce.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
-  - amount: ~
+  - amount: 1
     unit: ~
-    name: "– 1 Zwiebel, fein gewürfelt"
+    name: "Zwiebel, fein gewürfelt"
     note: "– 1 Zwiebel, fein gewürfelt"
-  - amount: ~
+  - amount: 1
     unit: ~
-    name: "– 1 Karotte, fein gewürfelt"
+    name: "Karotte, fein gewürfelt"
     note: "– 1 Karotte, fein gewürfelt"
-  - amount: ~
-    unit: ~
-    name: "– 1 Stange Sellerie, fein gewürfelt"
+  - amount: 1
+    unit: "Stange"
+    name: "Sellerie, fein gewürfelt"
     note: "– 1 Stange Sellerie, fein gewürfelt"
   - amount: 200
     unit: "g"
     name: "Sojahack"
     note: "200 g Sojahack"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "1 Esslöffel Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1 Teelöffel Paprika, geräuchert"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Liquid Smoke"
     note: "0.5 Teelöffel Liquid smoke"
   - amount: 7
@@ -51,7 +51,7 @@ ingredients:
     name: "Pelati"
     note: "800 g Pelati"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenkonzentrat"
     note: "2 Esslöffel Tomatenkonzentrat"
   - amount: 3
@@ -59,15 +59,14 @@ ingredients:
     name: "Gemüsebrühe, selbstgemachte"
     note: "3 dl Gemüsebrühe, selbstgemachte"
   - amount: 5
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "5 Prisen Salz, bzw. nach Geschmack"
   - amount: 2
-    unit: "Pfeffer"
     name: "Pfeffer, bzw. nach Geschmack"
     note: "2 Pfeffer Pfeffer, bzw. nach Geschmack"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Chiliflocken"
     note: "1/2 Teelöffel Chiliflocken"
   - amount: 1
@@ -75,15 +74,14 @@ ingredients:
     name: "Rotwein, oder Weisser"
     note: "1 dl Rotwein, oder Weisser"
   - amount: 2
-    unit: "Lorberblätter"
-    name: "(Optional)"
+    name: "Lorberblätter (Optional)"
     note: "2 Lorberblätter (optional)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Thymian (optional)"
     note: "1 Teelöffel Thymian (optional)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Rosmarin (optional)"
     note: "1 Teelöffel Rosmarin (optional)"
   - amount: 5

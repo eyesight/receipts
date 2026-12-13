@@ -10,16 +10,16 @@ cookTime: 20
 difficulty: ~
 image: "/images/recipes/107d9283cce79a54311bc29e618327bed0c.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "200g Austernpilze"
+  - amount: 200
+    unit: "g"
+    name: "Austernpilze"
     note: "200g Austernpilze"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mehl, zum benetzen der Pilze"
     note: "2 Esslöffel Mehl, zum benetzen der Pilze"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "0.5 Teelöffel Paprika, geräuchert"
   - amount: 1
@@ -27,15 +27,15 @@ ingredients:
     name: "Kreuzkümmel"
     note: "1 Prise Kreuzkümmel"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "0.5 Teelöffel Salz"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Knoblauchpulver"
     note: "0.5 Teelöffel Knoblauchpulver"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zwiebelpulver"
     note: "0.5 Teelöffel Zwiebelpulver"
   - amount: ~
@@ -67,11 +67,11 @@ ingredients:
     name: "Tomate"
     note: "1 Tomate"
   - amount: 0.5
-    unit: "Bündel"
+    unit: "Bund"
     name: "Koriander"
     note: "0.5 Bündel Koriander"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "1 Esslöffel Olivenöl"
   - amount: ~
@@ -79,7 +79,7 @@ ingredients:
     name: "Salz, nach Geschmack"
     note: "Salz, nach Geschmack"
   - amount: 240
-    unit: ~
+    unit: "g"
     name: "Maismehl"
     note: "240 Maismehl"
   - amount: 177
@@ -111,7 +111,7 @@ ingredients:
     name: "Hafermilch"
     note: "90 g Hafermilch"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Apfelessig"
     note: "1 Teelöffel Apfelessig"
   - amount: 25
@@ -127,23 +127,23 @@ ingredients:
     name: "Butter"
     note: "6 g Butter"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Ahornsirup"
     note: "1 Teelöffel Ahornsirup"
   - amount: 0.25
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Knoblauchpulver"
     note: "0.25 Teelöffel Knoblauchpulver"
   - amount: 0.25
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Weissweinessig"
     note: "0.25 Teelöffel Weissweinessig"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver, geräuchert"
     note: "0.5 Teelöffel Paprikapulver, geräuchert"
   - amount: 0.25
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Liquid Smoke"
     note: "0.25 Teelöffel Liquid Smoke"
   - amount: ~
@@ -151,7 +151,7 @@ ingredients:
     name: "Pfeffer"
     note: "Pfeffer"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "0.5 Teelöffel Sojasauce"
 steps:
