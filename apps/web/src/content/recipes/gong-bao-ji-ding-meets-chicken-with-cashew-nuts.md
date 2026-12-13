@@ -11,29 +11,27 @@ difficulty: ~
 image: "/images/recipes/107d377c06a46134bd68cffd893dd6915b8.png"
 ingredients:
   - amount: 1
-    unit: "Pack"
+    unit: "Packung"
     name: "Planted Chicken"
     note: "1 Pack Planted Chicken"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Stärke"
     note: "3 Teelöffel Stärke"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "1 Teelöffel Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kochwein (Shaoxing) (falls nicht vorhanden mit Sake ersetzen)"
     note: "1 Teelöffel Kochwein (Shaoxing) (falls nicht vorhanden mit Sake ersetzen)"
   - amount: 1
-    unit: "Peperoni"
-    name: "(am besten Grün, Gelb, Rot) in grobe Stücke von ca 2 bis 3 cm."
+    name: "Peperoni (am besten Grün, Gelb, Rot) in grobe Stücke von ca 2 bis 3 cm."
     note: "1 Peperoni (am besten Grün, Gelb, Rot) in grobe Stücke von ca 2 bis 3 cm."
   - amount: 1
-    unit: "grosse"
     name: "Zwiebel in grobe Stücke"
-    note: "1 grosse Zwiebel in grobe Stücke"
+    note: "grosse"
   - amount: ~
     unit: ~
     name: "Brokkoli (optional)"
@@ -43,11 +41,11 @@ ingredients:
     name: "Frühlingszwiebeln, (in ca. 1 cm Stücke geschnitten) (optional)"
     note: "Frühlingszwiebeln, (in ca. 1 cm Stücke geschnitten) (optional)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Cashew (optional)"
     note: "2 Esslöffel Cashew (optional)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Erdnüsse (optional)"
     note: "2 Esslöffel Erdnüsse (optional)"
   - amount: 2
@@ -59,31 +57,30 @@ ingredients:
     name: "Ingwer, in Scheiben"
     note: "4 cm Ingwer, in Scheiben"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sichuan Pfeffer"
     note: "1 Teelöffel Sichuan Pfeffer"
   - amount: 8
-    unit: "grosse"
     name: "getrocknete Chilis, entkernt, in 1 cm Stücke"
-    note: "8 grosse getrocknete Chilis, entkernt, in 1 cm Stücke"
+    note: "grosse"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zucker"
     note: "2 Teelöffel Zucker"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Fischsauce (eigentlich Oystersauce)"
     note: "2 Esslöffel Fischsauce (eigentlich Oystersauce)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Essig, schwarzer"
     note: "2 Esslöffel Essig, schwarzer"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "3 Teelöffel Sojasauce"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sesamöl (optional)"
     note: "2 Teelöffel Sesamöl (optional)"
   - amount: ~

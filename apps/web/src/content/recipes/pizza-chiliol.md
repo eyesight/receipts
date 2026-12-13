@@ -11,35 +11,34 @@ difficulty: ~
 image: "/images/recipes/10753ba0d4ff0cb4804b29522ddbaa4c65b.jpg"
 ingredients:
   - amount: 10
-    unit: "getrocknete"
-    name: "Chilis (Arbol), in Mixer zu Flocken verarbeitet"
+    name: "getrocknete Chilis (Arbol), in Mixer zu Flocken verarbeitet"
     note: "10 getrocknete Chilis (Arbol), in Mixer zu Flocken verarbeitet"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Koriandersamen"
     note: "1/2 Teelöffel Koriandersamen"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Senfkörner"
     note: "1/2 Teelöffel Senfkörner"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Thymian"
     note: "1/2 Teelöffel Thymian"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Oregano"
     note: "1/2 Teelöffel Oregano"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Wachholderbeeren"
     note: "1/2 Teelöffel Wachholderbeeren"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Pfefferkörner"
     note: "1/2 Teelöffel Pfefferkörner"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Majoran"
     note: "1/2 Teelöffel Majoran"
 steps:

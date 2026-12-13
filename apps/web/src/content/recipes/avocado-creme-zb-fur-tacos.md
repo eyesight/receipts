@@ -19,15 +19,14 @@ ingredients:
     name: "Kokoscreme"
     note: "90 g Kokoscreme"
   - amount: 10
-    unit: "frischer"
-    name: "Koriander"
+    name: "frischer Koriander"
     note: "10 frischer Koriander"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.25
+    unit: "TL"
     name: "Salz"
     note: "1/4 Teelöffel Salz"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Wasser"
     note: "1 Teelöffel Wasser"
 steps:

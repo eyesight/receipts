@@ -11,15 +11,15 @@ difficulty: ~
 image: "/images/recipes/10741083e1062694cacaef759b1a706f350.png"
 ingredients:
   - amount: 2
-    unit: "blöcke"
+    unit: "Block"
     name: "Tofu, (gewürfelt, Wasser abgetupft)"
     note: "2 blöcke Tofu, (gewürfelt, Wasser abgetupft)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Stärke"
     note: "2 Esslöffel Stärke"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
   - amount: 120
@@ -27,40 +27,38 @@ ingredients:
     name: "Wasser"
     note: "120 ml Wasser"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "2 Esslöffel Sojasauce"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Ahornsirup"
     note: "1 Esslöffel Ahornsirup"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sesamsamen, geröstet"
     note: "1 Esslöffel Sesamsamen, geröstet"
-  - amount: 1
-    unit: "Esslöffel"
+  - amount: 0.5
+    unit: "EL"
     name: "Sesamöl"
     note: "1/2 Esslöffel Sesamöl"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Speisestärke"
     note: "1 Teelöffel Speisestärke"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Shaoxinwein, optional"
     note: "1 Esslöffel Shaoxinwein, optional"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Ingwer, fein gehackt"
     note: "1 Esslöffel Ingwer, fein gehackt"
   - amount: 1
-    unit: "rote"
-    name: "Peperoni, in groben Stücken"
+    name: "rote Peperoni, in groben Stücken"
     note: "1 rote Peperoni, in groben Stücken"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, in groben Stücken"
+    name: "rote Zwiebel, in groben Stücken"
     note: "1 rote Zwiebel, in groben Stücken"
   - amount: ~
     unit: ~

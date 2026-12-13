@@ -18,12 +18,12 @@ ingredients:
     unit: ~
     name: "Schalotte, oder Zwiebel, klein"
     note: "1 Schalotte, oder Zwiebel, klein"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Knoblauchzehe"
     note: "1/2 Knoblauchzehe"
   - amount: 150
-    unit: ~
+    unit: "g"
     name: "Babyspinat"
     note: "150 Babyspinat"
   - amount: ~

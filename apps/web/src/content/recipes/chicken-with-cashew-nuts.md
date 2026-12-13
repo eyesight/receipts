@@ -11,43 +11,40 @@ difficulty: ~
 image: "/images/recipes/107a0dafc62baad45f7a5b4d69e4088b039.png"
 ingredients:
   - amount: 1
-    unit: "Pack"
+    unit: "Packung"
     name: "Planted Chicken"
     note: "1 Pack Planted Chicken"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Stärke"
     note: "3 Teelöffel Stärke"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "1 Teelöffel Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kochwein (Shaoxing) (falls nicht vorhanden mit Sake ersetzen)"
     note: "1 Teelöffel Kochwein (Shaoxing) (falls nicht vorhanden mit Sake ersetzen)"
   - amount: 1
-    unit: "Peperoni"
-    name: "(am besten Grün, Gelb, Rot) in grobe Stücke von ca 2 bis 3 cm."
+    name: "Peperoni (am besten Grün, Gelb, Rot) in grobe Stücke von ca 2 bis 3 cm."
     note: "1 Peperoni (am besten Grün, Gelb, Rot) in grobe Stücke von ca 2 bis 3 cm."
   - amount: 1
-    unit: "grosse"
     name: "Zwiebel in grobe Stücke"
-    note: "1 grosse Zwiebel in grobe Stücke"
+    note: "grosse"
   - amount: 1
-    unit: "Brokkoli"
-    name: "(Optional)"
+    name: "Brokkoli (Optional)"
     note: "1 Brokkoli (optional)"
   - amount: 1
     unit: ~
     name: "Frühlingszwiebel, (in ca. 1 cm Stücke geschnitten) (optional)"
     note: "1 Frühlingszwiebel, (in ca. 1 cm Stücke geschnitten) (optional)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Cashew"
     note: "2 Esslöffel Cashew"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Erdnüsse (optional)"
     note: "2 Esslöffel Erdnüsse (optional)"
   - amount: 2
@@ -59,31 +56,30 @@ ingredients:
     name: "Ingwer, in Scheiben"
     note: "4 cm Ingwer, in Scheiben"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sichuan Pfeffer, in Mörser zerstossen"
     note: "1 Teelöffel Sichuan Pfeffer, in Mörser zerstossen"
   - amount: 8
-    unit: "grosse"
     name: "getrocknete Chilis, entkernt, in 1 cm Stücke"
-    note: "8 grosse getrocknete Chilis, entkernt, in 1 cm Stücke"
+    note: "grosse"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "2 Esslöffel Sojasauce"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Fischsauce (eigentlich Oystersauce)"
     note: "2 Esslöffel Fischsauce (eigentlich Oystersauce)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Kochwein (Shaoxing)"
     note: "2 Esslöffel Kochwein (Shaoxing)"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Weisweinessig"
     note: "2 Esslöffel Weisweinessig"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zucker"
     note: "2 Teelöffel Zucker"
   - amount: 120
@@ -91,7 +87,7 @@ ingredients:
     name: "Wasser oder Gemüsebrühe"
     note: "120 g Wasser oder Gemüsebrühe"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Stärke, in Wasser augelöst"
     note: "1 Teelöffel Stärke, in Wasser augelöst"
 steps:

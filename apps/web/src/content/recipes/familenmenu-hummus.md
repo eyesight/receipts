@@ -19,11 +19,11 @@ ingredients:
     name: "Knoblauchzehen"
     note: "1 Knoblauchzehen"
   - amount: 4
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Zitronensaft"
     note: "4 Esslöffel Zitronensaft"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tahini"
     note: "2 Esslöffel Tahini"
   - amount: 1

@@ -59,7 +59,7 @@ ingredients:
     name: "Sesamöl"
     group: "Pfanne"
   -
-    unit: "Zehen"
+    unit: "Zehe"
     name: "Knoblauchzehen"
     note: "3–5 Zehen"
     group: "Pfanne"

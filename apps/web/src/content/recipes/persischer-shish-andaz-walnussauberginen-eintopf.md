@@ -26,17 +26,17 @@ ingredients:
     unit: "g"
     name: "Walnüsse, fein gemahlen"
     note: "250 g Walnüsse, fein gemahlen"
-  - amount: ~
-    unit: ~
-    name: "½ TL Zimt"
+  - amount: 0.5
+    unit: "TL"
+    name: "Zimt"
     note: "½ TL Zimt"
-  - amount: ~
-    unit: ~
-    name: "½ TL gemahlener schwarzer Pfeffer"
+  - amount: 0.5
+    unit: "TL"
+    name: "gemahlener schwarzer Pfeffer"
     note: "½ TL gemahlener schwarzer Pfeffer"
-  - amount: ~
-    unit: ~
-    name: "¼ TL Kurkuma"
+  - amount: 0.25
+    unit: "TL"
+    name: "Kurkuma"
     note: "¼ TL Kurkuma"
   - amount: 2
     unit: "EL"

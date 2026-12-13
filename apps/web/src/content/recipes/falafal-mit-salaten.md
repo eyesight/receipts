@@ -11,13 +11,11 @@ difficulty: ~
 image: "/images/recipes/107bf3913266c7749fbb97790c28d1d8ecd.png"
 ingredients:
   - amount: 2
-    unit: "Tomaten"
-    name: "fein gehackt"
+    name: "Tomaten fein gehackt"
     note: "2 Tomaten fein gehackt"
   - amount: 2
-    unit: "kleine"
     name: "Gurken, klein Gewürfelt"
-    note: "2 kleine Gurken, klein Gewürfelt"
+    note: "kleine"
   - amount: ~
     unit: ~
     name: "Peperoni Grün fein gehackt"
@@ -26,7 +24,7 @@ ingredients:
     unit: ~
     name: "Zwiebel, sehr fein gehackt"
     note: "1 Zwiebel, sehr fein gehackt"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Zitrone"
     note: "1/2 Zitrone"
@@ -39,11 +37,11 @@ ingredients:
     name: "Chiliflocken"
     note: "1 Prise Chiliflocken"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie, sehr fein gehackt"
     note: "1 Bündel Petersilie, sehr fein gehackt"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sesampaste"
     note: "2 Esslöffel Sesampaste"
   - amount: ~

@@ -58,13 +58,13 @@ ingredients:
     unit: "EL"
     name: "Sesam, geröstet"
     note: "1 EL Sesam, geröstet"
-  - amount: ~
+  - amount: 0.5
     unit: ~
-    name: "½ Nori-Blatt im Mixer- fein zerkleinern und davon 2 TL verwenden"
+    name: "Nori-Blatt im Mixer- fein zerkleinern und davon 2 TL verwenden"
     note: "½ Nori-Blatt im Mixer- fein zerkleinern und davon 2 TL verwenden"
-  - amount: ~
-    unit: ~
-    name: "1½ EL Röstzwiebeln, grob zerkrümelt"
+  - amount: 1.5
+    unit: "EL"
+    name: "Röstzwiebeln, grob zerkrümelt"
     note: "1½ EL Röstzwiebeln, grob zerkrümelt"
   - amount: 20
     unit: "g"

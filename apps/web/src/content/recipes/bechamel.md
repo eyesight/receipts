@@ -18,10 +18,10 @@ ingredients:
     unit: "g"
     name: "Mehl"
     note: "100 g Mehl"
-  - amount: ~
-    unit: ~
-    name: "ca. 1 Liter Milch"
-    note: "ca. 1 Liter Milch"
+  - amount: 1
+    unit: "l"
+    name: "Milch"
+    note: "ca."
   - amount: ~
     unit: ~
     name: "Muskat (nach Geschmack)"

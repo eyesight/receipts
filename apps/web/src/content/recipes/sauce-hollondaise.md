@@ -14,25 +14,25 @@ ingredients:
     unit: ~
     name: "Eigelb"
     note: "2 Eigelb"
-  - amount: ~
-    unit: ~
-    name: "– 2 g Wasser"
+  - amount: 2
+    unit: "g"
+    name: "Wasser"
     note: "– 2 g Wasser"
-  - amount: ~
-    unit: ~
-    name: "– 1 g Zucker"
+  - amount: 1
+    unit: "g"
+    name: "Zucker"
     note: "– 1 g Zucker"
-  - amount: ~
-    unit: ~
-    name: "– 1 Prise Salz"
+  - amount: 1
+    unit: "Prise"
+    name: "Salz"
     note: "– 1 Prise Salz"
-  - amount: ~
-    unit: ~
-    name: "– 3.5 g Zitronensaft"
+  - amount: 3.5
+    unit: "g"
+    name: "Zitronensaft"
     note: "– 3.5 g Zitronensaft"
-  - amount: ~
-    unit: ~
-    name: "– 90 g Butter"
+  - amount: 90
+    unit: "g"
+    name: "Butter"
     note: "– 90 g Butter"
 steps:
   - order: 1

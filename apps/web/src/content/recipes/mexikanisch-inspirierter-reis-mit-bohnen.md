@@ -15,15 +15,15 @@ ingredients:
     name: "Basmatireis"
     note: "250 g Basmatireis"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Pelati, 400g püriert"
     note: "1 Büchse Pelati, 400g püriert"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Kidneybohnen, abgespühlt und abgetropft"
     note: "1 Büchse Kidneybohnen, abgespühlt und abgetropft"
-  - amount: 3
-    unit: "Teelöffel"
+  - amount: 0.75
+    unit: "TL"
     name: "Salz"
     note: "3/4 Teelöffel Salz"
   - amount: ~
@@ -31,19 +31,19 @@ ingredients:
     name: "Pfefffer"
     note: "Pfefffer"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "1 Teelöffel Kreuzkümmel"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chilipulver"
     note: "1 Teelöffel Chilipulver"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver"
     note: "1 Teelöffel Paprikapulver"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1/2 Teelöffel Paprika, geräuchert"
   - amount: 1
@@ -51,7 +51,7 @@ ingredients:
     name: "Oregano"
     note: "1 Prise Oregano"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
 steps:

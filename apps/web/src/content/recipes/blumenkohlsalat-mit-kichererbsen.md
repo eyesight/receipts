@@ -15,11 +15,10 @@ ingredients:
     name: "Blumenkohl, in Röschen geschnitten"
     note: "1 Kopf Blumenkohl, in Röschen geschnitten"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, in 1 cm dicke Scheiben geschnitten"
+    name: "rote Zwiebel, in 1 cm dicke Scheiben geschnitten"
     note: "1 rote Zwiebel, in 1 cm dicke Scheiben geschnitten"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "(30 ml) Olivenöl"
     note: "2 Esslöffel (30 ml) Olivenöl"
   - amount: ~
@@ -27,11 +26,11 @@ ingredients:
     name: "Salz, nach Geschmack"
     note: "Salz, nach Geschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "1 Teelöffel Kreuzkümmel"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "gemahlener Koriander"
     note: "1 Teelöffel gemahlener Koriander"
   - amount: 1
@@ -39,7 +38,7 @@ ingredients:
     name: "Kichererbsen, abgetropft und abgespült"
     note: "1 Dose Kichererbsen, abgetropft und abgespült"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sumach"
     note: "1 Teelöffel Sumach"
   - amount: 100

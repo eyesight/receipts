@@ -24,11 +24,11 @@ ingredients:
     name: "Orangensaft"
     note: "50 ml Orangensaft"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mandelmus"
     note: "3 Esslöffel Mandelmus"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Rapsöl"
     note: "2 Esslöffel Rapsöl"
   - amount: 100

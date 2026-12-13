@@ -22,12 +22,12 @@ ingredients:
     unit: "g"
     name: "Lauch"
     note: "5 g Lauch"
-  - amount: ~
-    unit: ~
-    name: "30g Pecorino"
+  - amount: 30
+    unit: "g"
+    name: "Pecorino"
     note: "30g Pecorino"
   - amount: 8
-    unit: "Blätter"
+    unit: "Blatt"
     name: "Basilikum"
     note: "8 Blätter Basilikum"
   - amount: ~

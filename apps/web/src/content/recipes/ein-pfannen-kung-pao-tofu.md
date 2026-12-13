@@ -98,10 +98,10 @@ ingredients:
     name: "Zwiebel"
     note: "gehackt"
     group: "Gemüse & Aromaten"
-  - amount: "0.5"
-    unit: "Tasse"
+  - amount: 125
+    unit: "g"
     name: "Paprika"
-    note: "gehackt, oder Gemüse nach Wahl"
+    note: "0,5 Tasse, gehackt, oder Gemüse nach Wahl"
     group: "Gemüse & Aromaten"
   - amount: "2"
     unit: "TL"

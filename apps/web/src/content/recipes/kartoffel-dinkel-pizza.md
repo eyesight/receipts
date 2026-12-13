@@ -32,7 +32,7 @@ ingredients:
     name: "Olivenöl"
     group: "Teig"
   - amount: "0.5"
-    unit: "Pck."
+    unit: "Packung"
     name: "Backpulver"
     group: "Teig"
   -

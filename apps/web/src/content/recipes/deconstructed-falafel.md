@@ -18,8 +18,8 @@ ingredients:
     unit: "Prise"
     name: "Paprikapulver"
     note: "1 Prise Paprikapulver"
-  - amount: 1
-    unit: "Teellöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Koriandersamen"
     note: "1/2 Teellöffel Koriandersamen"
   - amount: 1
@@ -27,11 +27,11 @@ ingredients:
     name: "Salz"
     note: "1 Prise Salz"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Koriander"
     note: "0.5 Teelöffel Koriander"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kardamom"
     note: "0.5 Teelöffel Kardamom"
   - amount: 1
@@ -47,16 +47,15 @@ ingredients:
     name: "Tomaten"
     note: "2 Tomaten"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Koriander"
     note: "1 Bündel Koriander"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie"
     note: "1 Bündel Petersilie"
   - amount: 1
-    unit: "Knoblauchzehe"
-    name: "fein gehackt"
+    name: "Knoblauchzehe fein gehackt"
     note: "1 Knoblauchzehe fein gehackt"
   - amount: 1
     unit: "Prise"
@@ -71,11 +70,11 @@ ingredients:
     name: "Zitronensaft"
     note: "1 Schuss Zitronensaft"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "1 Esslöffel Olivenöl"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 1

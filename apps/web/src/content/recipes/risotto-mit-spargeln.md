@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/107e47da9afb9644ca996c5c19e6c315f4e.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bratbutter"
     note: "2 Esslöffel Bratbutter"
   - amount: 1
@@ -23,8 +23,7 @@ ingredients:
     name: "weisswein"
     note: "1 dl Weisswein"
   - amount: 5
-    unit: "Grüne"
-    name: "Spargeln"
+    name: "Grüne Spargeln"
     note: "5 Grüne Spargeln"
   - amount: 300
     unit: "g"

@@ -15,11 +15,10 @@ ingredients:
     name: "Ein Schuss Olivenöl"
     note: "Ein Schuss Olivenöl"
   - amount: 4
-    unit: "Rote"
-    name: "Zwiebeln, fein gehackt"
+    name: "Rote Zwiebeln, fein gehackt"
     note: "4 Rote Zwiebeln fein gehackt"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenpaste"
     note: "1 Esslöffel Tomatenpaste"
   - amount: 6
@@ -31,25 +30,25 @@ ingredients:
     name: "Tomaten, gehäutet und entkernt und mit Käsereibe gerieben"
     note: "5 Tomaten, gehäutet und entkernt und mit Käsereibe gerieben"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chili (Kashmiri), für die Farbe"
     note: "1 Teelöffel Chili (Kashmiri), für die Farbe"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika geräuchert, für etwas Raucharoma"
     note: "1 Teelöffel Paprika geräuchert, für etwas Raucharoma"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "etwas frischer Oregano, falls vorhanden"
     note: "1 Teelöffel etwas frischer Oregano, falls vorhanden"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "getrockneter Oregano"
     note: "2 Teelöffel getrockneter Oregano"
   - amount: 2
-    unit: "kleine"
-    name: "Dosen Mais oder 1 Mais ganz in ca. 2 cm dicke Scheiben geschnitten"
-    note: "2 kleine Dosen Mais oder 1 Mais ganz in ca. 2 cm dicke Scheiben geschnitten"
+    unit: "Dose"
+    name: "Mais oder 1 Mais ganz in ca. 2 cm dicke Scheiben geschnitten"
+    note: "kleine"
   - amount: 1
     unit: "Handvoll"
     name: "Weisse Bohnen eingeweicht und aufgekocht"
@@ -59,17 +58,15 @@ ingredients:
     name: "Süsskartoffeln, in Mundgerechte Stücke"
     note: "150 g Süsskartoffeln, in Mundgerechte Stücke"
   - amount: 3
-    unit: "Kartoffeln"
-    name: "geviertelt"
+    name: "Kartoffeln geviertelt"
     note: "3 Kartoffeln geviertelt"
   - amount: 80
     unit: "g"
     name: "Basmatireis"
     note: "80 g Basmatireis"
-  - amount: 1
-    unit: "bis"
-    name: "2 Tofu-Block, mariniert und gebacken"
-    note: "1 bis 2 Tofu-Block, mariniert und gebacken"
+  - amount: 2
+    name: "Tofu-Block, mariniert und gebacken"
+    note: "1–2"
   - amount: 250
     unit: "ml"
     name: "Vollmilch (oder 125 ml Halbrahm und 125 ml Milch)"
@@ -91,7 +88,7 @@ ingredients:
     name: "ein paar Wirsingblätter"
     note: "ein paar Wirsingblätter"
   - amount: 2.5
-    unit: "L"
+    unit: "l"
     name: "Wasser"
     note: "2.5 L Wasser"
   - amount: 10
@@ -107,7 +104,7 @@ ingredients:
     name: "Noriblätter, im Küchensieb"
     note: "2 Noriblätter, im Küchensieb"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Agar"
     note: "1 Teelöffel Agar"
 steps:

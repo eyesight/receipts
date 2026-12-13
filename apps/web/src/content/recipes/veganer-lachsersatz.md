@@ -18,16 +18,16 @@ ingredients:
     unit: "ml"
     name: "Sojasauce"
     note: "30 ml Sojasauce"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Essig (Weiss oder Reis)"
     note: "1/2 Teelöffel Essig (Weiss oder Reis)"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.25
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1/4 Teelöffel Paprika, geräuchert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.25
+    unit: "TL"
     name: "Liquid Smoke (eher weniger)"
     note: "1/4 Teelöffel Liquid Smoke (eher weniger)"
   - amount: 1
@@ -39,7 +39,7 @@ ingredients:
     name: "etwas Kombu, zerbröselt"
     note: "etwas Kombu, zerbröselt"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Öl, am besten Leinöl"
     note: "1 Teelöffel Öl, am besten Leinöl"
   - amount: 2

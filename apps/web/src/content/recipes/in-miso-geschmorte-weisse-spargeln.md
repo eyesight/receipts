@@ -11,8 +11,7 @@ difficulty: ~
 image: "/images/recipes/107018f0044f58c78f99865a0aadee00581.png"
 ingredients:
   - amount: 8
-    unit: "Spargeln"
-    name: "(weisse)"
+    name: "Spargeln (weisse)"
     note: "8 Spargeln (weisse)"
   - amount: 1
     unit: ~

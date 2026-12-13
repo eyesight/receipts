@@ -30,12 +30,12 @@ ingredients:
     unit: "ml"
     name: "Zitronensaft"
     note: "70 ml Zitronensaft"
-  - amount: 1
-    unit: "bis"
-    name: "2 Löffel Olivenöl"
-    note: "1 bis 2 Löffel Olivenöl"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 2
+    unit: "EL"
+    name: "Olivenöl"
+    note: "1–2"
+  - amount: 0.5
+    unit: "TL"
     name: "Kreuzkümmel, fein gemalen"
     note: "1/2 Teelöffel Kreuzkümmel, fein gemalen"
   - amount: ~

@@ -23,12 +23,11 @@ ingredients:
     name: "Ingwer, geschält und fein gehackt"
     note: "45 g Ingwer, geschält und fein gehackt"
   - amount: 2
-    unit: "rote"
-    name: "Chilischoten, fein gehackt"
+    name: "rote Chilischoten, fein gehackt"
     note: "2 rote Chilischoten, fein gehackt"
   - amount: 30
-    unit: "frische"
-    name: "Curryblätter (nach Belieben)"
+    unit: "Blatt"
+    name: "frischer Curry (nach Belieben)"
     note: "30 frische Curryblätter (nach Belieben)"
   - amount: 1
     unit: "TL"
@@ -42,9 +41,9 @@ ingredients:
     unit: "TL"
     name: "gemahlener Koriander"
     note: "1 TL gemahlener Koriander"
-  - amount: ~
-    unit: ~
-    name: "½ TL gemahlene Kurkuma"
+  - amount: 0.5
+    unit: "TL"
+    name: "gemahlene Kurkuma"
     note: "½ TL gemahlene Kurkuma"
   - amount: 2
     unit: "TL"

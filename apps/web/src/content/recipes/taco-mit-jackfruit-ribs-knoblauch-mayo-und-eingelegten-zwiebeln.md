@@ -58,9 +58,8 @@ ingredients:
     unit: ~
     name: "Eine Prise Kreuzkümmel, im Mörser zerstossen"
     note: "Eine Prise Kreuzkümmel, im Mörser zerstossen"
-  - amount: 1
-    unit: "frischer"
-    name: "Knoblauchzehe, gepresst oder 1/4 Teelöffel Knoblauchpulver"
+  - amount: 0.5
+    name: "frischer Knoblauchzehe, gepresst oder 1/4 Teelöffel Knoblauchpulver"
     note: "1/2 frischer Knoblauchzehe, gepresst oder 1/4 Teelöffel Knoblauchpulver"
   - amount: ~
     unit: ~

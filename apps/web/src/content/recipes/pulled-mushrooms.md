@@ -10,41 +10,41 @@ cookTime: 20
 difficulty: ~
 image: "/images/recipes/10712760b7f2e5842748b5a46bd9b6dc8cf.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "– 250g Austernpilze, an Spitzen festhalten und mit Gabel einstechen und quasi abschaben."
+  - amount: 250
+    unit: "g"
+    name: "Austernpilze, an Spitzen festhalten und mit Gabel einstechen und quasi abschaben."
     note: "– 250g Austernpilze, an Spitzen festhalten und mit Gabel einstechen und quasi abschaben."
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Zwiebelpulver"
+  - amount: 1
+    unit: "TL"
+    name: "Zwiebelpulver"
     note: "– 1 Teelöffel Zwiebelpulver"
-  - amount: ~
-    unit: ~
-    name: "– 1/2 Teelöffel Knoblauchpulver"
+  - amount: 0.5
+    unit: "TL"
+    name: "Knoblauchpulver"
     note: "– 1/2 Teelöffel Knoblauchpulver"
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Paprika, geräuchert"
+  - amount: 1
+    unit: "TL"
+    name: "Paprika, geräuchert"
     note: "– 1 Teelöffel Paprika, geräuchert"
-  - amount: ~
-    unit: ~
-    name: "– 1 Teelöffel Kreuzkümmel"
+  - amount: 1
+    unit: "TL"
+    name: "Kreuzkümmel"
     note: "– 1 Teelöffel Kreuzkümmel"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Sojasauce"
+  - amount: 1
+    unit: "EL"
+    name: "Sojasauce"
     note: "– 1 Esslöffel Sojasauce"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Ahornsirup"
+  - amount: 1
+    unit: "EL"
+    name: "Ahornsirup"
     note: "– 1 Esslöffel Ahornsirup"
-  - amount: ~
-    unit: ~
-    name: "– 2 Teelöffel Tomatenmark"
+  - amount: 2
+    unit: "TL"
+    name: "Tomatenmark"
     note: "– 2 Teelöffel Tomatenmark"
-  - amount: ~
-    unit: ~
-    name: "– 1 Esslöffel Öl"
+  - amount: 1
+    unit: "EL"
+    name: "Öl"
     note: "– 1 Esslöffel Öl"
 steps:
   - order: 1

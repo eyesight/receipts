@@ -37,7 +37,7 @@ ingredients:
     name: "Sesamöl"
     group: "Sauce"
   - amount: "3.5"
-    unit: "Zehen"
+    unit: "Zehe"
     name: "Knoblauch"
     note: "gehackt (3-4 Zehen)"
     group: "Sauce"

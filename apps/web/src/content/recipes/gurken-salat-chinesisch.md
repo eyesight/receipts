@@ -15,27 +15,27 @@ ingredients:
     name: "Gurken, (Nostrano, entkernt und in grobe Stücke, oder 1 grosse normale Salatgurke)"
     note: "3 Gurken, (Nostrano, entkernt und in grobe Stücke, oder 1 grosse normale Salatgurke)"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Black Fungus, in heissem Wasser eingeweicht, grob zerstückelt"
     note: "1 Esslöffel Black Fungus, in heissem Wasser eingeweicht, grob zerstückelt"
   - amount: 4
     unit: ~
     name: "Cherrytomaten, halbiert"
     note: "4 Cherrytomaten, halbiert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.25
+    unit: "TL"
     name: "Salz"
     note: "1/4 Teelöffel Salz"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Zucker"
     note: "1/2 Teelöffel Zucker"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "1 Teelöffel Sojasauce"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Essig (schwarz)"
     note: "2 Teelöffel Essig (schwarz)"
   - amount: 1
@@ -43,13 +43,13 @@ ingredients:
     name: "Knoblauchzehen, fein gehackt"
     note: "1 Knoblauchzehen, fein gehackt"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sesamöl"
     note: "1 Teelöffel Sesamöl"
-  - amount: 1
-    unit: "bis"
-    name: "2 Esslöffel kaltes Wasser"
-    note: "1 bis 2 Esslöffel kaltes Wasser"
+  - amount: 2
+    unit: "EL"
+    name: "kaltes Wasser"
+    note: "1–2"
 steps:
   []
 images: []

@@ -50,12 +50,16 @@ ingredients:
     note: "ca. 1/4 Tasse"
     group: "Soße"
   -
-    unit: "2-3 TL"
+    amount: 3
+    unit: "TL"
     name: "Gochugaru (koreanische Chiliflocken)"
+    note: "2–3"
     group: "Soße"
   -
-    unit: "1-2 TL"
+    amount: 2
+    unit: "TL"
     name: "Zucker"
+    note: "1–2"
     group: "Soße"
   - amount: "0.5"
     unit: "EL"
@@ -66,9 +70,10 @@ ingredients:
     note: "nach Belieben"
     group: "Soße"
   -
-    unit: "2-3 Zehen"
+    amount: 3
+    unit: "Zehe"
     name: "Knoblauch"
-    note: "fein gehackt"
+    note: "2–3, fein gehackt"
     group: "Soße"
   - amount: "1"
     unit: "Handvoll"

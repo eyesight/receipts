@@ -23,23 +23,22 @@ ingredients:
     name: "Knoblauchzehen, fein gehakt"
     note: "2 Knoblauchzehen, fein gehakt"
   - amount: 1
-    unit: "grosse"
     name: "Zwiebel Rot, fein gewürfelt"
-    note: "1 grosse Zwiebel Rot, fein gewürfelt"
+    note: "grosse"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Pelati"
     note: "1 Büchse Pelati"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenpaste"
     note: "2 Esslöffel Tomatenpaste"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Honig"
     note: "2 Teelöffel Honig"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "paar Chiliflocken"
     note: "1/2 Teelöffel paar Chiliflocken"
   - amount: ~

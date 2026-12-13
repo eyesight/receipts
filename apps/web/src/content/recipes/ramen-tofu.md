@@ -22,16 +22,16 @@ ingredients:
     unit: "g"
     name: "Ahornsirup"
     note: "8 g Ahornsirup"
-  - amount: ~
-    unit: ~
-    name: "8.g Reisessig"
+  - amount: 8
+    unit: "g"
+    name: "Reisessig"
     note: "8.g Reisessig"
   - amount: 5
     unit: "ml"
     name: "Öl"
     note: "5 ml Öl"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "geräucherter Paprika"
     note: "1/2 Teelöffel geräucherter Paprika"
   - amount: 1

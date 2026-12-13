@@ -23,19 +23,18 @@ ingredients:
     name: "Sternanis"
     note: "3 Sternanis"
   - amount: 2
-    unit: "kleine"
     name: "Zimtstangen"
-    note: "2 kleine Zimtstangen"
-  - amount: 1
-    unit: "Esslöffel"
+    note: "kleine"
+  - amount: 0.5
+    unit: "EL"
     name: "Fenchelsamen"
     note: "1/2 Esslöffel Fenchelsamen"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sichuan Pfeffer"
     note: "1 Esslöffel Sichuan Pfeffer"
   - amount: 5
-    unit: "Scheiben"
+    unit: "Scheibe"
     name: "Ingwer"
     note: "5 Scheiben Ingwer"
   - amount: 5
@@ -47,23 +46,21 @@ ingredients:
     name: "Rapsöl"
     note: "500 g Rapsöl"
   - amount: 1
-    unit: "mittelere"
     name: "Zwiebel, fein gehackt"
-    note: "1 mittelere Zwiebel, fein gehackt"
+    note: "mittelere"
   - amount: 125
     unit: "g"
     name: "Erdnüsse, zerstossen"
     note: "125 g Erdnüsse, zerstossen"
   - amount: 5
-    unit: "Wacholderbeeren"
-    name: "(Optional)"
+    name: "Wacholderbeeren (Optional)"
     note: "5 Wacholderbeeren (optional)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zucker"
     note: "1 Teelöffel Zucker"
 steps:

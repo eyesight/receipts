@@ -14,11 +14,11 @@ ingredients:
     unit: ~
     name: "Öl"
     note: "Öl"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Currypulver"
     note: "1/2 Currypulver"
-  - amount: 1
+  - amount: 0.5
     unit: "TL"
     name: "Kurkuma"
     note: "1/2 TL Kurkuma"
@@ -55,7 +55,7 @@ ingredients:
     name: "Kokoscreme"
     note: "200 g Kokoscreme"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "1 Esslöffel Sojasauce"
   - amount: ~

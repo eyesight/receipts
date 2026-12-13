@@ -10,9 +10,9 @@ cookTime: 30
 difficulty: ~
 image: "/images/recipes/10772aad81c803e4cf28685da5ef0ccf807.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "25g Bratbutter"
+  - amount: 25
+    unit: "g"
+    name: "Bratbutter"
     note: "25g Bratbutter"
   - amount: 1
     unit: ~
@@ -34,16 +34,16 @@ ingredients:
     unit: "dl"
     name: "weisswein"
     note: "1.5 dl Weisswein"
-  - amount: 2
-    unit: "bis"
-    name: "3 dl Gemüsebrühe"
-    note: "2 bis 3 dl Gemüsebrühe"
+  - amount: 3
+    unit: "dl"
+    name: "Gemüsebrühe"
+    note: "2–3"
   - amount: 2
     unit: "dl"
     name: "Rahm"
     note: "2 dl Rahm"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "2 Prisen Salz"
   - amount: 1
@@ -51,7 +51,7 @@ ingredients:
     name: "Pfeffer"
     note: "1 Prise Pfeffer"
   - amount: 0.25
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie"
     note: "0.25 Bündel Petersilie"
 steps:

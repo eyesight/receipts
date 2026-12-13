@@ -15,11 +15,11 @@ ingredients:
     name: "Mayo"
     note: "80 g Mayo"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Ketchup"
     note: "1 Esslöffel Ketchup"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Senf"
     note: "1 Teelöffel Senf"
   - amount: 1
@@ -35,7 +35,7 @@ ingredients:
     name: "Knoblauchzehe, sehr fein gehackt"
     note: "1 Knoblauchzehe, sehr fein gehackt"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Tabasco"
     note: "1 Teelöffel Tabasco"
   - amount: ~
@@ -142,18 +142,18 @@ ingredients:
     unit: "TL"
     name: "rote Bete Pulver"
     note: "2 TL rote Bete Pulver"
-  - amount: ~
-    unit: ~
-    name: "3g Xanthan (optional)"
+  - amount: 3
+    unit: "g"
+    name: "Xanthan (optional)"
     note: "3g Xanthan (optional)"
   - amount: 100
     unit: "g"
     name: "rehydriertes Erbsenprotein-Hack (ca. 50 g trocken)"
     note: "100 g rehydriertes Erbsenprotein-Hack (ca. 50 g trocken)"
-  - amount: ~
-    unit: ~
-    name: "1–2 TL Zitronen- oder Apfelessig (ca. 5–10 ml)"
-    note: "1–2 TL Zitronen- oder Apfelessig (ca. 5–10 ml)"
+  - amount: 2
+    unit: "TL"
+    name: "Zitronen- oder Apfelessig (ca. 5–10 ml)"
+    note: "1–2"
 steps:
   - order: 1
     text: "Sellerie und Pilze mixen, aber nicht pürieren. In etwas Öl goldbraun anbraten. Zur Seite stellen."

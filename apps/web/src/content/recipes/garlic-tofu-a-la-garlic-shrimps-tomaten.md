@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/1071e3771397f6c42df99f56da4ea93c402.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 1
@@ -26,12 +26,12 @@ ingredients:
     unit: "dl"
     name: "weisswein"
     note: "1 dl Weisswein"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Safran"
     note: "1/2 Teelöffel Safran"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprika, geräuchert (optional)"
     note: "1/2 Teelöffel Paprika, geräuchert, optional"
   - amount: 120

@@ -19,8 +19,7 @@ ingredients:
     name: "Knoblauchzehen, grob gehackt"
     note: "3 Knoblauchzehen, grob gehackt"
   - amount: 2
-    unit: "Paprika"
-    name: "(verschiedene Farben), entkernt und dünn geschnitten"
+    name: "Paprika (verschiedene Farben), entkernt und dünn geschnitten"
     note: "2 Paprika (verschiedene Farben), entkernt und dünn geschnitten"
   - amount: 2
     unit: ~
@@ -31,7 +30,7 @@ ingredients:
     name: "Lauch, längs halbiert und dünn geschnitten"
     note: "1 Lauch, längs halbiert und dünn geschnitten"
   - amount: 2
-    unit: "Dosen"
+    unit: "Dose"
     name: "(je 400 g) gehackte Tomaten"
     note: "2 Dosen (je 400 g) gehackte Tomaten"
   - amount: 1

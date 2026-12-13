@@ -15,11 +15,11 @@ ingredients:
     name: "Auberginen, längs halbiert, quer halbiert, in 1 cm dicke Streifen geschnitten"
     note: "2 Auberginen, längs halbiert, quer halbiert, in 1 cm dicke Streifen geschnitten"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Kurkuma"
     note: "1/2 Teelöffel Kurkuma"
   - amount: 10
@@ -27,25 +27,25 @@ ingredients:
     name: "Schalotten, halbiert"
     note: "10 Schalotten, halbiert"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chilipulver (Kashmiri)"
     note: "2 Teelöffel Chilipulver (Kashmiri)"
   - amount: 10
     unit: ~
     name: "Knoblauchzehen"
     note: "10 Knoblauchzehen"
-  - amount: ~
-    unit: ~
-    name: "ca. 5 bis 6 cm Ingwer"
-    note: "ca. 5 bis 6 cm Ingwer"
-  - amount: ~
-    unit: ~
-    name: "ca. 60 ml Weissweinessig"
-    note: "ca. 60 ml Weissweinessig"
-  - amount: ~
-    unit: ~
-    name: "ca. 30 ml Wasser"
-    note: "ca. 30 ml Wasser"
+  - amount: 6
+    unit: "cm"
+    name: "Ingwer"
+    note: "ca., 5–6"
+  - amount: 60
+    unit: "ml"
+    name: "Weissweinessig"
+    note: "ca."
+  - amount: 30
+    unit: "ml"
+    name: "Wasser"
+    note: "ca."
   - amount: ~
     unit: ~
     name: "Kokosöl zum andünsten"
@@ -59,31 +59,29 @@ ingredients:
     name: "Kardamomkapseln, (grüne, gemörsert)"
     note: "3 Kardamomkapseln, (grüne, gemörsert)"
   - amount: 20
-    unit: ~
-    name: "Curryblätter, gemörsert"
+    unit: "Blatt"
+    name: "Curry, gemörsert"
     note: "20 Curryblätter, gemörsert"
   - amount: 2
-    unit: "Chili"
-    name: "de Arbol"
+    name: "Chili de Arbol"
     note: "2 Chili de Arbol"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Koriandersamen, gemörsert"
     note: "1 Esslöffel Koriandersamen, gemörsert"
   - amount: 6
-    unit: "frische"
-    name: "Tomaten, püriert oder 1 kleine Büchse Pelati"
+    name: "frische Tomaten, püriert oder 1 kleine Büchse Pelati"
     note: "6 frische Tomaten, püriert oder 1 kleine Büchse Pelati"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel, gemörsert"
     note: "2 Teelöffel Kreuzkümmel, gemörsert"
+  - amount: 2
+    unit: "TL"
+    name: "Zucker"
+    note: "1–2"
   - amount: 1
-    unit: "bis"
-    name: "2 Teelöffel Zucker"
-    note: "1 bis 2 Teelöffel Zucker"
-  - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Tamarind"
     note: "1 Teelöffel Tamarind"
   - amount: 100

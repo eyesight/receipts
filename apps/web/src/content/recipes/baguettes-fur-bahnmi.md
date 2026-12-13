@@ -18,10 +18,10 @@ ingredients:
     unit: "g"
     name: "Wasser"
     note: "153 g Wasser"
-  - amount: 5
-    unit: "bis"
-    name: "6 g Hefe"
-    note: "5 bis 6 g Hefe"
+  - amount: 6
+    unit: "g"
+    name: "Hefe"
+    note: "5–6"
   - amount: 4.5
     unit: "g"
     name: "Salz"

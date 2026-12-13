@@ -17,12 +17,14 @@ prepTime: 5
 difficulty: easy
 ingredients:
   -
-    unit: "2-4 Zehen"
+    amount: 4
+    unit: "Zehe"
     name: "Knoblauchzehen, gehackt"
-    note: "fein gehackt"
+    note: "2–4, fein gehackt"
     group: "Sauce"
   -
-    unit: "1 Stück"
+    amount: 1
+    unit: "Stück"
     name: "Ingwer"
     note: "fein gerieben"
     group: "Sauce"
@@ -31,37 +33,45 @@ ingredients:
     name: "Gochugaru (zerdrückte rote Chiliflocken)"
     group: "Sauce"
   -
-    unit: "2-3 TL"
+    amount: 3
+    unit: "TL"
     name: "Sesamsamen"
+    note: "2–3"
     group: "Sauce"
   -
-    unit: "1-1,5 EL"
+    amount: 1.5
+    unit: "EL"
     name: "Sesamöl"
-    note: "heiß"
+    note: "1–1,5, heiß"
     group: "Sauce"
   -
-    unit: "2-3 EL"
+    amount: 3
+    unit: "EL"
     name: "Helle Sojasoße"
+    note: "2–3"
     group: "Sauce"
   - amount: "1"
     unit: "EL"
     name: "Reisessig oder Limettensaft"
     group: "Sauce"
   -
-    unit: "1-1,5 EL"
+    amount: 1.5
+    unit: "EL"
     name: "Sesampaste"
+    note: "1–1,5"
     group: "Sauce"
   - amount: "1"
     unit: "EL"
     name: "Erdnussbutter"
     group: "Sauce"
   -
-    unit: "Spritzer"
+    unit: "Schuss"
     name: "Kaltes Wasser"
     note: "zum Verdünnen der Sauce"
     group: "Sauce"
   -
-    unit: "1 Prise"
+    amount: 1
+    unit: "Prise"
     name: "Brauner Zucker oder Honig"
     note: "zur Süße"
     isOptional: true

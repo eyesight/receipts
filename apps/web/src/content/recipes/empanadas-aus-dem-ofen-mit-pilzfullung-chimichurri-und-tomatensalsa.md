@@ -42,9 +42,8 @@ ingredients:
     name: "Olivenöl/Bratöl und/oder Bratbutter"
     note: "1 Schuss Olivenöl/Bratöl und/oder Bratbutter"
   - amount: 1
-    unit: "kleine"
     name: "Zwiebel, fein gehackt"
-    note: "1 kleine Zwiebel, fein gehackt"
+    note: "kleine"
   - amount: 1
     unit: ~
     name: "Karotten, sehr klein gewürfelt (optional)"
@@ -54,39 +53,39 @@ ingredients:
     name: "Knoblauchzehen, fein gehackt"
     note: "2 Knoblauchzehen, fein gehackt"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel, fein gemörsert"
     note: "1 Teelöffel Kreuzkümmel, fein gemörsert"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Oregano"
     note: "1 Teelöffel Oregano"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver"
     note: "1 Teelöffel Paprikapulver"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprika, geräuchert (optional)"
     note: "1/2 Teelöffel Paprika, geräuchert (optional)"
   - amount: 2
-    unit: "grosse"
-    name: "Prisen Salz"
-    note: "2 grosse Prisen Salz"
+    unit: "Prise"
+    name: "Salz"
+    note: "grosse"
   - amount: 1
     unit: "Prise"
     name: "Pfeffer"
     note: "1 Prise Pfeffer"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce"
     note: "1 Teelöffel Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Miso"
     note: "1 Teelöffel Miso"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Agar Agar"
     note: "3 Teelöffel Agar Agar"
   - amount: 2
@@ -98,7 +97,7 @@ ingredients:
     name: "Zwiebeln, fein gehakt"
     note: "2 Zwiebeln, fein gehakt"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Koriander, fein gehakt"
     note: "1 Bündel Koriander, fein gehakt"
   - amount: ~
@@ -113,34 +112,33 @@ ingredients:
     unit: "Prise"
     name: "Pfeffer, bzw. nach Geschmack"
     note: "1 Prise Pfeffer, bzw. nach Geschmack"
+  - amount: 2
+    name: "Limetten (Saft), nach Geschmack"
+    note: "1–2"
   - amount: 1
-    unit: "bis"
-    name: "2 Limetten (Saft), nach Geschmack"
-    note: "1 bis 2 Limetten (Saft), nach Geschmack"
-  - amount: ~
-    unit: ~
-    name: "– 1 Bündel Petersilie, sehr fein gehakt"
+    unit: "Bund"
+    name: "Petersilie, sehr fein gehakt"
     note: "– 1 Bündel Petersilie, sehr fein gehakt"
-  - amount: ~
+  - amount: 3
     unit: ~
-    name: "– 3 Knoblauchzehen, fein gehakt"
+    name: "Knoblauchzehen, fein gehakt"
     note: "– 3 Knoblauchzehen, fein gehakt"
   - amount: ~
     unit: ~
-    name: "– ein, zwei Prisen Oregano"
+    name: "ein, zwei Prisen Oregano"
     note: "– ein, zwei Prisen Oregano"
   - amount: ~
     unit: ~
-    name: "– etwas Chiliflocken"
+    name: "etwas Chiliflocken"
     note: "– etwas Chiliflocken"
   - amount: 1
     unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "1 Prise Salz, bzw. nach Geschmack"
-  - amount: ~
-    unit: ~
-    name: "– ca. 60 ml Olivenöl"
-    note: "– ca. 60 ml Olivenöl"
+  - amount: 60
+    unit: "ml"
+    name: "Olivenöl"
+    note: "ca."
   - amount: 20
     unit: "ml"
     name: "Rotweinessig oder Weissweinessig"

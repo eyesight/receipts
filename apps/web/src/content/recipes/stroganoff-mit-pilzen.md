@@ -15,39 +15,37 @@ ingredients:
     name: "Pilze"
     note: "250 g Pilze"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, halbiert, dann in feine Scheiben/Ringe"
+    name: "rote Zwiebel, halbiert, dann in feine Scheiben/Ringe"
     note: "1 rote Zwiebel, halbiert, dann in feine Scheiben/Ringe"
   - amount: 2
     unit: ~
     name: "Knoblauchzehen, halbiert, dann in feine Scheiben"
     note: "2 Knoblauchzehen, halbiert, dann in feine Scheiben"
   - amount: 2
-    unit: "grosse"
-    name: "Prisen Salz"
-    note: "2 grosse Prisen Salz"
+    unit: "Prise"
+    name: "Salz"
+    note: "grosse"
   - amount: 1
     unit: "Prise"
     name: "Pfeffer, grosse"
     note: "1 Prise Pfeffer, grosse"
   - amount: 3
-    unit: "kleine"
     name: "Essiggurken, in kleinen Scheiben"
-    note: "3 kleine Essiggurken, in kleinen Scheiben"
+    note: "kleine"
   - amount: 5
     unit: ~
     name: "Silberzwiebeln, in keinen Scheiben"
     note: "5 Silberzwiebeln, in keinen Scheiben"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kapern, gehackt"
     note: "1 Teelöffel Kapern, gehackt"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver"
     note: "2 Teelöffel Paprikapulver"
   - amount: 1
-    unit: "Bündel"
+    unit: "Bund"
     name: "Petersilie, Stängel, fein gehackt, Blätter fein gehackt"
     note: "1 Bündel Petersilie, Stängel, fein gehackt, Blätter fein gehackt"
   - amount: 1
@@ -55,7 +53,7 @@ ingredients:
     name: "Vodka"
     note: "1 dl Vodka"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Creme Fraiche"
     note: "2 Esslöffel Creme Fraiche"
   - amount: ~

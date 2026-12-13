@@ -19,7 +19,7 @@ ingredients:
     name: "Sternanis"
     note: "2 Sternanis"
   - amount: 2
-    unit: "Kapslen"
+    unit: "Kapsel"
     name: "Kardamom (schwarz)"
     note: "2 Kapslen Kardamom (schwarz)"
   - amount: 1
@@ -35,19 +35,18 @@ ingredients:
     name: "Frühlingszwiebel, in ca. 5 cm Stücke"
     note: "3 Frühlingszwiebel, in ca. 5 cm Stücke"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, halbiert, und in ringe"
+    name: "rote Zwiebel, halbiert, und in ringe"
     note: "1 rote Zwiebel, halbiert, und in ringe"
   - amount: 1
     unit: ~
     name: "Knoblauchzehe, optional"
     note: "1 Knoblauchzehe, optional"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Szechuan pfeffer, optional"
     note: "1 Esslöffel Szechuan pfeffer, optional"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Koriandersamen, optional"
     note: "1 Esslöffel Koriandersamen, optional"
   - amount: 5
@@ -62,10 +61,10 @@ ingredients:
     unit: "cm"
     name: "Ingwer, diagonale Streifen"
     note: "3 cm Ingwer, diagonale Streifen"
-  - amount: ~
-    unit: ~
-    name: "ca. 50 g Chiliflocken, idealerweise ganze getrocknete Chilis, die zuerst entkernt wurden."
-    note: "ca. 50 g Chiliflocken, idealerweise ganze getrocknete Chilis, die zuerst entkernt wurden."
+  - amount: 50
+    unit: "g"
+    name: "Chiliflocken, idealerweise ganze getrocknete Chilis, die zuerst entkernt wurden."
+    note: "ca."
 steps:
   - order: 1
     text: "Öl erhitzen ca. 180 Grad. Alle Zutaten ausser Chili beigeben und frittieren bis Zwiebeln Goldbraun sind. Zutaten heraus sieben. Ca. 10 min stehen lassen oder bis ca. 120 Grad. Chiliflocken in Öl geben und untermischen. Ca. 1 Stunde abkühlen lassen, in Glasbehälter, diesen in Kühlschrank geben."

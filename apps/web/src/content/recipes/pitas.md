@@ -19,7 +19,7 @@ ingredients:
     name: "Warmes Wasser"
     note: "240 g Warmes Wasser"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Honig"
     note: "1 Teelöffel Honig"
   - amount: 330

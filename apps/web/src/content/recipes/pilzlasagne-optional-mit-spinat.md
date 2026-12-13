@@ -31,8 +31,7 @@ ingredients:
     name: "Wildpilze, getrocknete"
     note: "30 g Wildpilze, getrocknete"
   - amount: 2
-    unit: "getrocknete"
-    name: "rote Chilischoten, grob gehackt (entkernt, wenn es weniger scharf sein soll)"
+    name: "getrocknete rote Chilischoten, grob gehackt (entkernt, wenn es weniger scharf sein soll)"
     note: "2 getrocknete rote Chilischoten, grob gehackt (entkernt, wenn es weniger scharf sein soll)"
   - amount: 500
     unit: "ml"
@@ -50,13 +49,13 @@ ingredients:
     unit: ~
     name: "Karotte, geschält und geviertelt"
     note: "1 Karotte, geschält und geviertelt"
-  - amount: ~
+  - amount: 3
     unit: ~
-    name: "2-3 Eiertomaten, geviertelt (200 g)"
-    note: "2-3 Eiertomaten, geviertelt (200 g)"
-  - amount: ~
-    unit: ~
-    name: "75g Tomatenmark"
+    name: "Eiertomaten, geviertelt (200 g)"
+    note: "2–3"
+  - amount: 75
+    unit: "g"
+    name: "Tomatenmark"
     note: "75g Tomatenmark"
   - amount: 130
     unit: "g"
@@ -70,9 +69,9 @@ ingredients:
     unit: "g"
     name: "Parmesan, gerieben"
     note: "60 g Parmesan, gerieben"
-  - amount: ~
-    unit: ~
-    name: "5g Basilikumblätter, fein gehackt"
+  - amount: 5
+    unit: "g"
+    name: "Basilikumblätter, fein gehackt"
     note: "5g Basilikumblätter, fein gehackt"
   - amount: 10
     unit: "g"

@@ -18,9 +18,9 @@ ingredients:
     unit: "g"
     name: "Trockenhefe"
     note: "6 g Trockenhefe"
-  - amount: 1
-    unit: ~
-    name: "1/2 Prise Zucker"
+  - amount: 1.5
+    unit: "Prise"
+    name: "Zucker"
     note: "1 1/2 Prise Zucker"
   - amount: 240
     unit: "g"
@@ -39,66 +39,63 @@ ingredients:
     name: "etwas Butter"
     note: "etwas Butter"
   - amount: 1
-    unit: "bis"
-    name: "1 Teelöffel Misopaste (optional)"
-    note: "1/2 bis 1 Teelöffel Misopaste (optional)"
+    unit: "TL"
+    name: "Misopaste (optional)"
+    note: "1/2–1"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Sojasauce (optional)"
     note: "1 Teelöffel Sojasauce (optional)"
   - amount: 3
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver, geräuchert (oder 1/3 Esslöffel Sumak)"
     note: "3 Teelöffel Paprikapulver, geräuchert (oder 1/3 Esslöffel Sumak)"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chiliflocken"
     note: "2 Teelöffel Chiliflocken"
   - amount: 1
-    unit: "bis"
-    name: "1 Teelöffel Chilipulver"
-    note: "1/2 bis 1 Teelöffel Chilipulver"
-  - amount: 1
-    unit: "bis"
-    name: "2 getrocknete Pilze, fein gehackt"
-    note: "1 bis 2 getrocknete Pilze, fein gehackt"
-  - amount: 1
-    unit: "Spitzpaprika"
-    name: "oder Peperoni, sehr fein gehackt (optional)"
-    note: "1 Spitzpaprika oder Peperoni, sehr fein gehackt (optional)"
-  - amount: ~
-    unit: ~
-    name: "ca. 100 g Tomaten (gerieben oder fein gehackt), oder eine halbe Büchse Tomaten"
-    note: "ca. 100 g Tomaten (gerieben oder fein gehackt), oder eine halbe Büchse Tomaten"
+    unit: "TL"
+    name: "Chilipulver"
+    note: "1/2–1"
   - amount: 2
-    unit: "Zwiebel"
-    name: "(gerieben, oder gemixt)"
+    name: "getrocknete Pilze, fein gehackt"
+    note: "1–2"
+  - amount: 1
+    name: "Spitzpaprika oder Peperoni, sehr fein gehackt (optional)"
+    note: "1 Spitzpaprika oder Peperoni, sehr fein gehackt (optional)"
+  - amount: 100
+    unit: "g"
+    name: "Tomaten (gerieben oder fein gehackt), oder eine halbe Büchse Tomaten"
+    note: "ca."
+  - amount: 2
+    name: "Zwiebel (gerieben, oder gemixt)"
     note: "2 Zwiebel (gerieben, oder gemixt)"
   - amount: 2
     unit: ~
     name: "Knoblauchzehen, fein gehackt"
     note: "2 Knoblauchzehen, fein gehackt"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Öl"
     note: "2 Esslöffel Öl"
-  - amount: 1
-    unit: "bis"
-    name: "1 1/2 Teelöffel Salz"
-    note: "1 bis 1 1/2 Teelöffel Salz"
+  - amount: 1.5
+    unit: "TL"
+    name: "Salz"
+    note: "1–1 1/2"
   - amount: ~
     unit: ~
     name: "Etwas Pfeffer"
     note: "Etwas Pfeffer"
-  - amount: 1
-    unit: "Esslöffel"
+  - amount: 0.5
+    unit: "EL"
     name: "Tomatenmark"
     note: "1/2 Esslöffel Tomatenmark"
-  - amount: 1
-    unit: "Esslöffel"
+  - amount: 0.5
+    unit: "EL"
     name: "Paprikamark"
     note: "1/2 Esslöffel Paprikamark"
-  - amount: 1
+  - amount: 0.5
     unit: "Bund"
     name: "Petersilie, fein gehackt"
     note: "1/2 Bund Petersilie, fein gehackt"

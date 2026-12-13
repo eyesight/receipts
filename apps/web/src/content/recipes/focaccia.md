@@ -31,7 +31,7 @@ ingredients:
     name: "olivenöl"
     note: "6 g Olivenöl"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Pelati, 400 g"
     note: "1 Büchse Pelati (400 g)"
   - amount: 4
@@ -50,10 +50,9 @@ ingredients:
     unit: ~
     name: "Cherrytomaten"
     note: "Cherrytomaten"
-  - amount: 2
-    unit: "bis"
-    name: "3 Zwiebeln, dünn geschnitten"
-    note: "2 bis 3 Zwiebeln, dünn geschnitten"
+  - amount: 3
+    name: "Zwiebeln, dünn geschnitten"
+    note: "2–3"
   - amount: 1
     unit: "Schuss"
     name: "Worcestershire Sauce"
@@ -67,7 +66,7 @@ ingredients:
     name: "Rosmarin"
     note: "Rosmarin"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "2 Prisen Salz"
 steps:

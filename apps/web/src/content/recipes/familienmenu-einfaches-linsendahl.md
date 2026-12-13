@@ -15,23 +15,22 @@ ingredients:
     name: "etwas Öl"
     note: "etwas Öl"
   - amount: 2
-    unit: "rote"
-    name: "Zwiebeln"
+    name: "rote Zwiebeln"
     note: "2 rote Zwiebeln"
   - amount: 2
     unit: ~
     name: "Knoblauchzehen"
     note: "2 Knoblauchzehen"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Zimtstange, zerstossen/gepulvert"
     note: "1/2 Zimtstange, zerstossen/gepulvert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Kurkuma"
     note: "1/2 Teelöffel Kurkuma"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "1/2 Teelöffel Kreuzkümmel"
   - amount: 1
@@ -51,7 +50,7 @@ ingredients:
     name: "Wasser"
     note: "840 ml Wasser"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Zitronensaft"
     note: "2 Esslöffel Zitronensaft"
   - amount: ~

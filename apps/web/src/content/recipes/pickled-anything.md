@@ -30,9 +30,9 @@ ingredients:
     unit: ~
     name: "Radischen"
     note: "Radischen"
-  - amount: ~
-    unit: ~
-    name: "120g Essig"
+  - amount: 120
+    unit: "g"
+    name: "Essig"
     note: "120g Essig"
   - amount: 120
     unit: "g"

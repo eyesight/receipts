@@ -27,15 +27,15 @@ ingredients:
     name: "Kurkuma"
     note: "1 Prise Kurkuma"
   - amount: 2
-    unit: "Zweige"
+    unit: "Zweig"
     name: "Thymian"
     note: "2 Zweige Thymian"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "1 Esslöffel Olivenöl"
   - amount: 0.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Joghurt oder Rahm"
     note: "0.5 Esslöffel Joghurt oder Rahm"
   - amount: ~

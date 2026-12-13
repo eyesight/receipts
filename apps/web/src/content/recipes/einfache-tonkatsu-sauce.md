@@ -11,28 +11,27 @@ difficulty: ~
 image: "/images/recipes/10731b234258bfd4f5ca502ebd16af84afa.png"
 ingredients:
   - amount: 4
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Ketchup"
     note: "4 Esslöffel Ketchup"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Worcestershiresauce"
     note: "3 Esslöffel Worcestershiresauce"
   - amount: 1.25
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "1.25 Esslöffel Sojasauce"
   - amount: 0.75
-    unit: "Teelöffel"
+    unit: "TL"
     name: "scharfer Senf"
     note: "0.75 Teelöffel scharfer Senf"
   - amount: 1
-    unit: "sehr"
-    name: "fein gehakter Knoblauch (optional)"
+    name: "sehr fein gehakter Knoblauch (optional)"
     note: "1 sehr fein gehakter Knoblauch (optional)"
   - amount: ~
     unit: ~
-    name: "– etwas Sesamsamen (optional)"
+    name: "etwas Sesamsamen (optional)"
     note: "– etwas Sesamsamen (optional)"
   - amount: ~
     unit: ~

@@ -11,23 +11,21 @@ difficulty: ~
 image: "/images/recipes/10791c9171ccf2b4eeda2ccc185af32d4e0.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 4
-    unit: "Knoblauchzehen"
-    name: "in Scheiben geschnitten"
+    name: "Knoblauchzehen in Scheiben geschnitten"
     note: "4 Knoblauchzehen in Scheiben geschnitten"
   - amount: 1
-    unit: "kleine"
     name: "Zwiebeln, fein gehakt"
-    note: "1 kleine Zwiebeln, fein gehakt"
-  - amount: 1
-    unit: "Teelöffel"
+    note: "kleine"
+  - amount: 0.25
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1/4 Teelöffel Paprika, geräuchert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.25
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "1/4 Teelöffel Kreuzkümmel"
   - amount: ~

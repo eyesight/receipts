@@ -10,9 +10,9 @@ cookTime: 25
 difficulty: ~
 image: "/images/recipes/107e7ebf107f88b40ff907939a33595fb98.png"
 ingredients:
-  - amount: ~
+  - amount: 2
     unit: ~
-    name: "– 2 Knoblauchzehen, fein gehackt"
+    name: "Knoblauchzehen, fein gehackt"
     note: "– 2 Knoblauchzehen, fein gehackt"
   - amount: 2
     unit: ~
@@ -27,19 +27,18 @@ ingredients:
     name: "Peperoni, optional"
     note: "2 Peperoni, optional"
   - amount: 3
-    unit: "Chilis"
-    name: "(bzw. je nach gewünschter schärfe)"
+    name: "Chilis (bzw. je nach gewünschter schärfe)"
     note: "3 Chilis (bzw. je nach gewünschter schärfe)"
   - amount: 2
     unit: ~
     name: "Karotten"
     note: "2 Karotten"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Mais"
     note: "1 Büchse Mais"
   - amount: 2
-    unit: "Dosen"
+    unit: "Dose"
     name: "Kidney-Bohnen"
     note: "2 Dosen Kidney-Bohnen"
   - amount: ~
@@ -55,27 +54,27 @@ ingredients:
     name: "Sojahack, eingeweicht"
     note: "150 g Sojahack, eingeweicht"
   - amount: 2
-    unit: "Tafeln"
+    unit: "Stück"
     name: "dunkle Schokolade"
     note: "2 Tafeln dunkle Schokolade"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver"
     note: "1 Teelöffel Paprikapulver"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenmark"
     note: "1 Esslöffel Tomatenmark"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Linsen"
     note: "3 Esslöffel Linsen"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bulgur"
     note: "1 Esslöffel Bulgur"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Quinoa"
     note: "1 Esslöffel Quinoa"
 steps:

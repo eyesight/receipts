@@ -10,18 +10,17 @@ cookTime: 20
 difficulty: ~
 image: "/images/recipes/107f1e47b6264e244c29e440cc4dd505fc2.png"
 ingredients:
-  - amount: 3
-    unit: "bis"
-    name: "4 Esslöffel Olivenöl"
-    note: "3 bis 4 Esslöffel Olivenöl"
-  - amount: 3
-    unit: "bis"
-    name: "4 Knoblauchzehen"
-    note: "3 bis 4 Knoblauchzehen"
-  - amount: 1
-    unit: "bis"
-    name: "2 Zweige Rosmarin"
-    note: "1 bis 2 Zweige Rosmarin"
+  - amount: 4
+    unit: "EL"
+    name: "Olivenöl"
+    note: "3–4"
+  - amount: 4
+    name: "Knoblauchzehen"
+    note: "3–4"
+  - amount: 2
+    unit: "Zweig"
+    name: "Rosmarin"
+    note: "1–2"
 steps:
   []
 images: []

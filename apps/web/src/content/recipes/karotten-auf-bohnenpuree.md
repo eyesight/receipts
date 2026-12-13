@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/1070188d52edbd27ad385916848712f4ed6.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 8
@@ -23,15 +23,14 @@ ingredients:
     name: "Eiswasser, zum abschrecken"
     note: "Eiswasser, zum abschrecken"
   - amount: 1
-    unit: "grosse"
     name: "Zwiebeln, fein geschnitten"
-    note: "1 grosse Zwiebeln, fein geschnitten"
+    note: "grosse"
   - amount: 4
     unit: ~
     name: "Knoblauchzehen, fein geschnitten"
     note: "4 Knoblauchzehen, fein geschnitten"
   - amount: 4
-    unit: "Zweige"
+    unit: "Zweig"
     name: "Thymian"
     note: "4 Zweige Thymian"
   - amount: 120
@@ -39,27 +38,27 @@ ingredients:
     name: "Weisswein, Gemüsebrühe oder Wasser"
     note: "120 ml Weisswein, Gemüsebrühe oder Wasser"
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "weisse Bohnen"
     note: "1 Büchse weisse Bohnen"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Zitronen, Saft"
     note: "1/2 Zitronen, Saft"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Essig"
     note: "1 Esslöffel Essig"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Mandelsplitter"
     note: "2 Esslöffel Mandelsplitter"
   - amount: 1
     unit: ~
     name: "Chili, fein gehackt"
     note: "1 Chili, fein gehackt"
-  - amount: 1
-    unit: "Bündel"
+  - amount: 0.5
+    unit: "Bund"
     name: "Petersilie"
     note: "1/2 Bündel Petersilie"
   - amount: ~

@@ -15,23 +15,23 @@ ingredients:
     name: "Gluten"
     note: "180 g Gluten"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Hefeflocken"
     note: "3 Esslöffel Hefeflocken"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Chilipulver"
     note: "1/2 Teelöffel Chilipulver"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "geräuchertes Paprika"
     note: "1 Esslöffel geräuchertes Paprika"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Knoblauchpulver"
     note: "1 Teelöffel Knoblauchpulver"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zwiebelgranulat"
     note: "1 Teelöffel Zwiebelgranulat"
   - amount: 1
@@ -71,7 +71,7 @@ ingredients:
     name: "Wasser (aufgefangenes Wasser, der eingeweichten Pilze)"
     note: "70 g Wasser (aufgefangenes Wasser, der eingeweichten Pilze)"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Liquid Smoke"
     note: "1 Teelöffel Liquid Smoke"
   - amount: 20
@@ -79,7 +79,7 @@ ingredients:
     name: "Sojasauce"
     note: "20 g Sojasauce"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Misopaste"
     note: "2 Teelöffel Misopaste"
   - amount: 50

@@ -32,7 +32,7 @@ ingredients:
     unit: "g"
     name: "Mehl"
   - amount: 0.5
-    unit: "Päckchen"
+    unit: "Packung"
     name: "Backpulver"
   - amount: 12
     unit: "g"

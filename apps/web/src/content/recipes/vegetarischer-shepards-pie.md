@@ -19,23 +19,22 @@ ingredients:
     name: "Karotten, in kleine Würfel"
     note: "2 Karotten, in kleine Würfel"
   - amount: 1
-    unit: "grosse"
     name: "Zwiebeln, fein gehackt"
-    note: "1 grosse Zwiebeln, fein gehackt"
+    note: "grosse"
   - amount: 2
-    unit: "Zweige"
+    unit: "Zweig"
     name: "Thymian, idealerweise frischen, ansonsten etwas getrockneten"
     note: "2 Zweige Thymian, idealerweise frischen, ansonsten etwas getrockneten"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Misopaste"
     note: "1 Teelöffel Misopaste"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenmark"
     note: "2 Esslöffel Tomatenmark"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Worcestershire"
     note: "1 Esslöffel Worcestershire"
   - amount: 150
@@ -63,7 +62,7 @@ ingredients:
     name: "Milch"
     note: "200 ml Milch"
   - amount: 6
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Butter"
     note: "6 Esslöffel Butter"
   - amount: ~

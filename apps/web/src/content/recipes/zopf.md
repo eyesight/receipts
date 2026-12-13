@@ -31,11 +31,9 @@ ingredients:
     unit: g
     name: Butter, weich
   - amount: "1"
-    unit: ""
-    name: Ei (M)
+    name: "Ei (M)"
   - amount: "1"
-    unit: ""
-    name: Eigelb (zum Bestreichen)
+    name: "Eigelb (zum Bestreichen)"
   - amount: "1"
     unit: EL
     name: Milch (zum Bestreichen)

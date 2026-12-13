@@ -14,10 +14,10 @@ ingredients:
     unit: ~
     name: "Zwiebel, fein gehackt"
     note: "1 Zwiebel, fein gehackt"
-  - amount: ~
+  - amount: 3
     unit: ~
-    name: "2–3 Knoblauchzehen, gequetscht"
-    note: "2–3 Knoblauchzehen, gequetscht"
+    name: "Knoblauchzehen, gequetscht"
+    note: "2–3"
   - amount: 2
     unit: "EL"
     name: "Tomatenmark"
@@ -35,13 +35,12 @@ ingredients:
     name: "Champignons, optional auch andere Pilze"
     note: "400 g Champignons, optional auch andere Pilze"
   - amount: 1
-    unit: "rote"
-    name: "Paprika, in mittel grosse Stücke"
+    name: "rote Paprika, in mittel grosse Stücke"
     note: "1 rote Paprika, in mittel grosse Stücke"
-  - amount: ~
-    unit: ~
-    name: "1–2 TL Mehl zum Bestäuben des Gemüses (als Binder)"
-    note: "1–2 TL Mehl zum Bestäuben des Gemüses (als Binder)"
+  - amount: 2
+    unit: "TL"
+    name: "Mehl zum Bestäuben des Gemüses (als Binder)"
+    note: "1–2"
   - amount: 1
     unit: "TL"
     name: "getrockneter Thymian"
@@ -83,18 +82,18 @@ ingredients:
     name: "Balsamico"
     note: "50 ml Balsamico"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce, sind ca. 3 g Salz"
     note: "1 Esslöffel Sojasauce, sind ca. 3 g Salz"
   - amount: 2
     unit: "TL"
     name: "Misopaste, sind ca. 3,2 g Salz)"
     note: "2 TL Misopaste, sind ca. 3,2 g Salz)"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Kakao"
     note: "1/2 Teelöffel Kakao"
-  - amount: 1
+  - amount: 0.25
     unit: "TL"
     name: "geräuchertes Paprikapulver"
     note: "1/4 TL geräuchertes Paprikapulver"

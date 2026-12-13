@@ -30,20 +30,15 @@ ingredients:
     unit: dl
     name: Rahm (Vollrahm)
   - amount: "2"
-    unit: ""
-    name: Zwiebeln, in Ringe geschnitten
+    name: "Zwiebeln, in Ringe geschnitten"
   - amount: "2"
     unit: EL
     name: Butter
   - amount: "1"
     unit: TL
     name: Salz
-  - amount: ""
-    unit: ""
-    name: Pfeffer aus der Mühle
-  - amount: ""
-    unit: ""
-    name: Muskatnuss, frisch gerieben
+  - name: "Pfeffer aus der Mühle"
+  - name: "Muskatnuss, frisch gerieben"
   - amount: "250"
     unit: g
     name: Apfelmus (zum Servieren)

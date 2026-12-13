@@ -15,8 +15,7 @@ ingredients:
     name: "Weissmehl"
     note: "200 g Weissmehl"
   - amount: 2
-    unit: "frische"
-    name: "Eier"
+    name: "frische Eier"
     note: "2 frische Eier"
   - amount: 70
     unit: "ml"
@@ -26,8 +25,8 @@ ingredients:
     unit: "dl"
     name: "Wasser"
     note: "0.4 dl Wasser"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Salz"
     note: "1/2 Teelöffel Salz"
   - amount: ~
@@ -99,9 +98,8 @@ ingredients:
     name: "Kreuzkümmel"
     note: "Kreuzkümmel"
   - amount: 10
-    unit: "grosse"
     name: "Mangoldblätter, blanchiert (alternativ Weinblätter oder Wirzblätter verwenden)"
-    note: "10 grosse Mangoldblätter, blanchiert (alternativ Weinblätter oder Wirzblätter verwenden)"
+    note: "grosse"
   - amount: 2
     unit: "dl"
     name: "Milch oder Rahm"

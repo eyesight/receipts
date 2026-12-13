@@ -56,7 +56,7 @@ ingredients:
     name: "Erbsen"
     note: "Dose"
   - amount: "1"
-    unit: "Stk"
+    unit: "Stück"
     name: "Limette"
   -
     name: "Salz und Pfeffer"

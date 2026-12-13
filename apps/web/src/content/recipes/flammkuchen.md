@@ -31,7 +31,7 @@ ingredients:
     name: "Creme Fraiche"
     note: "Creme Fraiche"
   - amount: 5
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "5 Prisen Salz"
   - amount: ~
@@ -43,7 +43,7 @@ ingredients:
     name: "Creme Fraiche"
     note: "Creme Fraiche"
   - amount: 5
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "5 Prisen Salz"
   - amount: ~
@@ -59,7 +59,7 @@ ingredients:
     name: "Creme Fraiche"
     note: "Creme Fraiche"
   - amount: 5
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz"
     note: "5 Prisen Salz"
   - amount: ~

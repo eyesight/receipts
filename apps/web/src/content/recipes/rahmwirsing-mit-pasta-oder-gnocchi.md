@@ -14,9 +14,9 @@ ingredients:
     unit: ~
     name: "Wirsing"
     note: "1 Wirsing"
-  - amount: ~
-    unit: ~
-    name: "¼ TL gemahlene Muskatnuss"
+  - amount: 0.25
+    unit: "TL"
+    name: "gemahlene Muskatnuss"
     note: "¼ TL gemahlene Muskatnuss"
   - amount: 1
     unit: "Zehe"
@@ -30,9 +30,9 @@ ingredients:
     unit: "TL"
     name: "Senf"
     note: "1 TL Senf"
-  - amount: ~
-    unit: ~
-    name: "½ TL Kreuzkümmel, im Mörser zerstossen"
+  - amount: 0.5
+    unit: "TL"
+    name: "Kreuzkümmel, im Mörser zerstossen"
     note: "½ TL Kreuzkümmel, im Mörser zerstossen"
   - amount: ~
     unit: ~
@@ -47,7 +47,7 @@ ingredients:
     name: "Pfeffer, nach Geschmack"
     note: "Pfeffer, nach Geschmack"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Bratbutter"
     note: "1 Esslöffel Bratbutter"
 steps:

@@ -10,9 +10,9 @@ cookTime: 25
 difficulty: ~
 image: "/images/recipes/1070189844208c873f288749bc177a82fef.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "180g Weizengluten"
+  - amount: 180
+    unit: "g"
+    name: "Weizengluten"
     note: "180g Weizengluten"
   - amount: 10
     unit: "g"
@@ -27,16 +27,16 @@ ingredients:
     name: "Hefeflocken"
     note: "15 g Hefeflocken"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "0.5 Teelöffel Salz"
   - amount: 15
     unit: "g"
     name: "Rapsöl"
     note: "15 g Rapsöl"
-  - amount: ~
-    unit: ~
-    name: "30g Apfelessig"
+  - amount: 30
+    unit: "g"
+    name: "Apfelessig"
     note: "30g Apfelessig"
   - amount: 265
     unit: "g"
@@ -47,11 +47,11 @@ ingredients:
     name: "Bratbutter oder Öl zum abraten"
     note: "Bratbutter oder Öl zum abraten"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Misopaste, optional"
     note: "1 Teelöffel Misopaste, optional"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Senf, optional"
     note: "1 Esslöffel Senf, optional"
   - amount: 5
@@ -59,7 +59,7 @@ ingredients:
     name: "Sojasauce"
     note: "5 g Sojasauce"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver, optional"
     note: "1 Teelöffel Paprikapulver, optional"
   - amount: 2

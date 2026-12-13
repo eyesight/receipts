@@ -35,23 +35,23 @@ ingredients:
     name: "Petersilie"
     note: "1 Bund Petersilie"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenpaste"
     note: "3 Esslöffel Tomatenpaste"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Pfeffer"
     note: "1/2 Teelöffel Pfeffer"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel"
     note: "1 Teelöffel Kreuzkümmel"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprika"
     note: "1/2 Teelöffel Paprika"
   - amount: ~
@@ -67,15 +67,15 @@ ingredients:
     name: "olivenöl"
     note: "30 g Olivenöl"
   - amount: 1.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenpaste"
     note: "1.5 Esslöffel Tomatenpaste"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1 Teelöffel Salz"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Pfeffer"
     note: "1/2 Teelöffel Pfeffer"
   - amount: 4

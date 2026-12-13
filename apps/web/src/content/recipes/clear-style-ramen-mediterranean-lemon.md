@@ -26,13 +26,12 @@ ingredients:
     unit: "g"
     name: "Kombu, für Dashi"
     note: "5 g Kombu, für Dashi"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Knollensellerie, geröstet"
     note: "1/2 Knollensellerie, geröstet"
   - amount: 3
-    unit: "getrocknete"
-    name: "Tomaten"
+    name: "getrocknete Tomaten"
     note: "3 getrocknete Tomaten"
   - amount: 50
     unit: "ml"
@@ -55,7 +54,7 @@ ingredients:
     name: "Salz"
     note: "12 g Salz"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Butter"
     note: "1 Teelöffel Butter"
   - amount: 5
@@ -66,7 +65,7 @@ ingredients:
     unit: "ml"
     name: "Reisessig"
     note: "2 ml Reisessig"
-  - amount: 1
+  - amount: 0.5
     unit: ~
     name: "Zitrone, den Saft"
     note: "1/2 Zitrone, den Saft"
@@ -75,7 +74,7 @@ ingredients:
     name: "Etwas Rapsöl"
     note: "Etwas Rapsöl"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Bratbutter"
     note: "1 Teelöffel Bratbutter"
   - amount: 1
@@ -107,7 +106,7 @@ ingredients:
     name: "Rahmen-Ei"
     note: "Rahmen-Ei"
   - amount: 4
-    unit: "Scheiben"
+    unit: "Scheibe"
     name: "Zucchetti, scharf angebraten in etwas Butter, leicht gesalzen, mit Thymian"
     note: "4 Scheiben Zucchetti, scharf angebraten in etwas Butter, leicht gesalzen, mit Thymian"
   - amount: 2

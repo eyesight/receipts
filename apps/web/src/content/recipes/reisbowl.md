@@ -11,8 +11,7 @@ difficulty: ~
 image: "/images/recipes/107105740fe42ed400398055455cb44f532.png"
 ingredients:
   - amount: 1
-    unit: "Brokkoli"
-    name: "und/oder Blumenkohl, Röschen abgetrennt"
+    name: "Brokkoli und/oder Blumenkohl, Röschen abgetrennt"
     note: "1 Brokkoli und/oder Blumenkohl, Röschen abgetrennt"
   - amount: 2
     unit: ~
@@ -26,10 +25,9 @@ ingredients:
     unit: "Handvoll"
     name: "Cashewkerne"
     note: "1 Handvoll Cashewkerne"
-  - amount: 1
-    unit: "bis"
-    name: "2 Knoblauchzehen, in feine Scheiben"
-    note: "1 bis 2 Knoblauchzehen, in feine Scheiben"
+  - amount: 2
+    name: "Knoblauchzehen, in feine Scheiben"
+    note: "1–2"
   - amount: 200
     unit: "g"
     name: "Kräuterseitlinge"
@@ -51,7 +49,7 @@ ingredients:
     name: "Nori in Streifen Geschnitten"
     note: "Nori in Streifen Geschnitten"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Misopaste"
     note: "1 Esslöffel Misopaste"
   - amount: 2
@@ -59,23 +57,23 @@ ingredients:
     name: "Frühlingszwiebeln oder 1 rote Zwiebel"
     note: "2 Frühlingszwiebeln oder 1 rote Zwiebel"
   - amount: 2.5
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Reisessig"
     note: "2.5 Esslöffel Reisessig"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sesamöl"
     note: "1 Esslöffel Sesamöl"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Honig oder Rohrzucker"
     note: "1 Teelöffel Honig oder Rohrzucker"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce (optional)"
     note: "1 Esslöffel Sojasauce (optional)"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Fischsauce (optional)"
     note: "1 Esslöffel Fischsauce (optional)"
   - amount: 1
@@ -123,15 +121,15 @@ ingredients:
     name: "Wasser"
     note: "394 g Wasser"
   - amount: 4.6
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Reisessig, (etwa.)"
     note: "4.6 Esslöffel Reisessig, (etwa.)"
   - amount: 1.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "1.5 Teelöffel Salz"
   - amount: 1.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Zucker"
     note: "1.5 Teelöffel Zucker"
 steps:

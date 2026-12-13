@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/1076d194513546844348ad00aa08053ee8e.png"
 ingredients:
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "olivenöl"
     note: "2 Esslöffel Olivenöl"
   - amount: 1
@@ -39,20 +39,20 @@ ingredients:
     name: "Gemüsebrühe, ohne Salz"
     note: "790 ml Gemüsebrühe, ohne Salz"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 1
     unit: "Prise"
     name: "Pfeffer, bzw. nach Geschmack"
     note: "1 Prise Pfeffer, bzw. nach Geschmack"
-  - amount: ~
-    unit: ~
-    name: "20g Butter"
+  - amount: 20
+    unit: "g"
+    name: "Butter"
     note: "20g Butter"
-  - amount: ~
-    unit: ~
-    name: "50g Parmesan"
+  - amount: 50
+    unit: "g"
+    name: "Parmesan"
     note: "50g Parmesan"
 steps:
   - order: 1

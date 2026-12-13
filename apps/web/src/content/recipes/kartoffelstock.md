@@ -10,16 +10,16 @@ cookTime: 10
 difficulty: ~
 image: "/images/recipes/107a3a2cab3872e4e00860169266d1490a5.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "1kg Mehlig Kochende Kartoffeln, geschält und in grobe Stücke"
+  - amount: 1
+    unit: "kg"
+    name: "Mehlig Kochende Kartoffeln, geschält und in grobe Stücke"
     note: "1kg Mehlig Kochende Kartoffeln, geschält und in grobe Stücke"
   - amount: ~
     unit: ~
     name: "Wasser"
     note: "Wasser"
   - amount: 6
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Butter"
     note: "6 Esslöffel Butter"
   - amount: 240

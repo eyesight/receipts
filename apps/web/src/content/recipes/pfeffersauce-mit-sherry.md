@@ -11,7 +11,7 @@ difficulty: ~
 image: "/images/recipes/1078b0eb2232d5e41a4bff5842903b6a4a1.png"
 ingredients:
   - amount: 1
-    unit: "Esslöffeö"
+    unit: "EL"
     name: "Bratbutter"
     note: "1 Esslöffeö Bratbutter"
   - amount: 1
@@ -23,11 +23,11 @@ ingredients:
     name: "Knoblauchzehe, sehr fein gehackt"
     note: "1 Knoblauchzehe, sehr fein gehackt"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Pfeffer (grün oder schwarz) ein Teil mit dem Mörser zerstossen"
     note: "1 Esslöffel Pfeffer (grün oder schwarz) ein Teil mit dem Mörser zerstossen"
   - amount: 3
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sherry (oder Gognac)"
     note: "3 Esslöffel Sherry (oder Gognac)"
   - amount: 1
@@ -35,7 +35,7 @@ ingredients:
     name: "Salz bzw. nach Geschmack"
     note: "1 Prise Salz, bzw. nach Geschmack"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Dijon-Senf (optional)"
     note: "1 Teelöffel Dijon-Senf (optional)"
   - amount: 4
@@ -47,7 +47,7 @@ ingredients:
     name: "Rahm"
     note: "2 dl Rahm"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "kalte Butter"
     note: "1 Esslöffel kalte Butter"
 steps:

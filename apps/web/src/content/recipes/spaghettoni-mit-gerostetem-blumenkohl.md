@@ -11,27 +11,26 @@ difficulty: ~
 image: "/images/recipes/107c7ba474304834708aa136d3967d0fe83.png"
 ingredients:
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Öl, zum anbraten"
     note: "1 Esslöffel Öl, zum anbraten"
   - amount: 1
-    unit: "Blumenkohl"
-    name: "(klein), in kleinen Röschen"
+    name: "Blumenkohl (klein), in kleinen Röschen"
     note: "1 Blumenkohl (klein), in kleinen Röschen"
   - amount: 280
     unit: "g"
     name: "Spaghettoni (140 pro Person)"
     note: "280 g Spaghettoni (140 pro Person)"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Kapern"
     note: "1 Esslöffel Kapern"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Oliven, grüne, in Ringe geschnitten"
     note: "1 Esslöffel Oliven, grüne, in Ringe geschnitten"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Butter, zum Unterheben"
     note: "1 Esslöffel Butter, zum Unterheben"
   - amount: ~

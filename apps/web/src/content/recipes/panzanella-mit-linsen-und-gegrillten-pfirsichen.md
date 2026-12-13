@@ -11,16 +11,16 @@ cookTime: 15
 difficulty: ~
 image: "/images/recipes/107f02cb51ee5ff44a181b4f2764b45a3eb.png"
 ingredients:
-  - amount: ~
-    unit: ~
-    name: "100g brot, altes, in würfel geschnitten"
+  - amount: 100
+    unit: "g"
+    name: "brot, altes, in würfel geschnitten"
     note: "100g brot, altes, in würfel geschnitten"
   - amount: 1
-    unit: "schuss"
+    unit: "Schuss"
     name: "olivenöl"
     note: "1 schuss olivenöl"
   - amount: 1
-    unit: "schuss"
+    unit: "Schuss"
     name: "Rotweinessig"
     note: "1 schuss rotweinessig"
   - amount: ~
@@ -31,17 +31,17 @@ ingredients:
     unit: ~
     name: "Pfeffer, nach Geschmack"
     note: "pfeffer, nach geschmack"
-  - amount: ~
-    unit: ~
-    name: "10g parmesan"
+  - amount: 10
+    unit: "g"
+    name: "parmesan"
     note: "10g parmesan"
-  - amount: ~
-    unit: ~
-    name: "200g Tomaten, verschieden Sorten"
+  - amount: 200
+    unit: "g"
+    name: "Tomaten, verschieden Sorten"
     note: "200g Tomaten, verschieden Sorten"
-  - amount: ~
-    unit: ~
-    name: "10g basilikum"
+  - amount: 10
+    unit: "g"
+    name: "basilikum"
     note: "10g basilikum"
   - amount: 50
     unit: "g"
@@ -52,8 +52,7 @@ ingredients:
     name: "Pfirsich, in Scheiben geschnitten"
     note: "1 Pfirsich, in Scheiben geschnitten"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel, in feine Ringe, 15 Minuten in Eiswasser"
+    name: "rote Zwiebel, in feine Ringe, 15 Minuten in Eiswasser"
     note: "1 rote Zwiebel, in feine Ringe, 15 Minuten in Eiswasser"
   - amount: 1
     unit: ~

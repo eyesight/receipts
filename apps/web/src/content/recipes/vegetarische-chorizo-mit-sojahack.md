@@ -23,7 +23,7 @@ ingredients:
     name: "Kichererbsenmehl"
     note: "15 g Kichererbsenmehl"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Chiliflocken"
     note: "1 Esslöffel Chiliflocken"
   - amount: ~
@@ -31,11 +31,11 @@ ingredients:
     name: "eine Prise Muskat"
     note: "eine Prise Muskat"
   - amount: 1.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Fenchelsamen"
     note: "1.5 Teelöffel Fenchelsamen"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Salz"
     note: "2 Teelöffel Salz"
   - amount: ~
@@ -43,7 +43,7 @@ ingredients:
     name: "etwas Randenpulver"
     note: "etwas Randenpulver"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Knoblauchpulver"
     note: "1 Teelöffel Knoblauchpulver"
   - amount: ~
@@ -51,19 +51,19 @@ ingredients:
     name: "etwas schwarzer Pfeffer"
     note: "etwas schwarzer Pfeffer"
   - amount: 2.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprikapulver"
     note: "2.5 Teelöffel Paprikapulver"
   - amount: 2.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "2.5 Teelöffel Paprika, geräuchert"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Koriander"
     note: "2 Teelöffel Koriander"
   - amount: 2
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Oregano"
     note: "2 Teelöffel Oregano"
   - amount: 120
@@ -71,11 +71,11 @@ ingredients:
     name: "Wasser"
     note: "120 g Wasser"
   - amount: 2
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Tomatenkonzentrat"
     note: "2 Esslöffel Tomatenkonzentrat"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Miso"
     note: "1 Teelöffel Miso"
   - amount: 5

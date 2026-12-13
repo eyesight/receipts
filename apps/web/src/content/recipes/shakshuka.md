@@ -11,12 +11,11 @@ difficulty: ~
 image: "/images/recipes/10795a6f0340e804f01b3176c0eeadb761f.png"
 ingredients:
   - amount: 1
-    unit: "Büchse"
+    unit: "Dose"
     name: "Pelati, 400 g"
     note: "1 Büchse Pelati, 400 g"
   - amount: 1
-    unit: "gelbe"
-    name: "Spitzpaprika, halbiert, in feine Streifen"
+    name: "gelbe Spitzpaprika, halbiert, in feine Streifen"
     note: "1 gelbe Spitzpaprika, halbiert, in feine Streifen"
   - amount: 1
     unit: ~
@@ -27,16 +26,15 @@ ingredients:
     name: "Knoblauchzehe, fein gehackt"
     note: "1 Knoblauchzehe, fein gehackt"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Paprika"
     note: "1 Teelöffel Paprika"
   - amount: 1
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Kreuzkümmel, germörsert"
     note: "1 Teelöffel Kreuzkümmel, germörsert"
   - amount: 1
-    unit: "Chili"
-    name: "(Optional)"
+    name: "Chili (Optional)"
     note: "1 Chili (optional)"
   - amount: 1
     unit: "Schuss"
@@ -47,11 +45,11 @@ ingredients:
     name: "Eier"
     note: "2 Eier"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "2 Prisen Salz, bzw. nach Geschmack"
   - amount: 2
-    unit: "Prisen"
+    unit: "Prise"
     name: "Pfeffer, bzw. nach Geschmack"
     note: "2 Prisen Pfeffer, bzw. nach Geschmack"
 steps:

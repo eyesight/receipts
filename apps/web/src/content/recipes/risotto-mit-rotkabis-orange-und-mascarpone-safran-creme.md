@@ -19,7 +19,7 @@ ingredients:
     name: "Blutorange, saft"
     note: "1 Blutorange, saft"
   - amount: 1
-    unit: "Liter"
+    unit: "l"
     name: "Wasser"
     note: "1 Liter Wasser"
   - amount: 40
@@ -39,8 +39,7 @@ ingredients:
     name: "Parmesan"
     note: "5 g Parmesan"
   - amount: 1
-    unit: "rote"
-    name: "Zwiebel"
+    name: "rote Zwiebel"
     note: "1 rote Zwiebel"
   - amount: 300
     unit: "g"
@@ -55,7 +54,7 @@ ingredients:
     name: "Parmesan"
     note: "50 g Parmesan"
   - amount: 4
-    unit: "Prisen"
+    unit: "Prise"
     name: "Salz bzw. nach Geschmack"
     note: "4 Prisen Salz, bzw. nach Geschmack"
 steps:

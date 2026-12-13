@@ -27,7 +27,7 @@ ingredients:
     unit: "ml"
     name: "Sahne, lauwarm"
   - amount: "2"
-    unit: "Stangen"
+    unit: "Stange"
     name: "Lauch"
   - amount: "100"
     unit: "ml"

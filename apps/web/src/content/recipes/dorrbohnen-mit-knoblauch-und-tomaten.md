@@ -39,7 +39,7 @@ ingredients:
     name: "Pfeffer, nach Geschmack"
     note: "Pfeffer, nach Geschmack"
   - amount: 0.5
-    unit: "Teelöffel"
+    unit: "TL"
     name: "Chiliflocken (optional)"
     note: "0.5 Teelöffel Chiliflocken (optional)"
   - amount: 400

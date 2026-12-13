@@ -15,15 +15,14 @@ ingredients:
     name: "Gemüsebrühe, selbstgemachte, ohne Salz"
     note: "8 dl Gemüsebrühe (selbstgemachte, ohne Salz)"
   - amount: 1
-    unit: "kleine"
     name: "Zimtstange, in Pfanne kurz geröstet"
-    note: "1 kleine Zimtstange, in Pfanne kurz geröstet"
-  - amount: 3
-    unit: "Teelöffel"
+    note: "kleine"
+  - amount: 0.75
+    unit: "TL"
     name: "Koriandersamen, in Pfanne kurz geröstet"
     note: "3/4 Teelöffel Koriandersamen, in Pfanne kurz geröstet"
-  - amount: 3
-    unit: "Teelöffel"
+  - amount: 0.75
+    unit: "TL"
     name: "Fenchelsamen, in Pfanne kurz geröstet"
     note: "3/4 Teelöffel Fenchelsamen, in Pfanne kurz geröstet"
   - amount: 3
@@ -38,29 +37,29 @@ ingredients:
     unit: ~
     name: "Kardamom (optional), in Pfanne kurz geröstet"
     note: "Kardamom (optional), in Pfanne kurz geröstet"
-  - amount: ~
+  - amount: 10
+    unit: "g"
+    name: "getrocknete Shitake Pilze"
+    note: "mindestens"
+  - amount: 5
+    unit: "cm"
+    name: "Ingwer"
+    note: "ca."
+  - amount: 1
     unit: ~
-    name: "– 10 g+ getrocknete Shitake Pilze"
-    note: "– 10 g+ getrocknete Shitake Pilze"
-  - amount: ~
-    unit: ~
-    name: "– ca. 5 cm Ingwer"
-    note: "– ca. 5 cm Ingwer"
-  - amount: ~
-    unit: ~
-    name: "– 1 Noriblatt (optional)"
+    name: "Noriblatt (optional)"
     note: "– 1 Noriblatt (optional)"
-  - amount: ~
-    unit: ~
-    name: "– ca. 1 Esslöffel Ahornsirup (optional)"
-    note: "– ca. 1 Esslöffel Ahornsirup (optional)"
-  - amount: ~
-    unit: ~
-    name: "– 4 g Salz"
+  - amount: 1
+    unit: "EL"
+    name: "Ahornsirup (optional)"
+    note: "ca."
+  - amount: 4
+    unit: "g"
+    name: "Salz"
     note: "– 4 g Salz"
   - amount: ~
     unit: ~
-    name: "– Stängel der Koriander (optional)"
+    name: "Stängel der Koriander (optional)"
     note: "– Stängel der Koriander (optional)"
   - amount: 250
     unit: "g"
@@ -75,16 +74,15 @@ ingredients:
     name: "Chilis (in feine ringe)"
     note: "Chilis (in feine ringe)"
   - amount: 2
-    unit: "Schnitz"
+    unit: "Scheibe"
     name: "Limetten (zum drüber träufeln)"
     note: "2 Schnitz Limetten (zum drüber träufeln)"
   - amount: ~
     unit: ~
     name: "Sojasauce, auf den Tisch stellen, nach Geschmack"
     note: "Sojasauce, auf den Tisch stellen, nach Geschmack"
-  - amount: 1
-    unit: "Zwiebel"
-    name: "(in Ringe geschnitten)"
+  - amount: 0.5
+    name: "Zwiebel (in Ringe geschnitten)"
     note: "1/2 Zwiebel (in Ringe geschnitten)"
   - amount: ~
     unit: ~
@@ -115,19 +113,19 @@ ingredients:
     name: "Austernpilze"
     note: "200 g Austernpilze"
   - amount: 1
-    unit: "Esslöffel"
+    unit: "EL"
     name: "Sojasauce"
     note: "1 Esslöffel Sojasauce"
   - amount: 1
     unit: "Prise"
     name: "Salz"
     note: "1 Prise Salz"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Paprika, geräuchert"
     note: "1/2 Teelöffel Paprika, geräuchert"
-  - amount: 1
-    unit: "Teelöffel"
+  - amount: 0.5
+    unit: "TL"
     name: "Liquid Smoke"
     note: "1/2 Teelöffel Liquid Smoke"
 steps:
