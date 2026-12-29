@@ -69,6 +69,20 @@ steps:
     tip: "Schmeckt auch am nächsten Tag noch sehr gut."
     duration: 45
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Tomaten-Sahne-Sauce mit rohen Hähnchen- und Paprikawürfeln einfrieren; am Backtag Orzo und Käse frisch dazugeben und backen."
+  kidFriendly: "yes"
+  protein:
+    - "haehnchen"
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

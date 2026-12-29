@@ -77,6 +77,19 @@ steps:
   - order: 6
     text: "Zum Schluss Zitronensaft auspressen und für diejenigen, die ihren Kısır mit mehr Zitrone essen möchten, Zitronenscheiben an die Seite legen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Milde (nicht scharfe) Paprikapaste verwenden und weniger rohe Frühlingszwiebeln nehmen."
+  protein:
+    - "keins"
+  method:
+    - "ohne-kochen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

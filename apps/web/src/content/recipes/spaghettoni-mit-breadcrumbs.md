@@ -50,6 +50,20 @@ steps:
   - order: 1
     text: "Brotkrümel in Olivenöl anbraten bis Goldbraun, etwas Chiliflocken und Petersilie untermischen, Zur Seite stellen. In Pfanne ca. 2 Esslöffel Olivenöl erhitzen und die frisch abgegossene Pasta mit etwas Pastawasser und Petersilie untermischen. Auf Teller anrichten und Brotkrümel drüber streuen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Brotkrümel für das Kind ohne Chiliflocken rösten oder Chili erst am Teller der Erwachsenen dazugeben."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

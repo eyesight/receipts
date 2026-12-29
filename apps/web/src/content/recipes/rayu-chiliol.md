@@ -69,6 +69,18 @@ steps:
   - order: 1
     text: "Öl erhitzen ca. 180 Grad. Alle Zutaten ausser Chili beigeben und frittieren bis Zwiebeln Goldbraun sind. Zutaten heraus sieben. Ca. 10 min stehen lassen oder bis ca. 120 Grad. Chiliflocken in Öl geben und untermischen. Ca. 1 Stunde abkühlen lassen, in Glasbehälter, diesen in Kühlschrank geben."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "no"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

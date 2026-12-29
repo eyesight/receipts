@@ -50,6 +50,18 @@ steps:
   - order: 3
     text: "Ofentemperatur auf 250 Grad mit Grill erhöhen. Tofu-Scheiben auf jeder Seite 2 bis 3 Minuten rösten auf oberster Schiene"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

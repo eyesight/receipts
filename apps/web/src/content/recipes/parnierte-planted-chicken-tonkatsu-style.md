@@ -50,6 +50,19 @@ steps:
   - order: 3
     text: "Grillrost mit einem Backpapier belegen. Darauf die panierten Planted Chicken Stücke legen. Diese leicht mit Öl besprühen und für ca. 20 Minuten bei 220 Grad Umluft backen – bis Goldbraun."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "planted"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

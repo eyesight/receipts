@@ -61,6 +61,20 @@ steps:
   - order: 5
     text: "Herausnehmen und für 5 Minuten beiseitestellen, dann in Spalten schneiden (oder mit den Händen zerteilen!) und mit Zitronenspalten und Salz oder mit der Tahin-Sauce (siehe unten) servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Dem Kind nur weiche Röschen geben, ohne die knusprig-schwarzen Blätter; Tahin-Sauce mit wenig rohem Knoblauch oder nur Zitrone bzw. Crème fraîche."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -4,7 +4,7 @@ description: ""
 category: "Hauptgericht"
 tags:
   - "Samsung Food Import"
-servings: 1
+servings: 2
 prepTime: 30
 cookTime: 10
 difficulty: ~
@@ -66,6 +66,21 @@ steps:
   - order: 3
     text: "Pizokel zum Gemüse geben und kurz vermengen. Auf einen Teller geben und mit frischer Minze und Schnitelauch garnieren. Etwas Zitronenabrieb und Zitronen-Knoblauchöl drüber träufeln. Fertig. Optional etwas gebeiztes Eigelb zum drüber reiben."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gekochte Pizokel einfrieren; Lauch, Erbsen, Bärlauch und Kräuter frisch in der Pfanne zubereiten und erst dann vermengen."
+  kidFriendly: "adaptable"
+  kidNote: "Zedernkerne weglassen oder fein hacken, Knoblauchöl sparsam verwenden."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

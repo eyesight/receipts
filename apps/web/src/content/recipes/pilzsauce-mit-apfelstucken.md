@@ -66,6 +66,20 @@ steps:
   - order: 1
     text: "Äpfel bei hoher Temperatur anbraten und zur Seite stellen. Pilze portionenweise scharf anbraten bis goldbraun. Temperatur runter stellen, Bratbutter, Knoblauch und Petersilie beigeben und 2 bis 3 Minuten andünsten. Sojasauce und Paprika beigeben und kurz mitdünsten. Mit Rahm und Wasser aufgiessen, die Äpfel untermischen und alles zusammen kurz einkochen lassen. Mit Gnocchi, Reis oder geröstetem Brot servieren."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Pilz-Rahmsauce einfrieren (Halbrahm kann leicht ausflocken, beim Aufwärmen gut rühren), Reis frisch kochen."
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

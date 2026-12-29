@@ -101,6 +101,20 @@ steps:
   - order: 3
     text: "Die Lasagne mit 1 EL Sahne und 1 EL Öl beträufeln, dann mit Alufolie bedecken und 15 Minuten backen. Die Folie entfernen und die Ofentemperatur auf 220°C (Umluft) erhöhen. Die Lasagne weitere 12 Minuten backen, nach der Hälfte der Zeit die Form drehen. Den Backofengrill einschalten und die Lasagne noch 2 Minuten gratinieren, bis der Rand braun und knusprig ist. Beiseitestellen und etwa 5 Minuten abkühlen lassen, dann mit der restlichen Sahne und dem restlichen Öl (je 1 EL) beträufeln. Mit der restlichen Petersilie und 1 kräftigen Prise Pfeffer bestreuen und servieren."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chilis für das ganze Gericht weglassen oder entkernen, da die Sauce nicht vorher abgenommen werden kann."
+  protein:
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

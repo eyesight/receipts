@@ -88,6 +88,20 @@ steps:
     text: "Fülle die Kartoffeln großzügig mit der vorbereiteten Hack-Mischung und bestreue sie mit Käse. Schiebe die gefüllten Kartoffeln zurück in den Ofen und backe sie, bis der Käse geschmolzen und leicht gebräunt ist."
     title: "Füllen und überbacken"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Vegane Bolognese-Füllung einfrieren; Kartoffeln frisch backen, dann füllen und mit Käse überbacken."
+  kidFriendly: "yes"
+  protein:
+    - "fleischersatz"
+  method:
+    - "ofen"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

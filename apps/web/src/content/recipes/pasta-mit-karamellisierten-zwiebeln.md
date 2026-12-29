@@ -41,6 +41,19 @@ steps:
   - order: 1
     text: "Zwiebeln in Butter andünsten bis diese Goldbraun sind. Knoblauch unterheben und kurz mit dünsten. Sojasauce dazu geben und kurz einziehen lassen. Mit Gemüsebrühe aufgiessen und diese aufkoche lassen. Pasta und kochen bis Al Dente. Ganz zum Schluss den geriebenen Köse unterheben."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Karamellisierte Zwiebeln mit Knoblauch und Sojasauce einfrieren; Pasta frisch in Brühe kochen und Käse frisch unterheben."
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

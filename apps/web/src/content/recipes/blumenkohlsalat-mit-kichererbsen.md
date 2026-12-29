@@ -65,6 +65,19 @@ steps:
   - order: 3
     text: "In einer grossen Schüssel den Spinat und den Inhalt des Backofens hinzufügen, mit Balsamico-Essig beträufeln und durchschwenken. Die Hitze des Blumenkohls wird den Spinat etwas aufweichen (Hinweis: Wenn Sie den Salat nicht sofort essen wollen, lassen Sie das Blech aus dem Ofen vollständig abkühlen, bevor Sie es mit dem Spinat mischen)."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Ganze Haselnüsse für das Kind weglassen oder fein mahlen."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

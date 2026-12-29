@@ -87,6 +87,18 @@ steps:
     title: "Abschmecken und servieren"
     tip: "Passt hervorragend zu Baguette."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

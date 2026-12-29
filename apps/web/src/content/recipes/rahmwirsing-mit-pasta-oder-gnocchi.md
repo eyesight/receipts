@@ -56,6 +56,19 @@ steps:
   - order: 2
     text: "Bratbutter in einer Pfanne schmelzen und die Wirsingstreifen über mittlerer Hitze ca. 3 Min. anbraten. Knoblauch dazugeben und weitere ca. 2 Min. anbraten. Schlagsahne und Senf dazugeben und über mittlerer Hitze köcheln lassen, bis der Wirsing weich ist und die Sahne andickt. Kalte Butter einrühren und mit Kümmel, Zitronensaft, Salz und Pfeffer abschmecken."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

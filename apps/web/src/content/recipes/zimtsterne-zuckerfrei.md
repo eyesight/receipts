@@ -15,6 +15,7 @@ tags:
   - "Brotbox"
   - "Advent"
   - "Ohne raffinierten Zucker"
+servings: 6
 prepTime: 40
 cookTime: 12
 difficulty: easy
@@ -71,6 +72,19 @@ steps:
     title: "Backen"
     duration: 12
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

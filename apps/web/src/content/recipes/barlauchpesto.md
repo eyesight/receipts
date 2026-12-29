@@ -57,6 +57,19 @@ ingredients:
 steps:
   []
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chili weglassen oder Kinderportion vor dem Schärfen abnehmen; Nüsse fein zerstossen."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

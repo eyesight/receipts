@@ -50,6 +50,19 @@ steps:
   - order: 1
     text: "Alles zusammen vermischen und ca. 2 Esslöffel des aufgefangen Pilzwasser beigeben."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Knoblauch für das Kind weglassen oder stark reduzieren und alles fein pürieren, damit keine zähen Pilzstücke bleiben."
+  protein:
+    - "keins"
+  method:
+    - "ohne-kochen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

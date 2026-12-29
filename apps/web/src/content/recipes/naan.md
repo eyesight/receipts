@@ -40,6 +40,18 @@ steps:
   - order: 2
     text: "In heisser Gusseisenpfanne pro Seite ca. 3 Minuten braten. Das erste Mal wenden, wenn die Oberseite blasen wirft."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

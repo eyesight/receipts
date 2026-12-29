@@ -109,6 +109,22 @@ steps:
   - order: 5
     text: "Das restliche Öl (1 EL) in einem kleinen Topf bei mittlerer bis hoher Temperatur erhitzen. Die restliche Chilischote und die restlichen Curry- blätter darin 1 Minute braten, bis die Blätter knusprig sind und duften. Auf den Auberginenröllchen verteilen. Das Gericht mit dem restlichen Limetten- saft (1 EL) beträufeln, mit Koriandergrün bestreuen und servieren."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chili im Dal stark reduzieren oder weglassen, einige Röllchen ohne scharfes Mango-Pickle füllen und das Chili-Curryblatt-Topping beim Kinderteller weglassen."
+  protein:
+    - "milchprodukte"
+    - "huelsenfruechte"
+  method:
+    - "ofen"
+    - "herd"
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

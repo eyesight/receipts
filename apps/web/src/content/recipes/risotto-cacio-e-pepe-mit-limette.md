@@ -60,6 +60,18 @@ steps:
   - order: 2
     text: "Reis kurz anrösten (ohne Öl). Mit Basisbrühe aufgiessen und ca. 15 Minuten bei geringer Hitze köcheln lassen. Bei der Gewünschten Konsistenz und Biss die Herdplatte abstellen und Pecorino/Butter unterheben. Einige Drehungen frisch gemahlener frischer Pfeffer untermischen. Auf Teller anrichten und mit etwas frisch geriebener Limette dekorieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "no"
+  protein:
+    - "milchprodukte"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

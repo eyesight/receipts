@@ -84,6 +84,22 @@ steps:
     title: "Überbacken"
     duration: 15
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Bolognese-Sauce einfrieren; Klöße mit Mini-Mozzarella frisch garen, dann schichten und mit Mozzarella überbacken."
+  kidFriendly: "yes"
+  protein:
+    - "fleisch"
+    - "milchprodukte"
+  method:
+    - "herd"
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

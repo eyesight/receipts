@@ -11,6 +11,7 @@ tags:
   - "Einfach"
   - "Reis"
   - "Italienisch"
+servings: 5
 prepTime: 10
 cookTime: 35
 difficulty: easy
@@ -69,6 +70,19 @@ steps:
     tip: "Nach dem Backen mit frisch geriebenem Parmesan bestreuen."
     duration: 35
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "ofen"
+  batchFriendly: false
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

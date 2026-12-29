@@ -65,6 +65,18 @@ steps:
   - order: 3
     text: "Zwiebeln in Öl andünsten. Reis beigeben und kurz mitdünsten. Mit ca. 80 Prozent der Brühe ablöschen und eine grosse Prise Salz beigeben. Ca. 15 Minuten köcheln lassen. Risotto probieren und je nach Biss des Reises noch mal etwas Brühe beigeben. Parmesan und Butter untermischen, gut umrühren. Je nach Konsistenz des Risottos noch mal ein wenig Brühe untermischen. Servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

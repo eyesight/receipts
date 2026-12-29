@@ -81,6 +81,20 @@ steps:
   - order: 5
     text: "Abschmecken und servieren: Den Zitronensaft einrühren und mit frischem Basilikum garnieren. Nach Belieben mit Sauerkraut oder Kabeljau servieren."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gemüse-Bohnen-Tomatensauce ohne Orzo einfrieren; Orzo beim Aufwärmen frisch darin garen oder separat kochen, Zitronensaft und Basilikum frisch dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Oliven weglassen oder für die Kinderportion klein hacken."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

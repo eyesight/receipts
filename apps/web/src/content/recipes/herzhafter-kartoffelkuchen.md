@@ -92,6 +92,20 @@ steps:
     tip: "Schmeckt auch kalt hervorragend!"
     duration: 10
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

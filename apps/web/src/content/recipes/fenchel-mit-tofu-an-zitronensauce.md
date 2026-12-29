@@ -67,6 +67,20 @@ steps:
   - order: 2
     text: "In der Pfanne, in der der Tofu angebraten wurde Knoblauch und Zwiebeln anschwitzen. Mit Weisswein ablöschen und diesen kurz einkochen lassen. 1 Teelöffel Senf, 1 Teelöffel Honig, etwas Butter, 2 Teelöffel Kapern und die gescheibten Zitronen untermischen und eindicken lassen. Mit Salz und Pfeffer abschmecken. Servieren, z.B. mit Reisnudeln."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Pistazien weglassen oder fein hacken, Zitronenscheiben und Kapern aus der Kinderportion entfernen."
+  protein:
+    - "tofu"
+  method:
+    - "ofen"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

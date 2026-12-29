@@ -82,6 +82,18 @@ steps:
   - order: 13
     text: "Die Scheiben wieder in den Ofen geben und braten, bis auch die andere Seite eine dunkelgoldene Farbe mit einem leichten Brand hat."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

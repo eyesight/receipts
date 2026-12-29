@@ -21,6 +21,22 @@ ingredients:
 steps:
   []
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Brühe/Tare und gebratenes vegetarisches Hack einfrieren; Nudeln, Mais, Ramenei und Toppings frisch dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Kinderportion ohne Chiliöl und Szechuan-Pfeffer abnehmen, Ei klein schneiden."
+  protein:
+    - "fleischersatz"
+    - "ei"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

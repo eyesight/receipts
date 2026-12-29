@@ -41,6 +41,19 @@ steps:
   - order: 1
     text: "Spargeln schälen. Zwiebeln und Knoblauch grob hacken. Spargeln in etwas Öl bei hoher Hitze anbraten. Zwiebeln und Knoblauch beigeben, Spargeln mit Salz und Pfeffer würzen. Wenn die Spargeln schön angeröstet sind, Butterbeigeben, schmelzen lassen und gleich mit Weisswein ablöschen und kurz einkochen lassen. Nun mit Gemüsebrühe und ein wenig Miso aufgiessen. Pfanne bei 180 Grad im Ofen für ca. 20 Min schmoren lassen. Auf Teller anrichten und mit etwas Schnittlauch bestreuen. Optional ein frisches Eigelb drüber geben."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "no"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -11,6 +11,7 @@ tags:
   - "Schnell"
   - "Griechisch"
   - "Ofengericht"
+servings: 5
 prepTime: 10
 cookTime: 30
 difficulty: easy
@@ -58,6 +59,20 @@ steps:
     tip: "Wichtig: Zwischendurch ein paar Mal umrühren, damit nichts anbrennt und die Flüssigkeit gleichmäßig aufgenommen wird."
     duration: 30
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gemüse mit Sahne, Brühe und Gewürzen vorbereitet einfrieren; Kritharaki und Feta frisch dazugeben und backen."
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

@@ -102,6 +102,20 @@ steps:
     title: "Auskühlen und füllen"
     tip: "Ideen für die Füllung: Fermentiertes wie Sauerkraut oder Kimchi, gebratene Sojaschnetzel oder Tofu, veganes Hackfleisch, Fisch (z.B. Sardinen oder Lachs) oder Huhn, Joghurtsauce mit Tahini oder angerührter Knoblauch-Skyr, gebratenes oder rohes Gemüse, Hülsenfrüchte (Bohnen, Kichererbsen, Linsen), Halloumi, Feta, Rührei oder Avocado."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Rote Zwiebel und eingelegte Peperoni beim Kind weglassen."
+  protein:
+    - "milchprodukte"
+    - "fleischersatz"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

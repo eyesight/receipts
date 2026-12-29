@@ -123,6 +123,20 @@ steps:
   - order: 1
     text: "275 bis 300 Grad unter und oberhitze. Teig so Dünn wie möglich auswallen. Dünn bestreichen. Auf Unterster Schiene 2-3 Minuten backen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Die Hack-Gemüse-Masse für den Belag lässt sich einfrieren. Teig auswallen, Lahmacun backen und Zwiebeln, Petersilie, Tomaten und Zitrone als Topping frisch."
+  kidFriendly: "adaptable"
+  kidNote: "Vor dem Würzen mit Chiliflocken und Chilipulver einen Teil der Masse fürs Kind abnehmen und rohe Zwiebeln weglassen."
+  protein:
+    - "fleischersatz"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

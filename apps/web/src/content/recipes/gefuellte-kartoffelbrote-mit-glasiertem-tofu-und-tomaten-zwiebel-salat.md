@@ -181,6 +181,21 @@ steps:
     tip: "Sofort servieren, damit die Böden nicht durchweichen."
     duration: 5
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Rohe rote Zwiebel im Salat weglassen, nur Tomaten geben; Tofu in kleine Stücke zupfen."
+  protein:
+    - "tofu"
+  method:
+    - "topf"
+    - "ofen"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-10-16
 updatedAt: 2026-10-16
 ---

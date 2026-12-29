@@ -58,6 +58,18 @@ steps:
     text: "Nach dem Backen mit einer Gabel alles gut miteinander vermengen und servieren."
     title: "Vermengen und servieren"
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

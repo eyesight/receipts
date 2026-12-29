@@ -43,6 +43,18 @@ steps:
   - order: 3
     text: "Die Auflaufform mit dem restlichen Öl einpinseln. Die Gemüse- polenta darin glatt verteilen und abkühlen lassen. Aus der Form stürzen und in babygerechte Stücke teilen. Im Kühlschrank sind die Schnitten 2 Tage haltbar und lassen sich einfrieren"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

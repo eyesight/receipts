@@ -13,6 +13,7 @@ tags:
   - "Vegan"
   - "Sommer"
   - "Ohne raffinierten Zucker"
+servings: 4
 prepTime: 15
 cookTime: 480
 difficulty: easy
@@ -72,6 +73,19 @@ steps:
     tip: "Am besten über Nacht einfrieren für ein festes Ergebnis."
     duration: 480
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "ohne-kochen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-28
 updatedAt: 2026-06-28
 ---

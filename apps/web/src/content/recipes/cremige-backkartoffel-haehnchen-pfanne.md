@@ -97,6 +97,20 @@ steps:
     text: "Sofort servieren und genießen."
     title: "Servieren"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Angebratenes Hähnchen in der Sahnesauce einfrieren; Kartoffeln frisch im Ofen backen, Parmesan und Petersilie frisch dazugeben."
+  kidFriendly: "yes"
+  protein:
+    - "haehnchen"
+  method:
+    - "ofen"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-28
 updatedAt: 2026-06-28
 ---

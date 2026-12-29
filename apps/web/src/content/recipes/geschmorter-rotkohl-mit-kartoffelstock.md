@@ -82,6 +82,20 @@ steps:
   - order: 3
     text: "Das Püree in Schüsseln geben, mit dem Kohl, der Sauce und der Petersilie anrichten"
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Kohl klein schneiden, Thymianzweige entfernen; Kartoffelstock ist problemlos."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

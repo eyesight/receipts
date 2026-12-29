@@ -134,6 +134,21 @@ steps:
   - order: 2
     text: "Reisnudeln in Schüssel. Mit Brühe übergiessen. Alle Toppings darauf platzieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chili und Sriracha weglassen, ganze Gewürze sicher entfernen, Pilze klein schneiden."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "ofen"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -36,6 +36,20 @@ steps:
   - order: 3
     text: "Direkt auf dem Teller mit etwas schwarzem Pfeffer würzen. Optional mit ein wenig sehr fein gehakten Petersilienblätter und Chiliflocken bestreuen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chili und Chiliflocken für die Kinderportion weglassen."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

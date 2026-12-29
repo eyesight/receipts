@@ -13,7 +13,7 @@ tags:
   - "Dinkel"
   - "Fingerfood"
   - "ocr"
-servings: 4
+servings: 12
 prepTime: 10
 cookTime: 18
 difficulty: easy
@@ -64,6 +64,18 @@ steps:
     title: "Abkühlen lassen"
     tip: "Abgekühlte Muffins in einem luftdichten Behälter im Kühlschrank bis zu 3 Tage aufbewahren. Zum Einfrieren einzeln auf einem Tablett einfrieren und dann in einen Gefrierbeutel umfüllen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

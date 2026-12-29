@@ -105,6 +105,22 @@ ingredients:
 steps:
   []
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gebratenes Hack-Topping einfrieren; Sesamsauce, Ramennudeln, Ei, Mais und Erdnüsse frisch dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Chiliöl und Rayu beim Kinderteller weglassen, Erdnüsse fein mahlen oder weglassen, Nudeln kürzer schneiden."
+  protein:
+    - "fleischersatz"
+    - "ei"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

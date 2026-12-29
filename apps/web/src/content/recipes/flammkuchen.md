@@ -104,6 +104,19 @@ steps:
   - order: 2
     text: "Ofen auf 250 Grad mit Unter- und Oberhitze aufheizen. Den Teig erst 4 bis 5 Minuten ohne Creme und Auflagen vorbacken (wenn sich Blasen bilden, können die danach wieder flachgedrückt werden). Danach mit Creme Fraiche bestreichen und die Beilagen darauf verteilen. Für weitere 6 bis 8 Minuten backen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Fürs Kind die Variante mit Crème fraîche, Salz und Pfeffer ohne Meerrettich, Sriracha und Chili; Cherrytomaten vierteln."
+  protein:
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

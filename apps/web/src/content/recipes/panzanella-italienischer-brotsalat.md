@@ -55,6 +55,19 @@ steps:
   - order: 3
     text: "Alles vermischen und ca. 3 bis 5 Minuten stehen lassen. Servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Rohen Knoblauch für die Kinderportion weglassen, Brotwürfel klein schneiden und gut durchziehen lassen, damit sie nicht hart sind."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

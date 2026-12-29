@@ -38,6 +38,18 @@ steps:
   - order: 1
     text: "Eine Auflaufform mit Butter oder Öl leicht einfetten und mit der halbierten Knoblauchzehe ausreiben Anschliessend scheibeln ich die zweite Zehe und streue ihn auf den Gratinboden. Die Kartoffeln in möglichst feine Scheiben schneiden (Grosse vorher längs halbieren) und dachziegelartig in die Form schichten. Leicht salzen und mit frisch gemahlenem Pfeffer bestreuen. Jetzt den Rahm (resp. Rahm/Milch) über die Kartoffeln giessen. Im auf 180 Grad vorgeheizten Ofen auf der 2 untersten Schiene ca. 40 bis 50 Min. backen. dann nochmals 1,5 dl Rahm darüber giessen und weitere 10 min. backen. Am Schluss sollte der Rahm aufgesogen und die Kartoffeln schön weich sein. Auch sollte es eine schöne, bräunliche Kruste haben"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

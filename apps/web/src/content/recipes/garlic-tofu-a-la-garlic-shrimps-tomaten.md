@@ -54,6 +54,19 @@ steps:
   - order: 1
     text: "Tofu in etwas Öl von allen Seiten anbraten. Wenn die Tofuwürfel goldbraun sind mit Olivenöl aufgiessen, Knoblauch dazu geben und 1-2 Minuten mitbraten, dabei ständig umrühren. Weisswein beigeben und 2 bis 3 Minuten einkochen lassen. Tomaten untermischen und kurz einkochen lassen. Mit etwas frisch gehackter Petersilie servieren."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Weisswein durch Gemüsebouillon ersetzen und weniger Knoblauch verwenden."
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

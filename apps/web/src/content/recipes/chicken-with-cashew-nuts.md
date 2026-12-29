@@ -94,6 +94,19 @@ steps:
   - order: 1
     text: "Gemüse Portionenweise in sehr heissen Gusseisenpfanne mit Öl anbraten und zur Seite stellen. Danach Planted Chicken anbraten. Wenn dieser Goldbraun ist, die Gewürze untermischen, kurz mitbraten und danach mit Sauce ablöschen und festgesetzte Stellen vom Boden der Pfanne kratzen. Nüsse Untermischen. Mit Reisnudeln servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Gebratenes Gemüse und Planted vor Chili und Sichuanpfeffer abnehmen, mit etwas Sauce ohne Chili mischen, Nüsse weglassen."
+  protein:
+    - "planted"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

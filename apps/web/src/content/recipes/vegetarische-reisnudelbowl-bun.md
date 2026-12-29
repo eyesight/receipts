@@ -228,6 +228,22 @@ steps:
   - order: 4
     text: "Gusseisenpfanne auf mindestens 140 Grad erhitzen. Öl beigeben und kurz heiss werden lassen, danach den zerbröselten Tofu in die Pfanne kippen und kurz ohne umrühren sitzen lassen. Nun von Zeit zu Zeit umrühren (dem Drang ständig umzurühren widerstehen) und braten bis ein grosser Teil vom Tofu schön gebräunt ist. Mit Sake ablöschen und kurz einziehen lassen. Sojasauce, Miso, Tomatenmark und die ganzen Gewürze untermischen alles zusammen einige Minuten fertig kochen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Das gebratene Tofu-Hack lässt sich einfrieren. Reisnudeln, Pilze, Zucchini, Kräutersauce, Pickles und frische Kräuter kommen frisch dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Beim Kind Sriracha und Chili in der Kräutersauce weglassen und die Erdnüsse nur fein gemahlen oder gar nicht verwenden."
+  protein:
+    - "tofu"
+  method:
+    - "topf"
+    - "ofen"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

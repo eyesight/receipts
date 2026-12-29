@@ -83,6 +83,19 @@ steps:
   - order: 4
     text: "Abschmecken mit Fischsauce, Palmzucker, und Salz. Eventuell noch etwas Currypaste zugeben, um den Geschmack zu verbessern."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Currysauce mit Planted Chicken, Karotten, Blumenkohl und Maiskölbchen einfrieren; Kartoffeln, Zucchini, Brokkoli, Zuckererbsen und Thaibasilikum beim Aufwärmen frisch dazugeben."
+  kidFriendly: "adaptable"
+  protein:
+    - "planted"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

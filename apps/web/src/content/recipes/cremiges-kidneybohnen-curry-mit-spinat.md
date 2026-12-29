@@ -80,6 +80,19 @@ steps:
     tip: "Mit frischer Petersilie garnieren für ein besseres Aroma."
     duration: 1
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Weniger rote Currypaste nehmen (z. B. 1–2 TL), denn sie kommt früh dazu und lässt sich nicht nachträglich abnehmen; mit Reis servieren."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

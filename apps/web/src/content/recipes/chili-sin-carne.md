@@ -81,6 +81,21 @@ steps:
   - order: 1
     text: "Tomaten in grosse Pfanne geben und zum Kochen bringen. In Bratpfanne fein gewürfelte Knoblauchzehen und Zwiebeln in etwas Olivenöl andünsten und danach das Hackfleisch dazugeben. Das Sojahack in die grosse Pfanne mit der dämpfenden Tomatensauce kippen. Chili und Peperoni ebenfalls in den Topf geben. Mit etwas frisch gemahlenen Pfeffer und Salz würzen. Mais und Kidneybonen dazugeben. Eine Priese Zucker. Das Ganze nun 1 bis 2 Stunden köcheln lassen und von Zeit zu Zeit umrühren. Schärfe testen und gegebenenfalls nochmal Chili oder Peperoncini dazugeben. Rüebli ca. 1/2 Stunde vor Schluss beigeben."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chilis stark reduzieren oder weglassen, da sie früh mitkochen; Erwachsene schärfen am Tisch nach."
+  protein:
+    - "huelsenfruechte"
+    - "tofu"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

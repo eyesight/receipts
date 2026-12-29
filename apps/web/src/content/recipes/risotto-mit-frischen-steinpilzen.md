@@ -81,6 +81,19 @@ steps:
   - order: 3
     text: "Zwiebeln Knoblauch in etwas Öl und Butter andünsten. Ein wenig der Brühe beigeben. Zur Seite Stellen. In der selben Pfanne mit einem Schuss Olivenöl da Reis anschwitzen. Mit Weisswein ablöschen. Danach die Gemüsebrühe und die gewürfelten Pilze beigeben und alles zusammen ca. 15 Minuten kochen lassen bzw. bis zum gewünschten Biss. Um die Konsistent vom Risotto zu steuern ggf. noch mal etwas Brühe untermischen. Etwas Butter und Parmesan unterheben. Direkt auf Tellern anrichten, kurz Pfeffern, mit gebratenen Pilzen belegen und mit etwas geriebenem Parmesan und Thymian bestreuen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

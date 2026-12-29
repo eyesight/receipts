@@ -41,6 +41,19 @@ steps:
   - order: 1
     text: "Knoblauch, Petersilien-Stängel und Chilis einige Minuten andünsten. Pelati, Salz und Pfeffer beigeben und ca. 20 Minuten mitkochen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chilis weglassen oder separat in Öl anbraten und erst in die Erwachsenenportionen geben, da sie sonst schon zu Beginn mitgekocht werden."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

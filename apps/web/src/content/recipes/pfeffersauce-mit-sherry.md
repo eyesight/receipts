@@ -54,6 +54,18 @@ steps:
   - order: 1
     text: "Schalotten in etwas Butter andünsten bis diese glasig sind, danach Knoblauch beigeben und kurz mit dünsten. Mit Sherry ablöschen und diesen einkochen. Gemüsebrühe beigeben und mindestens um die Hälfte reduzieren lassen auf hoher Stufe. Rahm untermischen und wieder einkochen lassen bis zur gewünschten Konsistenz. Etwas Kalte Butter unterheben. Mit Salz abschmecken. Servieren."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "no"
+  protein:
+    - "milchprodukte"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

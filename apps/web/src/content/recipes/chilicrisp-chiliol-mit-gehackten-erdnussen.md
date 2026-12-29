@@ -77,6 +77,18 @@ steps:
   - order: 6
     text: "Das noch ca. 120 Grad heisse Öl in eine grosse Schüssel mit den Chiliflocken giessen (Achtung: schäumt auf). Abkühlen lassen und in Gläser abfüllen. Im Kühlschrank einige Monate lagerbar."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "no"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

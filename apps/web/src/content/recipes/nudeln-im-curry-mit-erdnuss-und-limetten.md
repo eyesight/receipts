@@ -81,6 +81,21 @@ ingredients:
 steps:
   []
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Currysauce mit Kokoscreme und Erdnussbutter einfrieren; Linguini und Gemüse frisch kochen, Limettensaft und Koriander erst zum Servieren dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Beim Kind kein Chiliöl darüberträufeln; am besten cremige statt stückige Erdnussbutter nehmen."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -42,6 +42,21 @@ steps:
   - order: 1
     text: "Tomaten mit etwas Olivenöl und Salz rösten. Für 40 Minuten im Ofen bei bei 120 bis 140 Grad Umluft. Nochmal 15 bei 180 Grad. Zusammen mit den restlichen Zutaten mixen und unter die fertig gekochten Pasta mischen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Die gemixte Tomaten-Ricotta-Sauce einfrieren, die Pasta frisch kochen und frisches Basilikum erst nach dem Auftauen dazugeben."
+  kidFriendly: "adaptable"
+  kidNote: "Den Knoblauch mit den Tomaten rösten oder weniger nehmen, damit er roh gemixt nicht zu scharf ist."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

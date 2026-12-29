@@ -70,6 +70,20 @@ steps:
   - order: 3
     text: "Den Backofen auf 170 °C (Umluft) vorheizen. Die Butter mit dem Öl mischen. Den Blumenkohl mit dem Strunk nach unten in eine ofenfeste Form setzen und erst mit der Harissamischung bestreichen und anschließend mit ein wenig Salz bestreuen. Im heissen Ofen 40 Minuten bis zu 2 Stunden rösten, bis er richtig weich und dunkelbraun ist und die Blätter knusprig und geworden sind."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Einen Teil des Blumenkohls ohne Harissa bestreichen, Chili und ganze Pinienkerne beim Kind weglassen."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -50,6 +50,20 @@ steps:
   - order: 1
     text: "Schalotte und Knoblauchzehe abziehen und fein hacken. Butter in einer Pfanne erhitzen und Zwiebeln glasig andünsten. Knoblauch und Spinat dazugeben. Mit Salz und Pfeffer würzen. Auf geringer Hitze warmhalten."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Ei durchgegart statt mit flüssigem Eigelb, Hollandaise weglassen, Brot ohne harte Kruste in kleine Stücke schneiden."
+  protein:
+    - "ei"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

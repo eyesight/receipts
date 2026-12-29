@@ -80,6 +80,21 @@ ingredients:
 steps:
   []
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Höchstens die Jackfruit Ribs bzw. Pulled Mushrooms einfrieren; Tacos, eingelegtes Gemüse, Mayo, Koriander und Röstzwiebeln frisch dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Ohne Jalapeños, Chili in der Mayo und Koriander; eingelegte Zwiebeln weglassen, Taco klein schneiden."
+  protein:
+    - "fleischersatz"
+  method:
+    - "ofen"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

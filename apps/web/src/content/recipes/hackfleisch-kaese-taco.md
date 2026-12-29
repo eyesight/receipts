@@ -13,6 +13,7 @@ tags:
   - "Brotbox"
   - "Einfach"
   - "ocr"
+servings: 4
 prepTime: 10
 cookTime: 20
 difficulty: easy
@@ -67,6 +68,22 @@ steps:
     tip: "Darauf achten, dass die Wraps gleichmäßig goldbraun werden."
     duration: 15
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gewürzte Hackfleischfüllung einfrieren; Wraps mit Mozzarella frisch belegen und backen."
+  kidFriendly: "yes"
+  protein:
+    - "fleisch"
+    - "milchprodukte"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

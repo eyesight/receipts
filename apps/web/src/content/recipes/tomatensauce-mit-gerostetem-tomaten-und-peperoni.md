@@ -33,6 +33,19 @@ steps:
   - order: 1
     text: "Tomaten grob würfeln, mit Salz, Pfeffer bestreuen, mit Olivenöl beträufeln und alles gut durchmischen. Für 40 Minuten im Ofen bei bei 120 bis 140 Grad Umluft. Nochmal 15 bei 180 Grad. Danach das ganze mit etwas Basilikum mixen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Die optionale Chili weglassen, dann ist die Sauce mild."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

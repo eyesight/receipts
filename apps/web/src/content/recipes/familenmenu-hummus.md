@@ -34,6 +34,18 @@ steps:
   - order: 1
     text: "Alles im Mixer pürieren"
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "ohne-kochen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

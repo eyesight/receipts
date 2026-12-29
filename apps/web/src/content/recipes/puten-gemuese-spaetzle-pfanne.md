@@ -11,6 +11,7 @@ tags:
   - "Familienküche"
   - "Brotbox"
   - "ocr"
+servings: 4
 prepTime: 15
 cookTime: 35
 difficulty: easy
@@ -85,6 +86,21 @@ steps:
     title: "Spätzle hinzufügen"
     duration: 10
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Die Tomaten-Rahm-Sauce mit Pute und püriertem Gemüse einfrieren, die Spätzle beim Aufwärmen frisch dazugeben."
+  kidFriendly: "yes"
+  protein:
+    - "fleisch"
+  method:
+    - "ofen"
+    - "herd"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

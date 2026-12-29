@@ -61,6 +61,19 @@ steps:
   - order: 1
     text: "Die eingeweichten Bohnen ca. 2 Stunden mit zwei Lorbeerblätter kochen. Abgiessen und in Auflaufform kippen. Die gehakten Zwiebeln, den Knoblauch, die Pelati, die Tomatenpaste, Chiliflocken, Paprika und etwas Olivenöl, Salz und Pfeffer beigeben mit zwei voll gefüllten Büchsen Wasser aufgiessen und alles durchmischen. Ab in den auf 180 Grad vorgeheizten Ofen (Umluft) für mindestens 1 Stunde."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

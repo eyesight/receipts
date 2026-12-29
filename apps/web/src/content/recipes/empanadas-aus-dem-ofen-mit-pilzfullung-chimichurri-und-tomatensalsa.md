@@ -157,6 +157,21 @@ steps:
   - order: 4
     text: "In Ofen bei Umluft auf ca. 230 Grad 15 bis 20 Minuten auf mittlerer Schiene backen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gefüllte Empanadas (roh oder gebacken) einfrieren und im Ofen aufbacken; Chimichurri und Tomatensalsa frisch zubereiten."
+  kidFriendly: "adaptable"
+  kidNote: "Empanadas ohne Chili-Salsa und Chimichurri geben; Füllung ist mild."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

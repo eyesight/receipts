@@ -68,6 +68,18 @@ steps:
   - order: 1
     text: "Gemüse einige Minuten im Olivenöl anbraten. Zwiebeln beigeben und ca. drei Minuten mitschwitzen, dann auch den Knoblauch. Diesen nur ca. eine halbe Minute untermischen. Safran und Paprika beigeben und alles gut durchmischen. Tomaten dazu geben und ca. 2 Minuten mit köcheln lassen, dann den Reis gut untermischen mit der der gesamten Gemüsebrühe aufschütten, salzen und Pfeffern, ein letztes Mal durchmischen. Auf hoher Stufe (7 oder 8) kochen lassen, bis der grösste Teil des Wassers absorbiert ist (ca. auf Level der obersten Reiskörner, geht ca. 9-10 Minuten). Auf kleiner bis mittlerer Stufe stellen (ca. 4) um drei weitere Minuten einkochen lassen. Der Reis sollte jetzt so gut wie trocken sein. Zurück auf hohe Stufe stellen und ca. 1.5 bis 2 Minuten den Reis kurz ein wenig fest brennen lassen. Vom Herd nehmen und zugedeckt 5 Minuten ziehen lassen. Mit ein wenig Petersilie bestreuen und mit Zitronenschnitzen servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

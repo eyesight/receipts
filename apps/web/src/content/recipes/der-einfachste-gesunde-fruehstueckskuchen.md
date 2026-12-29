@@ -12,6 +12,7 @@ tags:
   - "Fingerfood"
   - "Einfrierbar"
   - "Zuckerfrei möglich"
+servings: 6
 prepTime: 10
 cookTime: 20
 difficulty: easy
@@ -73,6 +74,17 @@ steps:
     title: "Servieren"
     tip: "Für jüngere Babys in fingerförmige Streifen schneiden und den Zucker weglassen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

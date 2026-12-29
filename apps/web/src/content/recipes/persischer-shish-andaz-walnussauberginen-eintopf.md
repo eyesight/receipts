@@ -60,6 +60,19 @@ steps:
   - order: 4
     text: "Die Auberginenwürfel zum Eintopf geben und vorsichtig unterrühren, dann weitere 10 Minuten zugedeckt garen. Nun sollten sich schnelle Blasen durch das Öl an der Oberfläche bilden – ein Zeichen, dass der Eintopf fertig ist. Den Eintopf auf Schüsseln verteilen und zusammen mit frisch gedämpftem Reis servieren."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

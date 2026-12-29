@@ -67,6 +67,20 @@ steps:
     title: "Kichererbsen und Spinat unterheben"
     duration: 3
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Tomaten-Kichererbsen-Basis mit Brühe ohne Orzo einfrieren; Orzo beim Aufwärmen frisch darin garen und Spinat frisch unterheben."
+  kidFriendly: "adaptable"
+  kidNote: "Ganze kleine Tomaten für das Kind zerdrücken oder halbieren, Kichererbsen leicht andrücken."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

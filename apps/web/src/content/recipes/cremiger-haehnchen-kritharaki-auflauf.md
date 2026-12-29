@@ -13,6 +13,7 @@ tags:
   - "Alltagsküche"
   - "Schnell"
   - "Einfach"
+servings: 5
 prepTime: 15
 cookTime: 35
 difficulty: easy
@@ -97,6 +98,20 @@ steps:
     tip: "Den Ofen gut vorheizen für ein gleichmäßiges Backergebnis."
     duration: 35
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Hähnchen roh mariniert und die Sauce (Brühe, Sahne, Tomatenmark) einfrieren, Kritharaki frisch dazugeben und im Ofen garen; fertig gebacken werden die Nudeln matschig."
+  kidFriendly: "yes"
+  protein:
+    - "haehnchen"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

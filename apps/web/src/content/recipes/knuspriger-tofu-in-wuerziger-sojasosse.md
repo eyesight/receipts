@@ -12,6 +12,7 @@ tags:
   - "Scharf"
   - "Schnell"
   - "Würzig"
+servings: 2
 prepTime: 35
 cookTime: 10
 difficulty: easy
@@ -102,6 +103,20 @@ steps:
     text: "Heiß mit gedämpftem Reis oder Nudeln servieren und genießen!"
     title: "Servieren"
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Einige gebratene Tofuscheiben vor dem Zugeben der Gochugaru-Sauce abnehmen und nur mit etwas Sojasauce servieren."
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: false
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

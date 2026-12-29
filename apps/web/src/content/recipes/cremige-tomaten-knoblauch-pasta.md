@@ -89,6 +89,21 @@ steps:
     text: "Mit schwarzem Pfeffer, extra Basilikum und optional veganem Parmesan servieren."
     title: "Servieren"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Tomaten-Knoblauch-Sauce mit Hafersahne einfrieren; Pasta frisch kochen und Basilikum frisch dazugeben."
+  kidFriendly: "adaptable"
+  kidNote: "Chili weglassen oder erst nach dem Abnehmen der Kinderportion dazugeben."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-06-07
 ---

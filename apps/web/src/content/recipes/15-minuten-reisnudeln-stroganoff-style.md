@@ -67,6 +67,19 @@ steps:
     title: "Ruhen lassen und servieren"
     tip: "Schmeckt auch am nächsten Tag noch gut!"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Hackfleisch-Champignon-Rahmsauce ohne Orzo vorkochen und einfrieren; Orzo frisch kochen und dazugeben."
+  kidFriendly: "yes"
+  protein:
+    - "fleisch"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

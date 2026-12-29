@@ -46,6 +46,19 @@ steps:
   - order: 1
     text: "Alles in Mörser zerstossen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Mandeln sehr fein mahlen (z. B. im Mixer), damit keine harten Stücke bleiben."
+  protein:
+    - "keins"
+  method:
+    - "ohne-kochen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

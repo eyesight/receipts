@@ -12,6 +12,7 @@ tags:
   - "Kartoffeln"
   - "Familienküche"
   - "Babyfreundlich"
+servings: 3
 cookTime: 28
 difficulty: medium
 ingredients:
@@ -73,6 +74,20 @@ steps:
     title: "Backen"
     duration: 28
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

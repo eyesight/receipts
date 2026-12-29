@@ -81,6 +81,18 @@ steps:
     text: "Alle Saucenzutaten (Curry Ketchup, Senf, Ketchup, Mayonnaise, Gewürzgurkensauce) miteinander verrühren. Die Brokkoli-Mozzarella-Bällchen warm servieren und mit der Sauce genießen."
     title: "Sauce zubereiten und servieren"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

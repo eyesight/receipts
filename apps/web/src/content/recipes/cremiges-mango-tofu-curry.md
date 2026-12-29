@@ -14,6 +14,7 @@ tags:
   - "Kokos"
   - "Scharf"
   - "Schnell"
+servings: 3
 prepTime: 20
 cookTime: 25
 difficulty: easy
@@ -23,7 +24,8 @@ ingredients:
     name: "Sesamöl"
     note: "oder ein beliebiges Öl"
     group: "Tofu"
-  -
+  - amount: "1"
+    unit: "Block"
     name: "Tofu (seiden-fest oder fest)"
     note: "in Scheiben geschnitten; bei seiden-festem Tofu vorher 10-15 Minuten in Küchentüchern auspressen"
     group: "Tofu"
@@ -120,6 +122,20 @@ steps:
     title: "Tofu wieder einlegen und servieren"
     duration: 2
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Mango-Kokos-Currysauce einfrieren; Tofu frisch anbraten, Basilikum, Garnitur und Reis frisch dazu."
+  kidFriendly: "no"
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

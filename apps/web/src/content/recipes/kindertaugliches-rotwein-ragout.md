@@ -111,6 +111,19 @@ steps:
   - order: 4
     text: "Im Ofen bei 160–170 °C Umluft ca. 60 Minuten schmoren lassen. Rote Paprika die letzten 15 Minuten zugeben, damit sie Biss behalten. Zwischendurch einmal umrühren"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

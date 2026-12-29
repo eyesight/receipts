@@ -45,6 +45,18 @@ steps:
   - order: 1
     text: "Alle Zutaten ausser die Chiliflocken zusammen erhitzen bis ca. 150 Grad. Ein, zwei Minuten bei dieser Temperatur halten. Herdplatte abschalten, etwas abkühlen lassen und die Chiliflocken untermischen. Nochmal abkühlen lassen und in ein Glasbehältnis abfüllen. Im Kühlschrank aufbewahren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "no"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

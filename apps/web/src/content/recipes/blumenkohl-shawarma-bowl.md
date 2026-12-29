@@ -12,6 +12,7 @@ tags:
   - "Shawarma"
   - "Bowl"
   - "Gesund"
+servings: 3
 prepTime: 15
 cookTime: 25
 difficulty: easy
@@ -121,6 +122,20 @@ steps:
     title: "Bowl zusammenstellen"
     duration: 5
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Marinade für eine Kinderportion Blumenkohl ohne Chili/Cayenne anrühren, Tahini-Sauce ohne scharfe Sauce abnehmen."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

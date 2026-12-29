@@ -70,6 +70,19 @@ steps:
   - order: 2
     text: "Fenchel von Strunk befreien, halbieren, einzelne schichten trennen und in feine Streifen schneiden. Lauch in feine Ringe schneiden und waschen. Beides zusammen in Pfanne mit Olivenöl und Butter anbraten, zum Schluss 1 Knoblauchzehe mitdünsten (damit sie nicht verbrennt). Leicht salzen, pfeffern, etwas Thymian zum risotto beigeben und restliche Zeit mitkochen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -14,6 +14,7 @@ tags:
   - "Reis"
   - "Scharf"
   - "Proteinreich"
+servings: 3
 prepTime: 10
 cookTime: 15
 difficulty: easy
@@ -114,6 +115,21 @@ steps:
     title: "Tofu einlegen und servieren"
     duration: 2
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Kokos-Curry-Sauce einfrieren; Tofu frisch braten und Reis frisch kochen."
+  kidFriendly: "adaptable"
+  kidNote: "Sriracha weglassen und wenig Currypaste nehmen, nach dem Abnehmen der Kinderportion beim Servieren nachschärfen; sonst dem Kind gebratenen Tofu mit Reis und wenig Sauce geben."
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

@@ -38,6 +38,19 @@ steps:
   - order: 1
     text: "Alles vermischen und zu einem Teig kneten. Kurz zugedeckt stehen lassen. Auf 1 bis 2 Backblechen auswallen und bei 180 Grad 15 bis 20 Minuten backen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chiliöl weglassen und eher feine Saaten (Sesam, Haferflocken) statt ganzer Kürbiskerne verwenden."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

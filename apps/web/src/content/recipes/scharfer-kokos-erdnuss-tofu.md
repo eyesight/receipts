@@ -14,6 +14,7 @@ tags:
   - "Erdnuss"
   - "Curry"
   - "Reis"
+servings: 2
 prepTime: 15
 cookTime: 20
 difficulty: easy
@@ -120,6 +121,20 @@ steps:
     title: "Tofu wieder hinzufügen und servieren"
     duration: 2
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Kokos-Erdnuss-Sauce einfrieren, Tofu frisch anbraten und Reis frisch kochen."
+  kidFriendly: "no"
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

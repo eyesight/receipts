@@ -13,6 +13,7 @@ tags:
   - "Fingerfood"
   - "Einfrierbar"
   - "Glutenfrei"
+servings: 3
 prepTime: 30
 cookTime: 30
 difficulty: easy
@@ -71,6 +72,20 @@ steps:
     tip: "Die Smileys lassen sich wunderbar einfrieren und bei Bedarf aufbacken – perfekt für busy days!"
     duration: 25
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-10-16
 updatedAt: 2026-10-16
 ---

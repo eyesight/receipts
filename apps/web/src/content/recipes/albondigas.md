@@ -52,6 +52,20 @@ steps:
   - order: 2
     text: "Erst Zwiebeln in Öl anschwitzen, danach Knoblauch, die Stile der Petersilie, das Paprika und die Chiliflocken kurz mitdünsten. Tomaten, Salz und Pfeffer beigeben. dCa. 20 Minuten mit kochen. Letzte 10 Minuten die Hackbällchen mit kochen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chiliflocken weglassen oder erst nach dem Abnehmen einer Kinderportion dazugeben."
+  protein:
+    - "fleischersatz"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

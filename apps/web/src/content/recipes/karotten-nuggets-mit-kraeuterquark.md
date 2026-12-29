@@ -12,6 +12,7 @@ tags:
   - "Familienküche"
   - "Fingerfood"
   - "Vegetarisch"
+servings: 2
 prepTime: 15
 cookTime: 15
 difficulty: easy
@@ -87,6 +88,20 @@ steps:
     tip: "Kindern unter 2 Jahren sollte der Quark aufgrund des Eiweißgehalts noch nicht angeboten werden."
     duration: 2
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gebackene Nuggets einfrieren und im Ofen aufbacken; Kräuterquark frisch anrühren."
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---
