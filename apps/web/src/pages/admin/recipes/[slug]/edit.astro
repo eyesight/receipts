@@ -5,7 +5,7 @@ import RecipeEditForm from "@/components/react/RecipeEditForm";
 
 export async function getStaticPaths() {
   const recipes = await getCollection("recipes");
-  return recipes.map((r) => ({ params: { slug: r.id } }));
+  return recipes.map((r) => ({ params: { slug: r.slug } }));
 }
 
 if (!import.meta.env.DEV) {
