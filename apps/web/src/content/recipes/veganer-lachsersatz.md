@@ -50,6 +50,18 @@ steps:
   - order: 1
     text: "Möglichst dicke Karotten mit Schäler in Streifen schneiden. 3 bis 4 Minuten dämpfen. Abkühlen lassen und in Marinade geben. Mindestens einige Stunden ziehen lassen. Hält ca. 1 bis 2 Wochen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

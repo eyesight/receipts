@@ -108,6 +108,19 @@ steps:
     text: "Nach dem Backen optional mit frischer Petersilie bestreuen und mit etwas Zitronensaft beträufeln. Warm genießen."
     title: "Servieren"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Milde (süsse) Paprikapaste statt scharfer verwenden oder für das Kind einen Fladen mit wenig Belag backen."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

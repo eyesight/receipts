@@ -110,6 +110,19 @@ steps:
   - order: 7
     text: "Mindestens eine Stunde abkühlen lassen, im Idealfall über Nacht im Kühlschrank und am nächsten Tag. Am nächsten Tag die \"Rippchen\" im Ofen in Alufolie oder in Gusseisenpfanne erhitzen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "seitan"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

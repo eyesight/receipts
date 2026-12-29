@@ -101,6 +101,19 @@ steps:
   - order: 3
     text: "Tomaten und Aubergine fein hacken. Alles mit den restlichen Zutaten vermengen. Auf kleinen Tellern schön anrichten und zusammen mit geröstetem Toastbrot servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Kinderportion vor Tabasco und scharfem Senf abnehmen."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

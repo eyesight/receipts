@@ -60,6 +60,18 @@ steps:
   - order: 2
     text: "Ganze/Kochende Gemüsebrühe über Reis kippen, kurz umrühren und auf niedriger Stufe ca. 15 Minuten einkochen lassen. Gelegentlich ein wenig Umrühren. Wenn der Reis Gar ist, mit ein wenig Biss, die Herdplatte Abstellen und Risotto mit einer Holzkelle kräftig durchmischen, bis er eine sämige Konsistenz hat. Etwas Butter und etwas Parmesan untermischen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

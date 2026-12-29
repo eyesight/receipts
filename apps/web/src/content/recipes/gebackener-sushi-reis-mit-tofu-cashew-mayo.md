@@ -12,6 +12,7 @@ tags:
   - "Asiatisch"
   - "Cashew"
   - "Meal Prep"
+servings: 5
 prepTime: 30
 cookTime: 20
 difficulty: medium
@@ -94,6 +95,20 @@ steps:
     text: "Das fertige Gericht mit Frühlingszwiebeln, Sesam und weiterer Mayo toppen und servieren. Guten Appetit!"
     title: "Servieren"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-10-16
 updatedAt: 2026-10-16
 ---

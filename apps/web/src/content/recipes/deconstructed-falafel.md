@@ -105,6 +105,20 @@ steps:
   - order: 1
     text: "1 Stunde kochen mit einem Teelöffel Backpulver. Abgiessen, in kalten Wasser zwischen den Händen von Hüllen befreien und diese abgiessen. Trockentupfen. Würzen und anschliessend bei 160 Grad backen für ca. 40 Minuten."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Geröstete Kichererbsen sind hart und rund: für das Kind zerdrücken oder nur gekocht, nicht knusprig geröstet geben."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -33,6 +33,18 @@ ingredients:
 steps:
   []
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

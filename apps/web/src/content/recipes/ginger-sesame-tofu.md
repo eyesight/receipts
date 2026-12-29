@@ -70,6 +70,18 @@ steps:
   - order: 2
     text: "Gemüse scharf andünsten, am Schluss Ingwer dazu geben und kurz mitdünsten. Sauce untermischen und aufkochen bis es einzudicken beginnt. Tofu untermischen. Servieren mit Reis oder Reisnudeln"
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

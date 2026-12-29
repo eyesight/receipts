@@ -50,6 +50,18 @@ steps:
   - order: 1
     text: "Auf einem Backpapier etwas Olivenöl drauf träufeln. Darauf etwas Balsamico und eine Spitze voll Ahornsirup geben. Darauf die Zwiebelscheibe legen und mit Salz, Pfeffer und mit Thymian bestreuen. Anschliessend mit Blätterteig bedecken, festdrücken und mit verquirltem Ei bestreichen. Bei 180 Grad Umluft für ca. 15 bis 20 Minuten backen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

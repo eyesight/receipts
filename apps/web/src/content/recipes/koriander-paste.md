@@ -62,6 +62,19 @@ steps:
   - order: 1
     text: "Alles zusammen mixen, im Kühlschrank mindestens 7 Tage haltbar."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chiliflocken weglassen und nur wenig davon geben, da roher Knoblauch und viel Koriander sehr intensiv sind."
+  protein:
+    - "keins"
+  method:
+    - "ohne-kochen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -166,6 +166,20 @@ steps:
   - order: 5
     text: "Boden der Tacos mit ein wenig Salsa belegen. Mit Pilzen, eingelegten Zwiebeln und Koriander belegen und mit ein wenig Chilimayo drüber geben."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Pilze vor dem Mischen mit der Sriracha-Sauce abnehmen, ohne Chili-Salsa und Chilimayo servieren."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

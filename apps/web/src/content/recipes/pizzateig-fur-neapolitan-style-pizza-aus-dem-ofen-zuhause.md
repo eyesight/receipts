@@ -67,6 +67,19 @@ steps:
   - order: 6
     text: "Backofen auf maximal mögliche Hitze (300 Grad Celsius beim aktuellen Ofen vorheizen (Ober- und Unterhitze). Den geformten Teig auf einem dünnem mit Semolina-Mehl bestreutem Blech platzieren. Ca. 4.5 Minuten auf unterstem Rost, nur mit Tomatensauce backen. Danach mit etwas Parmesan bestreuen, den Mozzarella (und allenfalls weitere Beläge) auf die Pizza geben und ca. 2 bis 3 Minuten (eher 3) auf zweitoberster Schiene fertig backen bis der Käse zerflossen ist."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Teigballen (nach der Kühlschrankgare portioniert) und Tomatensauce einfrieren; Pizza frisch belegen und backen."
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

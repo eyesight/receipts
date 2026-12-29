@@ -60,6 +60,20 @@ steps:
   - order: 2
     text: "Pasta direkt in die Sauce geben und mit ein wenig Pastawasser unterrühren. Bunter untermischen. Done."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Safran-Karotten-Rahmsauce (evtl. mit Erbsen) einfrieren, Spaghetti frisch kochen und in der Sauce durchschwenken."
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

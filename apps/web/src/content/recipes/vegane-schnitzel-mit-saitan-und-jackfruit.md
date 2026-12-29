@@ -74,6 +74,21 @@ steps:
   - order: 3
     text: "Nach dem Dämpfen ca. 15 Minuten im Ofen bei 160 Grad und anschliessend min. 4 h im Kühlschrank."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Den zähen, bissfesten Seitan für das Kind in kleine, dünne Stücke schneiden."
+  protein:
+    - "seitan"
+  method:
+    - "topf"
+    - "ofen"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

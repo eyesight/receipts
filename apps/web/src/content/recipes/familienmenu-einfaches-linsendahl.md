@@ -63,6 +63,18 @@ steps:
   - order: 2
     text: "Für Erwachsene mit Salz, Pfeffer, Chili und etwas Garam Masala abschmecken."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -59,6 +59,21 @@ ingredients:
 steps:
   []
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Nur die Falafel (roh geformt oder gebacken) einfrieren; Salat und Tahinisauce frisch zubereiten."
+  kidFriendly: "adaptable"
+  kidNote: "Kinderportion Salat ohne grüne Peperoni und Chiliflocken abnehmen, rohe Zwiebel weglassen; Falafel zerteilen."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

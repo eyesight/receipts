@@ -96,6 +96,21 @@ steps:
     text: "Das Gericht anrichten und genießen!"
     title: "Genießen"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Sauce mit geröstetem Blumenkohl einfrieren; Bandnudeln und Basilikum frisch dazu."
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

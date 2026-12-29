@@ -89,6 +89,21 @@ steps:
   - order: 3
     text: "Füllung an den Boden einer Auflaufform verteilen. Mit Kartoffelstock bedecken und diesen mit dem Parmesan bestreuen. Ca. 25 Minuten bei 180 Grad Umluft backen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "huelsenfruechte"
+    - "milchprodukte"
+  method:
+    - "herd"
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

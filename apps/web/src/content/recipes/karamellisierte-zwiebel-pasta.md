@@ -101,6 +101,21 @@ steps:
     text: "Heiß anrichten, mit etwas extra Chiliöl beträufeln und optional frische Petersilie darübergeben."
     title: "Servieren"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Zwiebel-Rahm-Sauce einfrieren, Pasta frisch kochen und mit Pastawasser verbinden."
+  kidFriendly: "adaptable"
+  kidNote: "Chiliöl weglassen und Pfeffer reduzieren, Chiliöl erst am Tisch für die Erwachsenen dazugeben."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

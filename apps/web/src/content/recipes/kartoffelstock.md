@@ -42,6 +42,18 @@ steps:
   - order: 1
     text: "Kartoffeln koche bis sie gar sind und abgiessen. Danach mit Stampfer zerquetschen. Butter in Milch erhitzen und schmelzen. Diese Mischung mit Salz, Pfeffer und Muskat würzen. Diese Mischung zu ca. 3/4 unter die Kartoffeln mischen, den Rest nach und nach bis der Kartoffelstock die gewünschte Konsistenz hat."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -92,6 +92,20 @@ steps:
   - order: 2
     text: "Peperoni vom Deckel befreien und mit Füllung abfüllen. Mit etwas Feta oder Brotkrümmeln bestreuen und im Ofen bei 180 Grad Umluft für ca. 45 Minuten backen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Pilz-Reis-Füllung einfrieren; Peperoni bzw. Zucchini frisch füllen und backen, weil sie gefroren wässrig und matschig werden."
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

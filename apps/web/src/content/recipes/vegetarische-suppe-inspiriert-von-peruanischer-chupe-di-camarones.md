@@ -117,6 +117,21 @@ steps:
   - order: 4
     text: "geröstete Brotscheiben und pochierte Eier"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Die Suppenbasis mit Tomaten, Tofu, Bohnen, Mais und Wirsing einfrieren. Reis und Kartoffeln beim Aufwärmen frisch darin garen, Milch erst am Schluss einrühren."
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+  method:
+    - "topf"
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

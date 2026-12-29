@@ -56,6 +56,20 @@ steps:
   - order: 1
     text: "Zwiebeln, Knoblauch, Chili und Paprika andünsten für ca. 6 Minuten. Gewürze untermischen. Tomaten beigeben und zerquetschen. Einkochen lassen. Einbuchtungen schaffen und die Eier darin platzieren. Zugedeckt köcheln lassen, bis die Eier oben eine weisse Schicht haben. Servieren."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Tomaten-Paprika-Sauce vorkochen und einfrieren; Eier beim Aufwärmen frisch darin stocken lassen."
+  kidFriendly: "adaptable"
+  kidNote: "Chili weglassen und das Ei für das Kind ganz durchgaren."
+  protein:
+    - "ei"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

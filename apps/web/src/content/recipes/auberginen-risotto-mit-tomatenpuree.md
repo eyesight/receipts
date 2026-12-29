@@ -58,6 +58,19 @@ steps:
   - order: 3
     text: "Reis ohne Öl kurz rösten. Danach die Gemüsebrühe beigeben und alles zusammen ca. 15 Minuten kochen lassen bzw. bis zum gewünschten Biss. Um die Konsistenz vom Risotto zu steuern ggf. noch mal etwas Brühe untermischen. Kurz vor Schluss die pürierten Auberginen unterheben und zum Schluss etwas Butter und Pecorino unterheben. Direkt auf Tellern anrichten. Mit Tomatenpüree und Milch/Käsepüree dekorieren. Mit den gerösteten Schalen der Aubergine bestreuen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

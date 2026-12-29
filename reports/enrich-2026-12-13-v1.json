@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-13",
+  "model": "claude-opus-5-5",
+  "write": false,
+  "results": [
+    {
+      "slug": "albondigas",
+      "confidence": "low",
+      "reasoning": "Hackbällchen in Tomatensauce lassen sich sehr gut einfrieren, aber das Formen und portionenweise Anbraten macht grosse Mengen aufwendig, und die Proteinquelle der separaten Hackmasse ist unbekannt."
+    },
+    {
+      "slug": "15-minuten-reisnudeln-stroganoff-style",
+      "confidence": "medium",
+      "reasoning": "Das milde One-Pot-Gericht ist kindertauglich und leicht zu verdoppeln, aber die in der Sauce gegarten Orzo werden beim Einfrieren matschig, deshalb friert man nur die Sauce ein."
+    },
+    {
+      "slug": "5-minuten-scharfer-sesam-tofu",
+      "confidence": "medium",
+      "reasoning": "Kalter Seidentofu mit frisch angerührter Sauce ist ein 5-Minuten-Gericht für eine Person, das sich wegen der Tofu-Textur nicht einfrieren lässt und nur ohne die Chili-Komponenten fürs Kind taugt."
+    },
+    {
+      "slug": "allarrabbiata",
+      "confidence": "medium",
+      "reasoning": "Die einfache Tomatensauce lässt sich problemlos in grossen Mengen kochen und einfrieren, ist aber wegen der Chilis im Kern scharf und enthält kaum Protein."
+    },
+    {
+      "slug": "aelplermagronen",
+      "confidence": "medium",
+      "reasoning": "Der milde Käse-Rahm-Gratin lässt sich gut in grossen Mengen machen und ist ideal für Kinder, aber Pasta und Kartoffeln verlieren beim Einfrieren an Textur, und die Röstzwiebeln sollte man frisch machen."
+    },
+    {
+      "slug": "anglesey-eggs",
+      "confidence": "medium",
+      "reasoning": "Püree und Käsesauce lassen sich gut in grosser Menge vorkochen und einfrieren, die hartgekochten Eier werden aufgetaut aber gummig und sollten frisch dazukommen."
+    },
+    {
+      "slug": "arancini-panierte-und-gefullte-risottoballchen-mit-sauce-allarrabbiata",
+      "confidence": "medium",
+      "reasoning": "Die Sauce lässt sich gut einfrieren, aber das Formen, Panieren und Frittieren Stück für Stück macht die knusprigen Arancini ungeeignet für den Vorkochabend."
+    },
+    {
+      "slug": "auberginen-cordon-bleu",
+      "confidence": "medium",
+      "reasoning": "Die panierten, frittierten Auberginen-Cordon-Bleus verlieren nach dem Einfrieren ihre Knusprigkeit, und da jedes Stück einzeln geklopft, gefüllt, paniert und frittiert wird, eignet sich das Gericht nicht für den Vorkochabend."
+    },
+    {
+      "slug": "11-pflanzen-orzo",
+      "confidence": "high",
+      "reasoning": "Das Eintopfgericht lässt sich gut in grosser Menge kochen, doch der mitgekochte Orzo würde beim Einfrieren matschig, weshalb man nur die Bohnen-Gemüse-Basis einfrieren sollte."
+    },
+    {
+      "slug": "asia-brokkoli-salat-soja-und-sauer",
+      "confidence": "high",
+      "reasoning": "Frittierter Brokkoli und roh marinierte Strünke als Beilagensalat verlieren beim Einfrieren ihren Charakter, zudem wird in kleinen Chargen frittiert, weshalb sich das Rezept nicht zum Vorkochen eignet."
+    }
+  ]
+}

@@ -138,6 +138,19 @@ steps:
   - order: 5
     text: "In Bratpfanne auf allen Seiten braten."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chilipulver, Chiliflocken und Pinienkerne (alle optional) weglassen."
+  protein:
+    - "fleischersatz"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

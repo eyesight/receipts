@@ -56,6 +56,19 @@ steps:
   - order: 2
     text: "In antihaftbeschichteter Pfanne Zucker und Balsamico erhitzen, die Feigen darin einige Minuten braten/kochen, evtl. etwas Wasser beigeben."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

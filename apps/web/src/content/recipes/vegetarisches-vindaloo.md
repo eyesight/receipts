@@ -116,6 +116,20 @@ steps:
   - order: 3
     text: "Alle Gewürze, ausser Kurkuma rösten, danach möglichst fein Mörsern und zur Paste beigeben."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "no"
+  protein:
+    - "tofu"
+    - "planted"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

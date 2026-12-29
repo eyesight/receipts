@@ -62,6 +62,19 @@ steps:
   - order: 1
     text: "Alles zusammen aufkochen und eindicken lassen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Pfeffer und Chili weglassen, dann mild."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

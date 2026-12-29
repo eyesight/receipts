@@ -110,6 +110,22 @@ steps:
   - order: 1
     text: "450 g Brühe, 45 g Tare, 15 g Öl pro Portion"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Brühe aus Gemüsebrühe, Dashi und Hafermilch sowie die Tare portionsweise einfrieren; Nudeln, Ramen-Ei, Tofu, Tomaten, Erbsen, Kräuter und Pistazien frisch dazugeben."
+  kidFriendly: "adaptable"
+  kidNote: "Ei ganz durchkochen statt wachsweich, Nudeln kurz schneiden, Pistazien nur fein gemahlen oder weglassen, Minze sparsam verwenden."
+  protein:
+    - "tofu"
+    - "ei"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

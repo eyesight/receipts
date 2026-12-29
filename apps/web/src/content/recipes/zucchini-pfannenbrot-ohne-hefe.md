@@ -65,6 +65,18 @@ steps:
     title: "Servieren"
     tip: "Perfekt zu Dips, als Beilage oder zum Befüllen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -13,6 +13,7 @@ tags:
   - "Scharf"
   - "Sommer"
   - "Partysnack"
+servings: 6
 prepTime: 30
 cookTime: 20
 difficulty: medium
@@ -98,6 +99,22 @@ steps:
     title: "Anrichten und servieren"
     duration: 5
 images: []
+planning:
+  freezable: "partial"
+  kidFriendly: "adaptable"
+  kidNote: "Einen Teil des Reises ohne Chiliöl formen und ohne scharfe Mayo servieren."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

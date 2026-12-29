@@ -46,6 +46,20 @@ steps:
   - order: 1
     text: "Knoblauch und Chili in wenig Olivenöl andünsten. Pasta beigeben. Mit etwas Pastawasser aufgiessen. Etwas Butter, Saft einer halben Zitrone und Petersilie untermischen und schwenken bis Pasta al dente sind und eine cremige Sauce entstanden ist. Auf Teller servieren und mit etwas Parmesan und frischem Parmesan oder Pecorino bestreuen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chili weglassen oder erst nach dem Abnehmen einer Kinderportion separat dazugeben."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -144,6 +144,21 @@ steps:
   - order: 5
     text: "Sushi-Reis waschen, mit Wasser zum Kochen bringen und so 2 Minuten köcheln lassen. Dann die Herdplatte ausschalten und den Reis 10 Minuten im geschlossenen Topf quellen lassen. Wichtig ist, den Topf nicht zu öffnen, da sonst der Wasserdampf entweicht. Danach den Deckel wegnehmen und den Reis noch einmal 10 Minuten offen quellen lassen. Zum Schluss den Mix aus Reisessig, Zucker und Salz untermischen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Ganze Erdnüsse und Cashews, Kimchi und Chiliflocken weglassen oder Nüsse fein gehackt geben."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "herd"
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -12,6 +12,7 @@ tags:
   - "Ein-Pfannen-Gericht"
   - "Proteinreich"
   - "Scharf"
+servings: 2
 prepTime: 35
 cookTime: 20
 difficulty: easy
@@ -109,6 +110,20 @@ steps:
     text: "Heiß servieren, garniert mit Frühlingszwiebeln und Sesamsamen."
     title: "Servieren"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Vor Schritt 5 eine Portion gebratenen Tofu abnehmen und nur mit etwas Sojasosse servieren, ohne Chili und scharfe Sosse."
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

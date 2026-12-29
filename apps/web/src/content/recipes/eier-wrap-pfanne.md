@@ -70,6 +70,18 @@ steps:
     tip: "Darauf achten, dass der Käse vollständig geschmolzen ist, bevor man den Wrap vom Herd nimmt."
     duration: 3
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "ei"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-28
 updatedAt: 2026-06-28
 ---

@@ -101,6 +101,21 @@ steps:
     text: "Den fertig gerösteten Tofu mit 3 EL Teriyakisauce vermengen. Nudeln auf vier Portionen verteilen und mit dem Teriyaki-Tofu und den Frühlingszwiebeln servieren."
     title: "Tofu glasieren und servieren"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gerösteten Tofu (ohne Teriyaki) und Erdnusssauce einfrieren; Udon frisch kochen, Tofu im Ofen aufknuspern, Teriyaki und Frühlingszwiebeln frisch dazugeben."
+  kidFriendly: "adaptable"
+  kidNote: "Edelsüsses statt rosenscharfes Paprikapulver verwenden, Chili-Öl erst nach dem Abnehmen der Kinderportion zugeben, rohe Frühlingszwiebeln weglassen."
+  protein:
+    - "tofu"
+  method:
+    - "ofen"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-10-16
 updatedAt: 2026-10-16
 ---

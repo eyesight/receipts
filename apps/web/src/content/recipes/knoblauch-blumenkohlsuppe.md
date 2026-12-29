@@ -58,6 +58,20 @@ steps:
   - order: 3
     text: "Den Blumenkohl aus dem Ofen nehmen und mit Gemüsebrühe vermengen. Ca. 15 Minuten stehen lassen bei schwacher Hitze (ggf. auch im Ofen im Smortopf bei 130 Grad). Anschliessen alles pürieren und zum Schluss etwas griechischen Joghurt und einen Spritzer Zitrone hinzufügen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Pürierte Suppe ohne Joghurt einfrieren; Joghurt, Zitrone und Croutons beim Servieren frisch dazugeben."
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -13,6 +13,7 @@ tags:
   - "Proteinreich"
   - "Chinesisch"
   - "Kung Pao"
+servings: 2
 prepTime: 35
 cookTime: 20
 difficulty: easy
@@ -151,6 +152,20 @@ steps:
     text: "Über Reis oder einem Getreide nach Wahl servieren und mit gerösteten Cashewnüssen, Sesamsamen und Frühlingszwiebeln garnieren."
     title: "Servieren"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Sauce einfrieren, Reis kommt frisch dazu"
+  kidFriendly: "no"
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

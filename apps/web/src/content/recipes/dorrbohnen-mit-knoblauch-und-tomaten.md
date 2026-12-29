@@ -62,6 +62,20 @@ steps:
   - order: 1
     text: "Bohnen Mit einem Lorbeerblatt 30 Minuten kochen und abgiessen. Abgetropfte Bohnen in Bratöl oder Bratbutter ca. 10 bis 15 Minuten anbraten. Danach Knoblauch und Zwiebeln beigeben und 10 Minuten mitdünsten. Tomaten beigeben und weitere 10 bis 15 Minuten köcheln lassen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chiliflocken weglassen und die faserigen Dörrbohnen für das Kind klein schneiden."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -54,6 +54,19 @@ steps:
   - order: 1
     text: "Alles zusammen aufkochen und eindicken."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Five Spice deutlich reduzieren (Szechuanpfeffer prickelt) und die optionale Bohnenpaste weglassen."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

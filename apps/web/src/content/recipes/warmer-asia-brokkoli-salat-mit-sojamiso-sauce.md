@@ -79,6 +79,19 @@ steps:
   - order: 2
     text: "Alles vermengen, fertig."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Ganze Erdnüsse und Cashews weglassen oder fein hacken, Karotten fein raffeln statt in harten Stücken."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

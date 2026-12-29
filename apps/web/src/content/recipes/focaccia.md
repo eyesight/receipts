@@ -89,6 +89,19 @@ steps:
   - order: 9
     text: "Zwiebeln in etwas Olivenöl und mit dem Salz in Bratpfanne dünsten bis diese Goldbraun sind. Zum Schluss ein Schuss Worcestershire Sauce untermischen. Den Teig mit Olivenöl benetzen, mit etwas geriebenem Käse bestreuen und anschliessend die Zwiebeln darauf verteilen. Ab in den Ofen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Focaccia mit Rosmarin gebacken einfrieren und aufgebacken servieren; Cherrytomaten, Mozzarella/Sugo oder Zwiebelbelag frisch dazugeben."
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

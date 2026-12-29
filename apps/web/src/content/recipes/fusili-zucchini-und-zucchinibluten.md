@@ -54,6 +54,19 @@ steps:
   - order: 1
     text: "Zwiebeln, gequetschte Knoblauch und Zuccini in Olivenöl anbraten und nach einiger Zeit etwas Pastawasser beigeben. Salzen und Pfeffern. Pasta kurz bevor sie aldente sind dazugeben. Mit etwas Thymian bestreuen. Kurz mitköcheln. Pfanne von Herd nehmen und Parmesan untermischen bis alles schön Cremig ist. Servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

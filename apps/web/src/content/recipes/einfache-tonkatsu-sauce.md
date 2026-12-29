@@ -41,6 +41,19 @@ steps:
   - order: 1
     text: "Alles vermengen. Mit Wasser nach belieben verdünnen bis zur gewünschten Konsistenz."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Rohen Knoblauch und scharfen Senf weglassen oder reduzieren, etwas mehr mit Wasser verdünnen."
+  protein:
+    - "keins"
+  method:
+    - "ohne-kochen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

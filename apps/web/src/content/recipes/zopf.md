@@ -52,6 +52,18 @@ steps:
     text: Den Zopf auf ein mit Backpapier belegtes Blech legen und nochmals 30 Minuten ruhen lassen. Backofen auf 200 °C Ober-/Unterhitze vorheizen.
   - order: 7
     text: Eigelb mit Milch verquirlen und den Zopf gleichmässig bestreichen. Im vorgeheizten Ofen 30–35 Minuten goldbraun backen. Auf einem Gitter auskühlen lassen.
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2024-03-10
 updatedAt: 2024-03-10
 ---

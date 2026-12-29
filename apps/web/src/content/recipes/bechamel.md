@@ -42,6 +42,18 @@ steps:
   - order: 1
     text: "Butter schmelzen auf ca. Stufe 4. Danach step by step das Mehl unterrühren. Ca. 1 bis 2 Minuten ziehen lassen und ständig mixen. Danach Step by Step Milch untermischen. Auf ca. Stufe 7 bis 8 erhöhen und unter ständigen rühren erhitzen. Zwischendurch mit Löffel Ecken in Pfanne von Mehl befreien. Weiter rühren und erhitzen bis es Zähflüssig wird. Von Herd nehmen und mit Gewürzen abschmecken."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

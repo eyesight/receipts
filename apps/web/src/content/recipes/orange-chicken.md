@@ -68,6 +68,20 @@ steps:
   - order: 2
     text: "In 150 Grad Öl frittieren oder im Ofen bei 200 Grad für ca. 20 Minuten backen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+    - "planted"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

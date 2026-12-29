@@ -1,0 +1,941 @@
+{
+  "date": "2026-12-13",
+  "model": "claude-opus-5-5",
+  "write": true,
+  "results": [
+    {
+      "slug": "gerostete-peperoni-sauce",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly",
+        "protein",
+        "method",
+        "batchFriendly"
+      ],
+      "missingInfo": "Zutatenliste und Zubereitungsschritte fehlen komplett (Import leer), daher sind freezable, kidFriendly, protein, method und batchFriendly nur aus dem Titel abgeleitet.",
+      "reasoning": "Eine Sauce aus gerösteten Peperoni lässt sich normalerweise gut einfrieren und in grosser Menge kochen, doch Zutaten und Schritte fehlen, darum sind alle Werte nur aus dem Titel geschätzt."
+    },
+    {
+      "slug": "falafal-mit-salaten",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein",
+        "method",
+        "batchFriendly"
+      ],
+      "missingInfo": "Zutaten und Schritte für die Falafel fehlen ganz (nur Salat und Tahinisauce aufgeführt), daher bleiben protein, method, freezable und batchFriendly offen.",
+      "reasoning": "Das Rezept listet nur Salat und Tahinisauce, die Falafel selbst fehlen, daher sind Proteinquelle (vermutlich Kichererbsen), Garmethode (Frittieren oder Ofen) und Vorkochbarkeit nur angenommen."
+    },
+    {
+      "slug": "clear-style-ramen-mediterranean-lemon",
+      "confidence": "low",
+      "uncertainFields": [
+        "method",
+        "protein",
+        "batchFriendly"
+      ],
+      "missingInfo": "Die Schritte sind unvollständig: Sellerie rösten, Tofu marinieren/rösten und Zusammensetzen fehlen, das Rahmen-Ei verweist auf ein separates Rezept ohne Menge. Damit bleiben method (Ofen?) und protein (Ei) offen.",
+      "reasoning": "Die Brühe lässt sich gut in grossen Mengen kochen und einfrieren, aber die Toppings werden in der Pfanne in kleinen Chargen angebraten, und wegen der lückenhaften Schritte ist offen, ob ein Ofen gebraucht wird."
+    },
+    {
+      "slug": "cremiges-mango-tofu-curry",
+      "confidence": "low",
+      "uncertainFields": [
+        "servings",
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": "Die Tofumenge fehlt, deshalb ist die Portionenzahl (servings) nur aus 275 ml Kokosmilch und 1 Mango geschätzt.",
+      "reasoning": "Die Sauce lässt sich gut einfrieren, aber der knusprig gebratene Tofu wird aufgetaut weich; die Currypaste wird schon am Anfang angebraten, und weil dadurch die ganze Sauce scharf ist, ist das Gericht in der Grundform nicht kindgerecht (Grenzfall, wenn man die Paste stark reduziert)."
+    },
+    {
+      "slug": "gedunstete-pilze-in-weisswein-sauce-inspiriert-von-moules-frites",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "method",
+        "kidFriendly"
+      ],
+      "missingInfo": "Süsskartoffeln und Lauch stehen ohne Menge in der Zutatenliste und kommen in den Schritten nicht vor. Unklar ist, ob Süsskartoffel-Frites (Ofen, frisch zubereitet) zum Gericht gehören. Das betrifft method und freezable.",
+      "reasoning": "Das Pilzragout mit Rahm lässt sich einfrieren und in grosser Menge kochen, offen bleibt aber, ob Süsskartoffel-Frites als Ofenkomponente dazugehören, die frisch zubereitet werden müssten."
+    },
+    {
+      "slug": "karotten-nuggets-mit-kraeuterquark",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly",
+        "servings"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die gebackenen Nuggets lassen sich gut einfrieren und der Quark wird frisch angerührt, doch weil jedes Nugget einzeln geformt wird und die kleine Teigmenge nur knapp zwei Erwachsenenportionen ergibt, sind Batch-Eignung und Portionszahl Grenzfälle."
+    },
+    {
+      "slug": "albondigas",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein",
+        "batchFriendly"
+      ],
+      "missingInfo": "Die vegetarische Hackbällchen-Masse steht nur als Verweis auf ein separates Rezept, deshalb ist die Proteinquelle (protein) unklar.",
+      "reasoning": "Die Bällchen in Tomatensauce lassen sich gut einfrieren, aber die Proteinquelle der Hackbällchen-Masse ist unbekannt und das Anbraten der Bällchen in der Pfanne in Chargen macht das Verdoppeln aufwendig."
+    },
+    {
+      "slug": "arancini-panierte-und-gefullte-risottoballchen-mit-sauce-allarrabbiata",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein",
+        "freezable"
+      ],
+      "missingInfo": "Die Füllung ist nur als «Bolognese, Erbsen» angegeben, ohne zu sagen, ob es Fleisch-Bolognese oder die Pilzmasse ist; damit bleibt protein offen.",
+      "reasoning": "Die frittierten Bällchen werden einzeln paniert und frittiert, und unklar ist, ob die Bolognese-Füllung Fleisch enthält, deshalb ist nur die Sauce sicher zum Einfrieren geeignet."
+    },
+    {
+      "slug": "auberginen-curry",
+      "confidence": "low",
+      "uncertainFields": [
+        "kidFriendly",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das Curry lässt sich gut einfrieren, aber die Schärfe steckt in der Paste, und weil man Auberginen und Schalotten in Chargen frittieren muss, ist es fraglich, ob sich das Rezept leicht in grossen Mengen kochen lässt."
+    },
+    {
+      "slug": "bananenkuchen-mit-kokos-zitronenglasur-und-frischkaese-frosting",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Ein Dessert, aber der Bananenkuchen lässt sich wie Brot gut ohne Belag einfrieren, wobei offen ist, ob ein Dessert mit Doppelbelag überhaupt als wirklich vorkochbar gilt."
+    },
+    {
+      "slug": "barlauchpesto",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "method"
+      ],
+      "missingInfo": "Zubereitungsschritte fehlen, daher ist unklar, ob die Nüsse selbst in der Pfanne geröstet werden (method).",
+      "reasoning": "Als frische Kräutersauce gilt das Pesto nach den Regeln als nicht einfrierbar, obwohl man Bärlauchpesto in der Praxis oft portionenweise einfriert, und ob für die gerösteten Nüsse der Herd gebraucht wird, ist ohne Schritte offen."
+    },
+    {
+      "slug": "bechamel",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Bechamel lässt sich leicht in grosser Menge vorkochen und einfrieren, kann aufgetaut aber etwas ausflocken und muss dann glatt gerührt werden, und ob ein Liter Milch als Hauptprotein zählt, ist ein Grenzfall."
+    },
+    {
+      "slug": "biberli-ekmek-ac-l-ekmek-tuerkisches-streetfood-aus-hatay",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Gebackene Fladen lassen sich einfrieren und im Ofen aufbacken, verlieren aber etwas Knusprigkeit, und beim Verdoppeln müssen sie bei 250 °C in mehreren Runden gebacken werden, was den Ofen am Kochabend lange belegt."
+    },
+    {
+      "slug": "blumenkohl-shawarma-bowl",
+      "confidence": "low",
+      "uncertainFields": [
+        "kidFriendly",
+        "servings"
+      ],
+      "missingInfo": "Für den Hummus als Basis fehlt die Menge, daher lassen sich die Portionen (servings) nur ungefähr schätzen.",
+      "reasoning": "Der knusprig geröstete Blumenkohl und die rohen Toppings vertragen das Einfrieren nicht, und es ist ein Grenzfall, ob die Chilischärfe in der Marinade mit einer separat gewürzten Kinderportion genügend umgangen ist."
+    },
+    {
+      "slug": "brokkolini-auf-selbstgemachten-pilzketchup",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Bei dieser Vorspeise lässt sich nur der Pilzketchup als Sauce sinnvoll vorkochen; der geröstete Brokkolini muss frisch zubereitet werden, darum ist offen, ob sich das Rezept überhaupt für den Vorkochabend eignet."
+    },
+    {
+      "slug": "chicken-with-cashew-nuts",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das Kung-Pao-Pfannengericht lebt von knackigem, portionenweise scharf angebratenem Gemüse und knackigen Nüssen, die beim Einfrieren weich werden, wobei man die Sauce mit dem Planted grenzwertig doch einfrieren könnte; die Schärfe durch Chilis lässt sich nur umgehen, wenn man vor dem Würzen eine Kinderportion abnimmt."
+    },
+    {
+      "slug": "chili-sin-carne",
+      "confidence": "low",
+      "uncertainFields": [
+        "kidFriendly",
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das Chili lässt sich gut einfrieren und in grossen Mengen kochen; offen ist, ob man die drei Chilis, die von Anfang an mitkochen, für das Kind einfach reduzieren kann und wie das Sojahack (hier als Tofu) einzuordnen ist."
+    },
+    {
+      "slug": "cremige-backkartoffel-haehnchen-pfanne",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Ofenkartoffeln verlieren beim Einfrieren und Aufwärmen in der Sahnesauce ihre Konsistenz, deshalb nur Hähnchen mit Sauce einfrieren; beim Verdoppeln braucht es zwei Bleche und das Hähnchen muss in mehreren Durchgängen angebraten werden, was als Grenzfall gilt."
+    },
+    {
+      "slug": "dijon-senfsauce",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die eingekochte Rahmsauce lässt sich grundsätzlich einfrieren, die zum Schluss untergehobene kalte Butter kann beim Auftauen aber ausflocken, sodass man die Sauce aufschlagen oder die Butter erst beim Aufwärmen zugeben sollte."
+    },
+    {
+      "slug": "ein-pfannen-kung-pao-tofu",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Schärfe durch Chilis, scharfe Sauce und Gochugaru steckt in Sauce und Aromaten, und ganze Cashews kommen dazu; knusprig gebratener (Seiden-)Tofu wird beim Einfrieren weich, wobei man darüber streiten könnte, ob man nur die Sauce einfriert."
+    },
+    {
+      "slug": "einfache-suesskartoffel-pizza",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "servings"
+      ],
+      "missingInfo": null,
+      "reasoning": "Fertig gebackene Pizza könnte man ganz einfrieren, aber der weiche Süsskartoffelteig wird dabei leicht pappig, deshalb nur den vorgebackenen Boden einfrieren; die Portionen sind wegen der kleinen Teigmenge auf etwa zwei Erwachsene geschätzt."
+    },
+    {
+      "slug": "fenchel-mit-tofu-an-zitronensauce",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Gebackener Fenchel und angebratener Tofu werden nach dem Auftauen weich und verlieren ihre Röstaromen, nur die Zitronensauce liesse sich sinnvoll einfrieren; offen bleibt daher, ob «partial» passender wäre, und auch das Anbraten des Tofus in mehreren Pfannen-Chargen spricht gegen grosse Mengen."
+    },
+    {
+      "slug": "flammkuchen",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Fertig gebackener Flammkuchen verliert beim Einfrieren seine Knusprigkeit, und die Fladen werden einzeln ausgerollt und gebacken; nur der Teig bzw. die vorgebackenen Böden lassen sich sinnvoll vorkochen, und ob Crème fraîche als nennenswertes Protein gilt, ist ein Grenzfall."
+    },
+    {
+      "slug": "ganzer-blumenkohl-gerostet",
+      "confidence": "low",
+      "uncertainFields": [
+        "kidFriendly",
+        "protein"
+      ],
+      "missingInfo": "Der Blumenkohl selbst und die Butter fehlen in der Zutatenliste, und für Joghurt, Tahini, Chili, Pinienkerne und Koriander gibt es keinen Arbeitsschritt; offen bleibt, ob eine Joghurtsauce als Proteinquelle dazugehört (protein).",
+      "reasoning": "Ganz gerösteter Blumenkohl ist eine Beilage, die frisch aus dem Ofen gegessen wird und nicht wirklich vorkochbar ist; unklar bleibt, ob die Harissa-Kruste für das Kind zu scharf ist und welche Rolle der Joghurt spielt."
+    },
+    {
+      "slug": "garlic-tofu-a-la-garlic-shrimps-tomaten",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Schnelles Pfannengericht, dessen goldbraun gebratene Tofuwürfel beim Einfrieren und Aufwärmen ihre Kruste verlieren und schwammig werden, wobei man wegen der Sauce auch für einfrierbar argumentieren könnte."
+    },
+    {
+      "slug": "garlic-tofu-a-la-garlic-shrimps-weisswein",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": "Chili kommt nur in den Schritten vor, ohne Menge in der Zutatenliste, deshalb ist die Schärfe für kidFriendly offen.",
+      "reasoning": "Die goldbraun angebratenen Tofuwürfel verlieren beim Einfrieren und Aufwärmen ihre Kruste, und die Schärfe durch die Chili ist offen, weil diese nicht in der Zutatenliste steht."
+    },
+    {
+      "slug": "gebratener-tofu-in-wuerziger-ingwer-sojasosse",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der knusprig in Stärke gebratene Tofu wird beim Einfrieren und Aufwärmen schwammig und weich, und da die Schärfe im Kern der Sosse steckt, bekommt das Kind nur abgenommenen, ungewürzten Tofu."
+    },
+    {
+      "slug": "gefullte-auberginenrollen-mit-curry-kokos-dal",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Dal und gebackene Auberginenröllchen lassen sich als Auflauf wohl einfrieren, fraglich bleibt aber, ob die Röllchen danach zu weich werden; die Schärfe durch Chili im Dal und das scharfe Pickle in der Füllung muss man für das Kind gezielt herausnehmen, und das Rollen von 18 Röllchen von Hand macht das Gericht ungeeignet zum Verdoppeln."
+    },
+    {
+      "slug": "gefuellte-kartoffelbrote-mit-glasiertem-tofu-und-tomaten-zwiebel-salat",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Zweifel besteht, ob die einzeln geformten Kartoffelbrote nach dem Auftauen weich genug bleiben und ob sich das Rezept trotz Formen Stück für Stück, mehrerer Bleche und Tofubraten in der Pfanne lohnend verdoppeln lässt."
+    },
+    {
+      "slug": "gefullte-peperoni-oder-zucchini",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Grenzfall ist, ob man die ganzen gefüllten Peperoni einfriert oder nur die Reis-Pilz-Füllung, weil Zucchini und Reis dabei leiden – und der Feta ist nur optional und ohne Menge angegeben, deshalb liefert das Gericht kaum Protein."
+    },
+    {
+      "slug": "gemischter-kichererbsensalat-mit-tahini-dressing",
+      "confidence": "low",
+      "uncertainFields": [
+        "method",
+        "kidFriendly"
+      ],
+      "missingInfo": "Laut Zutaten kommen die Kichererbsen aus der Dose, Schritt 2 lässt aber eingeweichte Kichererbsen eine Stunde kochen; deshalb ist offen, ob für method zusätzlich ein Topf nötig ist.",
+      "reasoning": "Den Salat mit rohem Gemüse kann man nicht einfrieren, und weil laut Zutaten Dosen-Kichererbsen, laut Schritt 2 aber selbst gekochte verwendet werden, ist unklar, ob man einen Topf braucht."
+    },
+    {
+      "slug": "gemuese-wrap",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": "Menge des Soja-Gyros fehlt und es passt in keine Proteinkategorie, darum bleibt protein offen.",
+      "reasoning": "Ob die gebackene Kartoffel-Zucchini-Platte nach dem Auftauen nicht matschig wird, ist unsicher, deshalb nur die Basis einfrieren und die rohe Füllung frisch dazugeben."
+    },
+    {
+      "slug": "gerostete-cherry-tomaten-pasta",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die geröstete Tomatensauce lässt sich gut einfrieren und vervielfachen, die Pasta aber nicht; offen ist, ob 100 g Ricotta für vier Portionen schon als Proteinquelle zählt und ob der roh gemixte Knoblauch für ein Kleinkind zu scharf ist."
+    },
+    {
+      "slug": "geschmorter-rotkohl-mit-kartoffelstock",
+      "confidence": "low",
+      "uncertainFields": [
+        "kidFriendly",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der geschmorte Rotkohl lässt sich gut einfrieren, der Kartoffelstock nicht; zweifelhaft sind die säuerlich-weinige Sauce fürs Kind und das Anbraten der Kohlschnitze in einer einzigen Pfanne, was das Verdoppeln erschwert."
+    },
+    {
+      "slug": "gong-bao-ji-ding-meets-chicken-with-cashew-nuts",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das scharf angebratene Pfannengericht lebt von knackigem Gemüse und knusprigen Nüssen, die beim Einfrieren weich würden; offen bleibt, ob man das Planted Chicken in der Sauce teilweise einfrieren könnte und ob eine Kinderportion ohne Chili mild genug ist."
+    },
+    {
+      "slug": "green-curry",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Schärfe steckt in 3 EL grüner Currypaste, die gleich zu Beginn angebraten wird, deshalb kann man keine milde Portion abnehmen; offen ist zudem, ob man das ganze Curry trotz Kartoffeln und zartem Gemüse einfrieren würde."
+    },
+    {
+      "slug": "haferschnitzel",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die panierten, knusprig gebratenen Schnitzel verlieren beim Aufwärmen ihre Kruste, darum lassen sich höchstens die Rohlinge einfrieren, und weil jedes Stück einzeln geformt, paniert und gebraten wird, eignet sich das Rezept schlecht zum Verdoppeln."
+    },
+    {
+      "slug": "kartoffel-erbsen-tomaten-pfanne",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das milde Eintopf-Curry lässt sich gut in grossen Mengen kochen, aber offen ist, ob man die Kartoffeln als Hauptbestandteil mit einfrieren kann, weil sie dabei mehlig werden, und ob 200 g Erbsen für vier Portionen als Proteinquelle zählen."
+    },
+    {
+      "slug": "kartoffel-dinkel-pizza",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Gebackene Blechpizza lässt sich einfrieren und im Ofen aufbacken, offen bleibt aber, ob der feuchte Kartoffelteig dabei weich wird und ob mehrere Bleche den Ofen am Kochabend zu lange belegen."
+    },
+    {
+      "slug": "kartoffelgratin",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Ein Rahmgratin lässt sich dank des Rahms recht gut einfrieren, die Kartoffeln werden aufgetaut aber etwas weicher und körniger, und der Rahm liefert eher Fett als nennenswertes Protein."
+    },
+    {
+      "slug": "kartoffelstock",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Butterreicher Kartoffelstock lässt sich zwar einfrieren, wird aufgetaut aber oft wässrig oder körnig, und als schnelle Beilage ist er frisch gekocht kaum aufwendiger, daher ist die Einstufung als nicht wirklich vorkochbar ein Grenzfall."
+    },
+    {
+      "slug": "kaesiges-haehnchen-pesto-auflauf",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Unklar ist, ob man den fertigen Auflauf ganz einfrieren kann, denn mitgebackene Gnocchi werden matschig und Joghurt kann flocken, deshalb ist das Gericht als «partial» mit frischen Gnocchi eingestuft."
+    },
+    {
+      "slug": "auberginen-cordon-bleu",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": "Bei den Vegi-Aufschnitten fehlen Marke und Basis (Soja, Seitan, Planted?), und es gibt keine Mengen, darum bleibt das Feld protein offen.",
+      "reasoning": "Die panierten, frittierten Auberginen-Schnitzel werden Stück für Stück gemacht und werden beim Einfrieren matschig; offen bleibt nur, ob der Vegi-Aufschnitt als eigenes Protein zählt."
+    },
+    {
+      "slug": "empanadas-aus-dem-ofen-mit-pilzfullung-chimichurri-und-tomatensalsa",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": "Erbsen und Mais werden in den Schritten erwähnt, fehlen aber in der Zutatenliste ohne Menge, daher ist offen, ob Hülsenfrüchte als Protein zählen (protein).",
+      "reasoning": "Die gebackenen Teigtaschen lassen sich gut einfrieren, aber jede Empanada muss einzeln ausgerollt und gefüllt werden; unklar ist, wie viele Erbsen in die Füllung kommen, da sie in der Zutatenliste fehlen."
+    },
+    {
+      "slug": "gebackene-ofenkartoffel-mit-bolognese-fuellung",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": "Welches vegane Hackfleisch gemeint ist (Soja, Erbsenprotein, Seitan, Planted), steht nicht im Rezept, deshalb bleibt protein offen.",
+      "reasoning": "Die vegane Bolognese lässt sich gut einfrieren, die gebackenen Kartoffeln nicht, und bei der Proteinquelle ist unklar, woraus das vegane Hackfleisch besteht."
+    },
+    {
+      "slug": "hornli-und-gehacktes-mit-apfelmus",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": "Beim «vegetarischen Gehackten» steht nicht, was es ist (Planted, Soja oder Seitan), deshalb bleibt protein offen.",
+      "reasoning": "Die Sauce mit dem Gehackten und das Apfelmus lassen sich gut einfrieren und die Hörnli kocht man frisch, offen ist nur, aus welchem Ersatzprodukt das vegetarische Gehackte besteht."
+    },
+    {
+      "slug": "15-minuten-reisnudeln-stroganoff-style",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Orzo werden direkt in der Sauce gegart und würden beim Einfrieren matschig, deshalb taugt nur die separat gekochte Sauce zum Einfrieren; ob das Eintopfgericht nicht eher als «no» gilt, ist ein Grenzfall."
+    },
+    {
+      "slug": "5-minuten-scharfer-sesam-tofu",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Kalter Seidentofu mit frisch angerührter Sauce ist ein Einzelportionsgericht und nicht vorkochbar; ob die Schärfe aus dem Gochugaru zum Kern gehört oder sich für das Kind einfach weglassen lässt, ist ein Grenzfall."
+    },
+    {
+      "slug": "allarrabbiata",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Tomatensauce lässt sich gut einfrieren und in grossen Mengen kochen, aber die Schärfe macht das Gericht aus, und weil die Chilis von Anfang an mitkochen, kann man keine milde Kinderportion abnehmen, sodass man zwischen «adaptable» und «no» schwanken kann."
+    },
+    {
+      "slug": "aelplermagronen",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der milde Käse-Rahm-Auflauf ist kindgerecht und leicht in grosser Menge zu machen, doch Pasta und Kartoffeln leiden beim Einfrieren, weshalb man über „partial“ oder „no“ streiten kann."
+    },
+    {
+      "slug": "asia-brokkoli-salat-soja-und-sauer",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die frisch frittierte Salatbeilage mit roh marinierten Strünken lässt sich nicht vorkochen; ob die sauren, knackigen Strünke für ein Dreijähriges nur weggelassen werden müssen oder das Gericht ganz ungeeignet machen, ist ein Grenzfall."
+    },
+    {
+      "slug": "auberginen-risotto-mit-tomatenpuree",
+      "confidence": "medium",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Risotto wird direkt angerichtet und beim Einfrieren matschig, und ob 60 g Parmesan für zwei Portionen schon als Milchprodukt-Protein zählt, ist ein Grenzfall."
+    },
+    {
+      "slug": "baguettes-fur-bahnmi",
+      "confidence": "medium",
+      "uncertainFields": [
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Gebackene Baguettes lassen sich gut einfrieren und im Ofen wieder aufbacken; ob sich das Rezept gut in grösseren Mengen machen lässt, ist fraglich, weil jeder Teigling von Hand geformt wird und auf dem Baguetteblech nur wenig Platz ist."
+    },
+    {
+      "slug": "baked-beans",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die geschmorten Bohnen in Tomatensauce lassen sich gut vorkochen und einfrieren; ob die halbe TL Chiliflocken auf sechs Portionen für ein Dreijähriges schon zu scharf ist, ist ein Grenzfall."
+    },
+    {
+      "slug": "baked-beans-griechisch-inspiriert",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der geschmorte Bohneneintopf lässt sich trotz Kategorie Beilage gut vorkochen und einfrieren; offen ist nur, ob ein halber Teelöffel Chiliflocken auf sechs Portionen für ein Dreijähriges schon zu scharf ist."
+    },
+    {
+      "slug": "bbq-sauce-chinesisch-inspiriert",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die eingekochte Sauce lässt sich problemlos in grösserer Menge vorkochen und portionsweise einfrieren, fraglich ist nur, ob die hohe Dosis Five Spice mit Szechuanpfeffer für ein Dreijähriges nach dem Reduzieren mild genug ist."
+    },
+    {
+      "slug": "blatterteiggeback-mit-zwiebeln",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das knusprige Blätterteiggebäck ist ein Snack, der frisch gebacken am besten ist; man könnte es höchstens ungebacken einfrieren, darum gilt es nicht als wirklich vorkochbar."
+    },
+    {
+      "slug": "blumenkohl-bolognese-mit-bandnudeln",
+      "confidence": "medium",
+      "uncertainFields": [
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Blumenkohl-Pesto-Sauce lässt sich einfrieren, die Pasta muss frisch gekocht werden; offen bleibt, ob das Rösten auf mehreren Blechen eine Verdoppelung merklich aufwändiger macht."
+    },
+    {
+      "slug": "brokkoli-kaese-haeppchen",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Als knuspriger Snack gilt das Gericht nicht als wirklich vorkochbar, obwohl gebackene Käse-Brokkoli-Bällchen sich im Ofen aufgewärmt durchaus einfrieren liessen, was der Grenzfall ist."
+    },
+    {
+      "slug": "bulgursalat",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der Salat aus rohem Gemüse und frischen Kräutern ist nicht vorkochbar, und offen bleibt, ob rohe Zwiebel und ganze Kichererbsen für ein Dreijähriges mit Anpassung reichen oder ob das Gericht ganz ungeeignet ist."
+    },
+    {
+      "slug": "chilicrisp-chiliol-mit-gehackten-erdnussen",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das scharfe Chiliöl lässt sich gut in grossen Mengen vorkochen, hält aber laut Rezept monatelang im Kühlschrank, also ist Einfrieren unnötig (darum Grenzfall bei freezable), und für ein Dreijähriges ist es wegen der Schärfe im Kern ungeeignet."
+    },
+    {
+      "slug": "chimichurri",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Als rohe, frische Kräutersauce mit Chili, rohem Knoblauch und roher Zwiebel ist Chimichurri nicht zum Einfrieren geeignet und für ein Dreijähriges zu scharf und zu streng, wobei man darüber streiten kann, ob eine Variante ohne Chili noch als anpassbar durchgeht."
+    },
+    {
+      "slug": "cremige-erdnuss-udon-mit-teriyaki-tofu",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Udon müssen frisch gekocht werden, und offen ist, ob die Sauce aus Seidentofu beim Auftauen ihre glatte Konsistenz behält oder sich trennt."
+    },
+    {
+      "slug": "cremige-ofengemuese-wuerstchen-pasta",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die milde, pürierte Gemüse-Rahmsauce mit Würstchen lässt sich gut einfrieren, die Nudeln kommen aber frisch dazu, und ob Wurststücke für ein Dreijähriges klein genug sind, ist ein Grenzfall."
+    },
+    {
+      "slug": "cremige-tomaten-knoblauch-pasta",
+      "confidence": "medium",
+      "uncertainFields": [
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Sauce lässt sich gut einfrieren, die Pasta nicht, und ob das Verdoppeln gut geht, ist fraglich, weil die Tomatenhälften mit der Schnittfläche nach unten in der Pfanne garen und dort nur begrenzt Platz haben."
+    },
+    {
+      "slug": "cremiger-haehnchen-kritharaki-auflauf",
+      "confidence": "medium",
+      "uncertainFields": [
+        "servings"
+      ],
+      "missingInfo": null,
+      "reasoning": "Ein milder Ofenauflauf aus einer Form, bei dem die mitgegarten Kritharaki das Einfrieren des fertigen Gerichts verschlechtern; die Portionenzahl ist bei 500 g Nudeln und 450 g Hähnchen nur geschätzt (5–6)."
+    },
+    {
+      "slug": "cremiges-kidneybohnen-curry-mit-spinat",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das Bohnen-Kokos-Curry lässt sich gut einfrieren und vervielfachen; offen ist nur, ob 4 TL rote Currypaste für ein dreijähriges Kind zu scharf sind, weil man die Schärfe für das ganze Gericht reduzieren muss."
+    },
+    {
+      "slug": "deconstructed-falafel",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Knusprig geröstete Kichererbsen, rohe Gurken-Tomaten-Kräuter-Beilage und frische Tahinsauce vertragen kein Einfrieren, und ob die harten, runden Kichererbsen durch Zerdrücken kindtauglich werden oder für eine Dreijährige grundsätzlich zu riskant sind, ist ein Grenzfall."
+    },
+    {
+      "slug": "der-einfachste-gesunde-fruehstueckskuchen",
+      "confidence": "medium",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der einfache Bananen-Ofenkuchen lässt sich gut einfrieren und problemlos in mehreren Formen verdoppeln, offen ist nur, ob drei Eier auf 200 g Mehl schon als nennenswerte Proteinquelle zählen."
+    },
+    {
+      "slug": "dorrbohnen-mit-knoblauch-und-tomaten",
+      "confidence": "medium",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das Tomaten-Bohnen-Schmorgericht lässt sich gut einfrieren, weil Polenta oder Kartoffeln nur als Beilage frisch dazukommen; offen ist, ob 50 g Dörrbohnen (getrocknete grüne Bohnen) als nennenswertes Protein zählen."
+    },
+    {
+      "slug": "egg-florentine",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das Frühstück mit pochiertem Ei, Hollandaise und geröstetem Brot muss frisch zubereitet werden und lässt sich nicht vorkochen; offen ist nur, ob flüssiges Eigelb und Hollandaise für ein Dreijähriges eine Anpassung brauchen."
+    },
+    {
+      "slug": "einfache-tonkatsu-sauce",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die kalt angerührte Ketchup-Würzsauce lässt sich problemlos vervielfachen und einfrieren, wobei fraglich ist, ob sich das Vorkochen lohnt, da sie in einer Minute angerührt ist und auch im Kühlschrank lange hält."
+    },
+    {
+      "slug": "familenmenu-hummus",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Hummus ist mild, glatt und schnell in grosser Menge gemixt, und eingefroren hält er sich gut, wobei man streiten kann, ob ein in fünf Minuten frisch gemixter Dip als echtes Vorkochgericht zählt und ob die leicht körnigere Textur nach dem Auftauen stört."
+    },
+    {
+      "slug": "focaccia",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die schlichte Focaccia lässt sich gut einfrieren, die Beläge mit Tomaten und Mozzarella dagegen kaum, deshalb liegt «partial» an der Grenze zu «yes»."
+    },
+    {
+      "slug": "fusili-zucchini-und-zucchinibluten",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Schnelles Pfannengericht mit Pasta, sautierten Zucchini und zarten Blüten, bei dem es keine eigenständige einfrierbare Sauce gibt und alles beim Auftauen matschig würde; man könnte aber über \"partial\" diskutieren."
+    },
+    {
+      "slug": "garlic-tofu-a-la-garlic-shrimps-chili-ol",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der goldbraun angebratene Tofu im Knoblauchöl lebt von seiner Röstung und frischer Petersilie und wird nach dem Auftauen weich, wobei man über ein «partial» streiten könnte; als Pfannengericht in kleinen Chargen eignet er sich zudem kaum für grosse Mengen."
+    },
+    {
+      "slug": "gebackener-sushi-reis-mit-tofu-cashew-mayo",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Grenzfall ist das Einfrieren, weil der Sushi-Reis im Auflauf nach dem Auftauen leidet, während die milde, pürierte Tofu-Cashew-Schicht gut einfriert und sich in grosser Menge zubereiten lässt."
+    },
+    {
+      "slug": "gemueseschnecken",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der milde, fein gehackte Gemüsesnack ist ideal für Kinder, aber als frisch belegte und gerollte Schnecke kaum sinnvoll zum Einfrieren – höchstens die gebackene Gemüseplatte ohne Belag liesse sich einfrieren, was ein Grenzfall ist."
+    },
+    {
+      "slug": "gesundes-erdbeere-bohnen-eis",
+      "confidence": "medium",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": null,
+      "reasoning": "Das gemixte Eis wird ohne Erhitzen zubereitet, ist für die Gefriertruhe gemacht und für ein Kleinkind mild und glatt, wobei fraglich ist, ob 150 g weisse Bohnen auf etwa vier Dessertportionen als nennenswertes Protein zählen."
+    },
+    {
+      "slug": "ginger-sesame-tofu",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die knusprig angebratene Stärkekruste des Tofus und das bissfest gedünstete Pfannengemüse werden beim Einfrieren weich, wobei man das Gericht als aufgewärmtes Saucengericht noch knapp vertretbar finden könnte; zudem muss der Tofu in der Pfanne in Chargen gebraten werden."
+    },
+    {
+      "slug": "gurken-salat-chinesisch",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Roher Gurkensalat lässt sich weder einfrieren noch vorkochen, und ob die zähen Black-Fungus-Stücke und der rohe Knoblauch nur eine Anpassung erfordern oder für ein Dreijähriges unproblematisch sind, ist ein Grenzfall."
+    },
+    {
+      "slug": "hackfleisch-kaese-taco",
+      "confidence": "medium",
+      "uncertainFields": [
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Hackfüllung lässt sich problemlos in grosser Menge vorkochen und einfrieren, die knusprigen Wraps müssen aber frisch belegt und gebacken werden, wobei die Blechfläche beim Verdoppeln limitiert."
+    },
+    {
+      "slug": "herzhafter-kartoffelkuchen",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Als kartoffelbasierter Auflauf lässt sich der Kuchen nur als Ganzes einfrieren, wobei Kartoffeln und Seidentofu-Soße beim Auftauen wässrig werden können, weshalb «yes» gegenüber «no» ein Grenzfall ist."
+    },
+    {
+      "slug": "hummus",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Hummus lässt sich portionsweise einfrieren und leicht in grösseren Mengen mixen, wobei fraglich bleibt, ob ein Dip, der in fünf Minuten frisch gemacht ist, wirklich als vorkochbar gilt."
+    },
+    {
+      "slug": "im-ganzen-gerosteter-blumenkohl",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Beilage lässt sich nicht vorkochen, weil sie von den knusprigen Blättern und der frischen Röstung lebt und den Ofen 2 Stunden belegt; offen ist nur, ob die harten, verkohlten Blätter für ein Dreijähriges reines Weglassen genügen."
+    },
+    {
+      "slug": "in-miso-geschmorte-weisse-spargeln",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Als Vorspeise in Einzelportion mit Anbraten in der Pfanne ist das Gericht nicht vorkochbar, und offen ist, ob die mit Wein und Cognac geschmorte Sauce nach dem Einkochen für ein Dreijähriges wirklich unbedenklich ist."
+    },
+    {
+      "slug": "karamellisierte-zwiebel-pasta",
+      "confidence": "medium",
+      "uncertainFields": [
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die Sauce lässt sich gut einfrieren und die Pasta wird frisch gekocht, aber ob das Karamellisieren grosser Zwiebelmengen im Topf ohne viel Mehraufwand gelingt, ist ein Grenzfall."
+    },
+    {
+      "slug": "karotten-auf-bohnenpuree",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Bei dieser Beilage ist unklar, ob sie wirklich vorkochbar ist: Das Bohnenpüree lässt sich gut einfrieren, die angebratenen Karotten und das frische Topping aber nicht, und das Anbraten in der Pfanne verhindert grosse Mengen."
+    },
+    {
+      "slug": "11-pflanzen-orzo",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Das Eintopfgericht mit Bohnen lässt sich problemlos in grosser Menge kochen, aber der mitgekochte Orzo wird beim Einfrieren weich, deshalb nur die Sauce einfrieren und den Orzo frisch dazugeben."
+    },
+    {
+      "slug": "anglesey-eggs",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Püree und Käsesauce lassen sich gut einfrieren, die hartgekochten Eier werden dabei aber gummig und sollten deshalb frisch dazukommen."
+    },
+    {
+      "slug": "avocado-creme-zb-fur-tacos",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die frisch pürierte Avocado-Creme mit Koriander wird braun und verliert beim Einfrieren ihren Charakter, ist also nicht vorkochbar, für das Kind aber mild und cremig."
+    },
+    {
+      "slug": "bananen-karotten-muffins",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die milden, weichen Muffins lassen sich gut einfrieren und problemlos in grösserer Menge backen, und die Eier im Teig zählen nicht als nennenswerte Proteinquelle."
+    },
+    {
+      "slug": "bbq-sauce",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die eingekochte Sauce auf Ketchup-Basis lässt sich einfach in grosser Menge vorkochen und gut einfrieren, für das Kind sollten nur Pfeffer und Chili weggelassen werden."
+    },
+    {
+      "slug": "blumenkohlsalat-mit-kichererbsen",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Als Salat mit frischem Babyspinat lässt sich das Gericht nicht einfrieren, und die ganzen Haselnüsse müssen für das Kind wegen Verschluckungsgefahr weg."
+    },
+    {
+      "slug": "bratkartoffeln-im-ofen",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Knusprige Ofenkartoffeln als Beilage werden beim Einfrieren matschig und sind nicht wirklich vorkochbar; dass im Import Kartoffeln und Schritte fehlen, ändert dank des eindeutigen Titels keinen Planungswert."
+    },
+    {
+      "slug": "burgersauce-mit-karamelisierten-zwiebeln",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die Sauce auf Mayo-Basis mit frischem Schnittlauch trennt sich beim Einfrieren und ist daher nicht vorkochbar, für ein Kind aber mild genug."
+    },
+    {
+      "slug": "eier-wrap-pfanne",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die frisch gebratene Einzelportion-Pfanne mit Ei, Avocado und Tomate wird durch Einfrieren matschig und lässt sich nur Pfanne für Pfanne zubereiten, ist für das Kind aber mild und gut geeignet."
+    },
+    {
+      "slug": "familienmenu-einfaches-linsendahl",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Mildes Linsendal aus einem Topf, das sich gut einfrieren und problemlos vervielfachen lässt, wobei die Erwachsenen erst nachträglich schärfer abschmecken."
+    },
+    {
+      "slug": "grune-spargeln-auf-getoastetem-brot-mit-birne",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Frisch belegtes, geröstetes Brot mit kurz angebratenen Spargeln und rohen Radieschen lässt sich nicht vorkochen oder einfrieren, und die Crème fraîche ist nur ein Aufstrich ohne nennenswertes Protein."
+    },
+    {
+      "slug": "homemade-ketchup",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Eingekochter, passierter Ketchup lässt sich problemlos in grösseren Mengen vorkochen und portionsweise einfrieren, und die Messerspitze Chili macht ihn für ein Kleinkind nicht zu scharf."
+    },
+    {
+      "slug": "kaese-broetchen-wie-vom-baecker-mit-eingeschmuggelter-karottenpower",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die milden Hefebrötchen lassen sich gut einfrieren und der Teig einfach verdoppeln, der Käse liefert als Topping aber kein nennenswertes Protein."
+    }
+  ]
+}

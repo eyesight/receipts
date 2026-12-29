@@ -1,4 +1,5 @@
 import { defineConfig } from "astro/config";
+import type { AstroIntegration } from "astro";
 import react from "@astrojs/react";
 import tailwind from "@astrojs/tailwind";
 import { mkdir, writeFile } from "fs/promises";
@@ -109,6 +110,39 @@ function devApiPlugin(): Plugin {
           }
         }
 
+        // ── Planning review (POST /api/review/:slug) ──────────────────────────
+        const reviewMatch = req.method === "POST" && req.url?.match(/^\/api\/review\/([a-z0-9-]+)$/);
+        if (reviewMatch) {
+          const slug = reviewMatch[1];
+          try {
+            const body = JSON.parse((await readBody(req)).toString());
+            const { readRecipe, writeRecipePlanning } = await server.ssrLoadModule("/src/lib/content/planning-frontmatter.ts");
+            const path = join(process.cwd(), "src", "content", "recipes", `${slug}.md`);
+            const current = readRecipe(path).data.planning ?? {};
+            if (!current.aiTagged) return send(res, { error: "Rezept hat keine KI-Tags" }, 400);
+            const p = body.planning ?? {};
+            writeRecipePlanning(path, {
+              planning: {
+                freezable: p.freezable,
+                freezeNote: p.freezable === "partial" ? p.freezeNote : undefined,
+                kidFriendly: p.kidFriendly,
+                kidNote: p.kidFriendly === "adaptable" ? p.kidNote : undefined,
+                protein: p.protein,
+                method: p.method,
+                batchFriendly: p.batchFriendly,
+                servingsEstimated: current.servingsEstimated,
+                aiTagged: { ...current.aiTagged, reviewed: true },
+              },
+              servings: typeof body.servings === "number" ? body.servings : undefined,
+            });
+            return send(res, { success: true });
+          } catch (err) {
+            const message = err instanceof Error ? err.message : String(err);
+            console.error("[review]", err);
+            return send(res, { error: message }, 500);
+          }
+        }
+
         // ── Recipe edit (PATCH /api/recipes/:slug) ────────────────────────────
         const patchMatch = req.method === "PATCH" && req.url?.match(/^\/api\/recipes\/([^/?]+)$/);
         if (patchMatch) {
@@ -186,11 +220,25 @@ function devApiPlugin(): Plugin {
   };
 }
 
+// Seiten, die nur im Dev-Server existieren (nicht im statischen Build).
+function devOnlyPages(): AstroIntegration {
+  return {
+    name: "dev-only-pages",
+    hooks: {
+      "astro:config:setup": ({ command, injectRoute }) => {
+        if (command !== "dev") return;
+        injectRoute({ pattern: "/admin/review", entrypoint: "./src/dev-pages/review.astro" });
+      },
+    },
+  };
+}
+
 // ─── Astro config ─────────────────────────────────────────────────────────────
 
 export default defineConfig({
   output: "static",
   integrations: [
+    devOnlyPages(),
     react(),
     tailwind({ applyBaseStyles: false }),
   ],

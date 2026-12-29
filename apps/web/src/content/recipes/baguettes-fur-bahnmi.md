@@ -56,6 +56,18 @@ steps:
   - order: 10
     text: "Bei 210 Grad im Ofen (Umluft) für ca. 22 bis 24 Minuten backen und dabei eine Schale mit Wasser unten im Ofen platzieren. Nach 2 Minuten nochmal mit Wasser besprühen. 10 Minuten vor Schluss Wasserschale rausnehmen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

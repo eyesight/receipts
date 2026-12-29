@@ -82,6 +82,20 @@ steps:
   - order: 3
     text: "In Bratpfanne mit Bratbutter bei mittlerer Hitze ca. 5 bis 10 Minuten pro Seite anbraten."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Geformte, ungebratene Schnitzel-Rohlinge einfrieren; panieren und in der Pfanne braten frisch."
+  kidFriendly: "yes"
+  protein:
+    - "seitan"
+    - "huelsenfruechte"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

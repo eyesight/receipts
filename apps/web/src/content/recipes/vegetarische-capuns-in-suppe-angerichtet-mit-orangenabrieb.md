@@ -131,6 +131,20 @@ steps:
   - order: 4
     text: "Suppe in vorgewärmte Suppenteller geben. Eingelb verrühren und unter heisse Suppe ziehen. Capuns in die Suppe legen, 2 bis 3 getrocknete Orangenscheiben im Teller verteilen und mit Orangen- und Zitronenabrieb bestreuen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "ei"
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

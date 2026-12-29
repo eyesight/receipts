@@ -46,6 +46,19 @@ steps:
   - order: 1
     text: "Tofu in etwas Öl von allen Seiten anbraten. Wenn die Tofuwürfel goldbraun sind mit Olivenöl aufgiessen, Knoblauch und Chili dazu geben und 1-2 Minuten mitbraten, dabei ständig umrühren. Weisswein beigeben und 2 bis 3 Minuten einkochen lassen. Mit etwas frisch gehackter Petersilie servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chili weglassen oder Kinderportion vor dem Chili abnehmen; Weisswein länger einkochen oder durch Bouillon ersetzen."
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

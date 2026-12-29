@@ -111,6 +111,19 @@ steps:
     text: "Bestreiche die Pitas mit Tzatziki, belege sie mit dem gebackenen Tofu-Schawarma und frischem Gemüse. Wickle das Sandwich vorsichtig in Alufolie oder Backpapier ein, damit es zusammenhält, und genieße es!"
     title: "Schawarma zusammenbauen"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Tofu kann eingefroren werden, alle anderen Zutaten werde frisch serviert"
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

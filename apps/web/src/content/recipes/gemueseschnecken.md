@@ -71,6 +71,19 @@ steps:
     text: "In kleine Schnecken schneiden und genießen."
     title: "Schnecken schneiden"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "ei"
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

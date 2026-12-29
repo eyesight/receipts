@@ -14,6 +14,7 @@ tags:
   - "Süß"
   - "Herzhaft"
   - "Backen"
+servings: 10
 prepTime: 15
 cookTime: 45
 difficulty: easy
@@ -77,6 +78,19 @@ steps:
     text: "Optional: 100% Kakaopulver über den ausgekühlten Kuchen streuen und einwirlen für einen Marmorkuchen-Effekt."
     title: "Topping auftragen"
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

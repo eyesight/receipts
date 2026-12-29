@@ -12,6 +12,7 @@ tags:
   - "Einfach"
   - "Indisch"
   - "Gemüse"
+servings: 4
 prepTime: 15
 cookTime: 40
 difficulty: easy
@@ -66,6 +67,21 @@ steps:
     text: "Schmecke das Curry nochmals mit Salz und Pfeffer ab und verfeinere es nach Belieben mit Limettensaft."
     title: "Abschmecken"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gemüse-Kokos-Curry ohne Reis vorgaren und einfrieren, Reis am Esstag frisch kochen; zusammen gegarter Reis wird aufgetaut matschig."
+  kidFriendly: "adaptable"
+  kidNote: "Mildes Currypulver nehmen und nur 1 EL verwenden."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

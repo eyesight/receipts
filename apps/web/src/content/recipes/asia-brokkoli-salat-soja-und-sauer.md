@@ -59,6 +59,18 @@ steps:
   - order: 5
     text: "Auf einem kleinen Teller den Boden mit den marinierten Strünken bedecken und darauf die Röschen platzieren. Mit ein wenig der Sojasauce beträufeln und zum servieren mit Sesamsamen bestreuen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "no"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

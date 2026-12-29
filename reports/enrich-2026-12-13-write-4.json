@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-13",
+  "model": "claude-opus-5-5",
+  "write": true,
+  "results": [
+    {
+      "slug": "naehrstoffreiches-twix-eis",
+      "confidence": "low",
+      "uncertainFields": [
+        "servings",
+        "protein",
+        "kidFriendly",
+        "method"
+      ],
+      "missingInfo": "Fast alle Zutaten und sämtliche Mengen fehlen (Boden- und Karamellzutaten nur als «je nach Rezeptvorgabe»), daher sind Portionen, Proteinquelle und Kindertauglichkeit nicht sicher bestimmbar.",
+      "reasoning": "Als Eisriegel aus der Form ist das Dessert von Natur aus gefroren und gut auf Vorrat herstellbar, aber wegen der fehlenden Zutaten und Mengen bleiben Portionen, Protein und versteckte Zutaten unklar."
+    }
+  ]
+}

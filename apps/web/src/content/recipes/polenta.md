@@ -42,6 +42,18 @@ steps:
   - order: 1
     text: "Wasser aufkochen, Salz auflösen. Polenta beigeben und ca. 10 Minuten einkochen lassen auf niedriger bis mittlerer Stufe. Immer wieder kräftig umrühren. Nach 10 Minuten Herdplatte abstellen. Pfanne auf der Platte lassen und immer noch ab und zu umrühren. So ca. 15 bis 20 Minuten weiterziehen lassen. Zum Schluss etwas Olivenöl und ein Stück Butter unterheben."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

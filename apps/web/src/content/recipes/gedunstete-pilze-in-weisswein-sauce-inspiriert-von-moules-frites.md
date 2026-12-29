@@ -105,6 +105,19 @@ steps:
   - order: 1
     text: "Alle Kräuter und Karotten in Bratbutter andünsten. Mit Weisswein ablöschen, Pilze dazu geben. Etwas salzen und pfeffern. Mit Deckel drauf für 10 bis 15 Minuten ziehen lassen. Rahm aufgiessen, Petersilienblätter untermischen. Noch mal kurz erhitzen. Abschmecken. Servieren."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Weisswein ganz oder teilweise durch Gemüsebouillon ersetzen oder ohne Deckel länger einkochen; Lorbeer und Kräuterzweige vor dem Servieren entfernen."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

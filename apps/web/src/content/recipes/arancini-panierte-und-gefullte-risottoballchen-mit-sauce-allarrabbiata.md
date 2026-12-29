@@ -127,6 +127,20 @@ steps:
   - order: 6
     text: "Pilze bei mittlerer Temperatur anbraten, mit ein wenig Olivenöl. Wenn das Wasser der Pilze verdunstet ist, etwas Bratbutter untermischen und weiter braten bis die Pilze goldbraun sind. Danach Zwiebeln beigeben und mitdünsten bis diese schön transparent sind. Knoblauch untermischen, kurz mitdünsten. Tomatenmark mit etwas Wasser untermischen und einige Minuten köcheln lassen. Zur Seite stellen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Arrabbiata-Sauce und Pilzfüllung einfrieren; die Arancini frisch formen, panieren und frittieren."
+  kidFriendly: "adaptable"
+  kidNote: "Arancini ohne Arrabbiata geben oder für das Kind eine Tomatensauce ohne Chili kochen."
+  method:
+    - "topf"
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

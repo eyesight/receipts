@@ -82,6 +82,20 @@ steps:
   - order: 3
     text: "Brokkoli in Öl, Salz und Pfeffer wenden. Danach bei 240 Grad Umluft für ca. 8 Minuten rösten."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chiliflocken und Erdnüsse weglassen oder nur auf den Erwachsenenportionen verteilen."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -133,6 +133,23 @@ steps:
   - order: 3
     text: "In Öl frittieren bis der Knoblauch ein dunkles Braun angenommen hat (aber nicht verbrannt ist). Durch ein Sieb abgiessen und das Öl auffangen. Zur Seite stellen."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Brühe (Dashi-Gemüsebrühe) und Tare einfrieren; Nudeln, Ei, Tofu, angebratenes Gemüse, Knoblauchöl und Kresse frisch dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Szechuan- und schwarzen Pfeffer weglassen, Tofu und Gemüse klein schneiden."
+  protein:
+    - "tofu"
+    - "ei"
+  method:
+    - "topf"
+    - "herd"
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

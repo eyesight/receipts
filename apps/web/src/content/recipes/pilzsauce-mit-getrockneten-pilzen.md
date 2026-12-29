@@ -65,6 +65,18 @@ steps:
   - order: 1
     text: "Zwiebeln, Knoblauch, Petersilie und eingeweichte Pilze im Bratbutter andünsten. Nach ca. 5 Minuten mit Weisswein ablöschen, kurz einkochen und mit Pilzwasser aufgiessen. Ca. um die Hälfte einkochen lassen bei mittelhoher Stufe. Senf untermischen und mit Rahm aufgiessen und ein paar Minuten einkochen lassen. Kurz vor dem servieren etwas Butter untermischen. Servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

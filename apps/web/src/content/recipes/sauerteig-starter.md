@@ -106,6 +106,18 @@ steps:
   - order: 1
     text: "Für 1 Mal backen in der Woche: Eine Starter-Menge im Kühlschrank aufbewahren. Vor dem nächsten Backen 1 bis 2 Fütterungszyklen durchspielen. Davon 25 g für den benötigen Starter für das Brot abzwicken und den Rest in den Kühlschrank aufbewahren. 1x Pro Woche füttern."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "no"
+  protein:
+    - "keins"
+  method:
+    - "ohne-kochen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

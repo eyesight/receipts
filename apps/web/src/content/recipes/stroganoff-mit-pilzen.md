@@ -68,6 +68,19 @@ steps:
   - order: 3
     text: "Mit Vodka ablöschen und einkochen lassen. Zum Schluss Creme Fraiche und etwas Wasser unterheben, um eine schöne Sauce zu erhalten. Mit Salz und Pfeffer abschmecken. Mit frisch gehackten Petersilienblättern bestreuen und servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Vodka durch Brühe oder Wasser ersetzen, da der Alkohol beim kurzen Einkochen nicht vollständig verdampft."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

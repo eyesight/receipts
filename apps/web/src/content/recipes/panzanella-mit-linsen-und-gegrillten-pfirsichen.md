@@ -68,6 +68,21 @@ steps:
   - order: 4
     text: "Pfirsiche in Bratpanne mit ein wenig Öl scharf anbraten."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Rohe Zwiebel weglassen, Brotwürfel nur kurz rösten oder weich lassen, Tomaten klein schneiden."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+    - "ofen"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

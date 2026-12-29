@@ -104,6 +104,20 @@ steps:
     title: "Wraps füllen und genießen"
     duration: 5
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Gebackenes Tofu-Hack einfrieren und im Ofen wieder aufknuspern; Guacamole, Salsa und Wraps frisch zubereiten."
+  kidFriendly: "adaptable"
+  kidNote: "Salsa mit roher Zwiebel weglassen oder nur Tomatenwürfel geben; Wrap mit Guacamole und Tofu-Hack ist mild."
+  protein:
+    - "tofu"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

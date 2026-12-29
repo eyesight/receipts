@@ -158,6 +158,7 @@ export const PROTEINS = [
   "fleisch",
   "fisch",
   "planted",
+  "fleischersatz", // übriger Fleischersatz: veganes Hack, Soja-Gyros, Vegi-Aufschnitt …
   "keins",
 ] as const;
 export type RecipeProtein = (typeof PROTEINS)[number];

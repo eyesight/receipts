@@ -70,6 +70,18 @@ steps:
   - order: 7
     text: "Ofen auf 240 Grad einheizen mit Pfanne (ca. 30 Minuten). Ein Backpapier relativ klein zuschneide, den Teig darauf stürzen und ins den heissen Topf heben. Mit etwas Wasser bespritzen. Mit dem Messer einschneiden und noch mal mit Wasser bespritzen. Deckel drauf und ab in den Ofen für 15 Minuten. Danach ca. 10 Minuten noch mal mit Deckel, aber bei 230 Grad und ohne Backpapier. Bei ca. 210 Grad ohne Deckel fertig backen bis dunkelbraun. Mindestens 2 Stunden auskühlen lassen auf luftdurchlässigen Unterlage, eher länger."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

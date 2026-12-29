@@ -12,6 +12,7 @@ tags:
   - "Italienisch"
   - "Schnell"
   - "Familienküche"
+servings: 4
 prepTime: 15
 cookTime: 30
 difficulty: easy
@@ -82,6 +83,22 @@ steps:
     text: "Zum Schluss ordentlich Parmesan darübergeben und die cremige Ofengemüse-Würstchen-Pasta servieren."
     title: "Servieren"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Pürierte Ofengemüse-Rahmsauce mit den gebratenen Würstchen einfrieren; Nudeln frisch kochen und Parmesan frisch darüber."
+  kidFriendly: "yes"
+  protein:
+    - "fleisch"
+  method:
+    - "ofen"
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-10-16
 updatedAt: 2026-10-16
 ---

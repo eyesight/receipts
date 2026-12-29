@@ -13,6 +13,7 @@ tags:
   - "Vollkorn"
   - "Glutenfrei möglich"
   - "Einfrierbar"
+servings: 4
 prepTime: 10
 cookTime: 25
 difficulty: easy
@@ -67,6 +68,20 @@ steps:
     title: "Anrichten"
     tip: "Die Sauce reicht locker für eine ganze 500-g-Packung Nudeln."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Rotkohl-Sauce einfrieren, Vollkornnudeln frisch kochen."
+  kidFriendly: "yes"
+  protein:
+    - "tofu"
+  method:
+    - "topf"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-10-16
 updatedAt: 2026-10-16
 ---

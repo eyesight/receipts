@@ -139,6 +139,20 @@ steps:
     title: "Sahne und Käse hinzufügen"
     duration: 8
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Soja-Hack-Tomatensauce einfrieren; nach dem Auftauen Lasagneplatten frisch darin garen und Sahne und Käse frisch dazugeben."
+  kidFriendly: "adaptable"
+  kidNote: "Rosenscharfen Paprika durch edelsüssen ersetzen."
+  protein:
+    - "fleischersatz"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

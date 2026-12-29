@@ -48,6 +48,18 @@ steps:
   - order: 2
     text: "Basilikum in Foodprozessor Stufenweise klein \"hacken\". Immer wieder durchmischen. Danach die zerschnittenen Basilikumblätter schrittweise in den Mörser geben und zerstossen und \"mörsern\", damit die ätherischen Öle austreten. Die ganze Masse stossen und \"massieren\". Die ganze Masse nochmal im Foodprozessesor geben. Jetzt das Olivenöl beigeben und nochmals kurz bis zur gewünschten Konsistenz pürieren. Zum Schluss Käse unterheben. Ggf. nochmal kurz etwas pulsieren/mixen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "ohne-kochen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

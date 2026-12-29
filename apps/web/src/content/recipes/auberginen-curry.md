@@ -98,6 +98,20 @@ steps:
   - order: 4
     text: "Senfsamen im Kokosöl rösten bis diese „tönen“. Auf mittlere Hitze reduzieren, Zimt, Kardamom, Curryblätter, dazugeben, 30 Sekunden mitdünsten. Basismix beigeben und ca. 5 bis 10 Minuten mitdünsten. Tomaten untermischen und diese ein paar Minuten einkochen, danach die ganzen Gewürze und das Tamarind beigeben. Mit 250 ml Wasser oder Gemüsebrühe aufgiessen und einkochen. Abschmecken mit Salz, Tamarind, Zucker, Essig und schliesslich die Schalotten und Auberginen untermischen und alles zusammen erhitzen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chili de Arbol weglassen und Kashmiri-Chili reduzieren, da die Schärfe in der Basispaste steckt und sich keine Portion vorher abnehmen lässt; ganze Gewürze und Curryblätter gut mörsern."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -46,6 +46,19 @@ steps:
   - order: 3
     text: "Teig durch Sieb streichen. Die oben schwimmenden Spätzli abschöpfen und beiseite stellen. Spätzli in Butter Goldbraun anbraten."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -12,6 +12,7 @@ tags:
   - "Backen"
   - "Kastenform"
   - "Deutsch"
+servings: 12
 prepTime: 20
 cookTime: 60
 difficulty: medium
@@ -112,6 +113,21 @@ steps:
     text: "Verrühre anschließend die Frosting-Zutaten, am besten mit einem Handrührgerät, und streiche das Frosting über den Guss auf den Kuchen."
     title: "Frosting zubereiten und auftragen"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Den gebackenen Kuchen ohne Belag einfrieren; Zitronenglasur und Frischkäse-Frosting nach dem Auftauen frisch auftragen."
+  kidFriendly: "adaptable"
+  kidNote: "Den Rum weglassen; sonst mild und weich."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

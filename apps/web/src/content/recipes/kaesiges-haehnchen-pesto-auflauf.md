@@ -80,6 +80,19 @@ steps:
     text: "In 4 Portionen aufteilen und genießen."
     title: "Servieren"
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Getrocknete Tomaten fein hacken, Hähnchen und Gnocchi für das Kind klein schneiden."
+  protein:
+    - "haehnchen"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-10-16
 updatedAt: 2026-10-16
 ---

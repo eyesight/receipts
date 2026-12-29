@@ -54,6 +54,20 @@ steps:
   - order: 1
     text: "Pasta normal Kochen. Olivenöl erhitzen und ein paar Minuten bevor Pasta fertig ist, die halbierten Cherrytomaten zusammen mit fein gehackten Zwiebeln und Chili in die Pfanne geben. Ein paar zerzupfte Blätter Basilikum beigeben. Evtl. mit ein wenig Knoblauch ergänzen. Mit Salz und Pfeffer würzen und anschliessend die Pasta dazu kippen. Umrühren, nachwürzen und vor dem Servieren noch ein mal ein Paar zerzupfte Blätter Basilikum."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chili weglassen oder eine Kinderportion vor der Chili-Zugabe abnehmen."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

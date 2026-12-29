@@ -30,6 +30,19 @@ steps:
   - order: 1
     text: "Unterste Schicht Bechamel. Teigplatten drauf, mit Bechamel und dann Bolognese bestreichen. Oberste Schicht Pasta mit Bechamel und Parmesan. Ca. 25 Minuten mit Alufolie zugedeckt bei 180 Grad bei Umluft. Danach 10 bis 15 Minuten ohne Folie. Letzte 5 Minuten mit Grill angeschaltet."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+    - "fleischersatz"
+  method:
+    - "ofen"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

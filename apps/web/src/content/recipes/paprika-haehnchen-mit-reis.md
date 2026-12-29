@@ -102,6 +102,20 @@ steps:
     text: "Reis auf einem Teller anrichten, Hähnchen mit der cremigen Soße darüber geben und genießen."
     title: "Servieren"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Hähnchen-Paprika-Rahmsauce einfrieren, Reis frisch kochen."
+  kidFriendly: "yes"
+  protein:
+    - "haehnchen"
+  method:
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

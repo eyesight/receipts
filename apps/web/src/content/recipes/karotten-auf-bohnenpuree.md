@@ -85,6 +85,20 @@ steps:
   - order: 5
     text: "Püree auf Teller verteilen und die Karotten darauf platzieren. Mit den gerösteten Mandeln servieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Chili-Mandel-Topping weglassen, Karotten klein schneiden."
+  protein:
+    - "huelsenfruechte"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

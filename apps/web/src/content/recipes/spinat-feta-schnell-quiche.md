@@ -65,6 +65,19 @@ steps:
     tip: "Schmeckt sowohl warm als auch kalt. Dazu passt ein frischer Beilagensalat."
     duration: 20
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "ei"
+    - "milchprodukte"
+  method:
+    - "ofen"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

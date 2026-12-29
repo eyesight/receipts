@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-13",
+  "model": "claude-opus-5-5",
+  "write": false,
+  "results": [
+    {
+      "slug": "albondigas",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein",
+        "batchFriendly"
+      ],
+      "missingInfo": "Die vegetarische Hackbällchen-Masse steht nur als Verweis auf ein separates Rezept, deshalb ist die Proteinquelle (protein) unklar.",
+      "reasoning": "Bällchen in Tomatensauce lassen sich gut einfrieren, unklar sind aber die Proteinquelle der separat verwiesenen Masse und ob das Formen und Anbraten in mehreren Chargen eine Verdoppelung noch praktikabel macht."
+    },
+    {
+      "slug": "arancini-panierte-und-gefullte-risottoballchen-mit-sauce-allarrabbiata",
+      "confidence": "low",
+      "uncertainFields": [
+        "freezable",
+        "protein"
+      ],
+      "missingInfo": "Die Füllung «Bolognese» ist nur ein Verweis ohne eigenes Rezept, deshalb ist offen, ob Fleisch als Protein dazukommt (protein); die Zubereitung des Risottos fehlt in den Schritten.",
+      "reasoning": "Die frittierten, Stück für Stück panierten Arancini verlieren eingefroren ihre Knusprigkeit und eignen sich nicht für grosse Mengen; die Sauce lässt sich dagegen gut einfrieren, offen bleibt, ob die Bolognese-Füllung Fleisch enthält."
+    },
+    {
+      "slug": "auberginen-cordon-bleu",
+      "confidence": "low",
+      "uncertainFields": [
+        "protein"
+      ],
+      "missingInfo": "Bei den Füllungen fehlen Mengen und eine Produktangabe zum Vegi-Aufschnitt; offen bleibt, ob neben dem Käse noch ein Ersatzprodukt (Tofu/Seitan) nennenswert Protein liefert (protein).",
+      "reasoning": "Die panierten und frittierten Auberginen werden Stück für Stück gefüllt und ausgebacken und verlieren beim Einfrieren ihre Knusprigkeit; unklar ist nur, wie viel Protein der Vegi-Aufschnitt neben dem Käse liefert."
+    },
+    {
+      "slug": "5-minuten-scharfer-sesam-tofu",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Roher Seidentofu mit frisch angemachter Chiliöl-Sauce ist ein 5-Minuten-Gericht, das man frisch zubereitet und das sich nicht zum Einfrieren eignet; offen ist, ob die Schärfe den Kern des Gerichts ausmacht oder sich für eine milde Kinderportion einfach weglassen lässt."
+    },
+    {
+      "slug": "allarrabbiata",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die reine Tomatensauce lässt sich gut einfrieren und in grossen Mengen kochen, aber die Chilis werden von Anfang an mitgekocht und machen die Schärfe zum Kern des Gerichts, sodass man keine milde Kinderportion abnehmen kann (Grenzfall, da man die Chilis auch reduzieren könnte)."
+    },
+    {
+      "slug": "aelplermagronen",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Weil Pasta und Kartoffeln zusammen im Auflauf stecken und beim Einfrieren weicher werden, ist der Gratin nur bedingt einfrierbar, und man könnte auch «no» vertreten."
+    },
+    {
+      "slug": "anglesey-eggs",
+      "confidence": "medium",
+      "uncertainFields": [
+        "freezable"
+      ],
+      "missingInfo": null,
+      "reasoning": "Püree und Béchamel lassen sich einfrieren, die hartgekochten Eier werden dabei aber gummig und müssen frisch dazukommen; ob das Kartoffelpüree nach dem Auftauen noch gut genug ist, bleibt ein Grenzfall."
+    },
+    {
+      "slug": "asia-brokkoli-salat-soja-und-sauer",
+      "confidence": "medium",
+      "uncertainFields": [
+        "kidFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Der Beilagensalat mit frisch frittierten Röschen und rohen marinierten Strünken lässt sich nicht vorkochen; offen ist nur, ob die rohen Strunkstreifen für ein Dreijähriges zu hart sind oder ob Weglassen genügt."
+    },
+    {
+      "slug": "11-pflanzen-orzo",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die Eintopfbasis mit Bohnen lässt sich gut im Topf vervielfachen und einfrieren, der mitgekochte Orzo würde aber matschig und sollte deshalb frisch dazukommen."
+    },
+    {
+      "slug": "15-minuten-reisnudeln-stroganoff-style",
+      "confidence": "high",
+      "uncertainFields": [],
+      "missingInfo": null,
+      "reasoning": "Die Orzo garen direkt in der Sauce und würden beim Einfrieren matschig, deshalb friert man nur die Hack-Pilz-Rahmsauce ein und gart die Pasta frisch dazu."
+    }
+  ]
+}

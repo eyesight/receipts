@@ -46,6 +46,19 @@ steps:
   - order: 1
     text: "Zuerst das Brot in etwas Olivenöl rösten. Im selben Öl die Spargeln anbraten und Salzen und auch die Birnenschnitze kurz anrösten. Brot mit etwas Creme Fraiche oder Sauerrahm bestreichen. Mit Spargeln und Birnen belegen. Mit Radischenscheiben garnieren."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Radieschen weglassen, Spargeln weich braten und klein schneiden, Brot in Stücke schneiden."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

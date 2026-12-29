@@ -57,6 +57,21 @@ steps:
     text: Währenddessen Butter in einer Pfanne bei mittlerer Hitze schmelzen. Zwiebelringe dazugeben und unter gelegentlichem Rühren 15 Minuten goldbraun und knusprig rösten. Mit etwas Salz würzen.
   - order: 7
     text: Älplermagronen direkt aus der Form servieren, mit den Röstzwiebeln darüber und dem Apfelmus separat dazu. Wer mag, gibt noch etwas frischen Rahm dazu.
+planning:
+  freezable: "partial"
+  freezeNote: "Gratin aus Macaroni, Kartoffeln, Rahm und Käse ungebacken einfrieren und frisch überbacken (Pasta und Kartoffeln werden etwas weicher); Röstzwiebeln und Apfelmus frisch dazu."
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "ofen"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2024-03-12
 updatedAt: 2024-03-12
 ---

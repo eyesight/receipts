@@ -98,6 +98,19 @@ steps:
   - order: 4
     text: "Zum Schluss in Grosser Pfanne Pasta mit Sauce und etwas Pastawasser vermischen und Servieren."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chiliflocken weglassen oder erst nach dem Abnehmen einer Kinderportion dazugeben."
+  protein:
+    - "fleischersatz"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

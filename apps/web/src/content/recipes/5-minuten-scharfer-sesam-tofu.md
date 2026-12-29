@@ -109,6 +109,19 @@ steps:
     tip: "Am besten mit heißem Reis servieren."
     duration: 1
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Kinderportion der Sauce ohne Gochugaru und ohne Chili-Crisp anrühren, wenig roher Knoblauch."
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

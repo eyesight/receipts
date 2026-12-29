@@ -12,6 +12,7 @@ tags:
   - "Kinderfreundlich"
   - "Hefefrei"
   - "Italienisch"
+servings: 2
 prepTime: 15
 cookTime: 25
 difficulty: easy
@@ -64,6 +65,20 @@ steps:
     text: "Die Pizza kurz abkühlen lassen und dann servieren. Guten Appetit!"
     title: "Abkühlen und servieren"
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "yes"
+  protein:
+    - "milchprodukte"
+  method:
+    - "topf"
+    - "ofen"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

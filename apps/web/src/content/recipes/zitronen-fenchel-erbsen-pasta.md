@@ -50,6 +50,21 @@ steps:
   - order: 3
     text: "In grosser Pfanne ein wenig Olivenöl erhitzen und mit etwas Pastawasser ablöschen. Etwas Parmesan und oder Pecorino mit ein wenig heissem Pastawasser mixen. Die fertig gekochte Pasta und das Gemüse die letzte Minute in grosser Pfanne zusammen koche bis die Pasta al dente ist, immer wieder durchmischen. Pfanne vom Herd nehmen und die Käsemischung untermischen. Wenn nötig mit etwas Pastawasser verdünnen."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Geröstete Zitronenscheiben mit Schale für das Kind entfernen, Fenchel klein schneiden."
+  protein:
+    - "keins"
+  method:
+    - "ofen"
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

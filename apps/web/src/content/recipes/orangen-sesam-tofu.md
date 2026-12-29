@@ -11,6 +11,7 @@ tags:
   - "Tofu"
   - "Glutenfrei möglich"
   - "Süß-sauer"
+servings: 2
 prepTime: 35
 cookTime: 20
 difficulty: medium
@@ -124,6 +125,21 @@ steps:
     text: "Den Orangen-Sesam-Tofu über Reis servieren oder mit geröstetem/gedämpftem Brokkoli anrichten. Mit Sesamsamen, gehackten Chilischoten und Frühlingszwiebeln garnieren."
     title: "Anrichten"
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Orangensauce einfrieren; Tofu frisch braten und erst beim Aufwärmen dazugeben (gebratener Seidentofu wird nach dem Auftauen schwammig und verliert die Kruste)."
+  kidFriendly: "adaptable"
+  kidNote: "Chiliflocken in der Sauce weglassen oder stark reduzieren (sonst für alle scharf) und keine gehackten Chilischoten als Garnitur fürs Kind."
+  protein:
+    - "tofu"
+  method:
+    - "herd"
+  batchFriendly: true
+  servingsEstimated: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-11-08
 updatedAt: 2026-11-08
 ---

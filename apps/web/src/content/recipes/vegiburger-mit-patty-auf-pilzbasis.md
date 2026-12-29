@@ -172,6 +172,23 @@ steps:
   - order: 8
     text: "Grosse Kugeln formen und diese in sehr heisse Bratpfanne geben und zu einem Burger pressen. Bei Stufe 5/6 für ca. 5 Minuten pro Seite braten."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Patties (roh geformt oder gebraten) einfrieren; Buns, Salat, Tomaten, Zwiebeln, Käse und Burgersauce frisch dazu."
+  kidFriendly: "adaptable"
+  kidNote: "Burgersauce ohne Tabasco anrühren, Walnüsse nur gemahlen oder weglassen, Burger in kleine Stücke schneiden."
+  protein:
+    - "huelsenfruechte"
+    - "fleischersatz"
+  method:
+    - "ofen"
+    - "herd"
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

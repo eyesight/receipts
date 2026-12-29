@@ -102,6 +102,20 @@ steps:
   - order: 3
     text: "Würste in Mitte aufschneiden und auf flacher Seite anbraten. Danach auf geröstetem Baguette und etwas Chimichurri geniessen."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Chiliflocken weglassen oder stark reduzieren (geht nur für die ganze Teigmenge) und die zähe Wurst für das Kind klein schneiden."
+  protein:
+    - "seitan"
+  method:
+    - "topf"
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

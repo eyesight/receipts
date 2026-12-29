@@ -71,6 +71,20 @@ steps:
   - order: 2
     text: "Bratpfanne erhitzen und die Spätzli in der Bratbutter goldbraun anbraten. Sauce probieren und gegebenenfalls nochmal mit Salz und Pfeffer nachwürzen. Vor dem Servieren eine Prise der italienischen Kräuter über Spätzli und Tomaten."
 images: []
+planning:
+  freezable: "partial"
+  freezeNote: "Tomatensauce einfrieren, Spätzli frisch in Butter anbraten."
+  kidFriendly: "adaptable"
+  kidNote: "Getrocknete Chili weglassen oder nur kurz mitkochen und vor dem Einkochen entfernen."
+  protein:
+    - "keins"
+  method:
+    - "herd"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

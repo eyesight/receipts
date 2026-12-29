@@ -128,6 +128,21 @@ steps:
   - order: 2
     text: "Auf eine Hälfte der flachen Schnitzel die Füllung legen. Danach zuklappen. In Ei, Mehl und Paniermehl wenden. In Frittiöl bzw. Bratbutter frittieren/braten, dabei immer etwas schwenken."
 images: []
+planning:
+  freezable: "no"
+  kidFriendly: "adaptable"
+  kidNote: "Für das Kind eine milde Füllung wählen (z. B. Vegi Schinken mit Käse), ohne Chili und Sambal Oelek."
+  protein:
+    - "fleischersatz"
+    - "milchprodukte"
+  method:
+    - "ofen"
+    - "herd"
+  batchFriendly: false
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

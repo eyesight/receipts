@@ -50,6 +50,19 @@ steps:
   - order: 1
     text: "Zwiebeln in Bratbutter andünsten bis goldbraun. Salzen, pfeffern. 1 Esslöffel Tomatenmark untermischen. Mit einem Esslöffel Mehl bestäuben. Mit Portwein ablöschen. Gemüsebrühe untermischen und einkochen lassen. Mit Salz und Pfeffer abschmecken."
 images: []
+planning:
+  freezable: "yes"
+  kidFriendly: "adaptable"
+  kidNote: "Portwein weglassen und stattdessen eine Prise Zucker verwenden."
+  protein:
+    - "keins"
+  method:
+    - "topf"
+  batchFriendly: true
+  aiTagged:
+    model: "claude-opus-5-5"
+    date: "2026-12-13"
+    reviewed: true
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---
