@@ -1,0 +1,86 @@
+---
+/**
+ * Review der KI-Planungs-Tags. Nur im Dev-Server erreichbar:
+ * liegt bewusst ausserhalb von src/pages und wird in astro.config.ts nur bei
+ * `astro dev` per injectRoute eingehängt – im statischen Build existiert sie nicht.
+ */
+import { existsSync, readdirSync, readFileSync, statSync } from "fs";
+import { join, resolve } from "path";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PlanningReview, { type ReviewItem } from "@/components/react/PlanningReview";
+import { deriveConfidence, readRecipe } from "@/lib/content/planning-frontmatter";
+
+if (!import.meta.env.DEV) return Astro.redirect("/");
+
+const contentDir = join(process.cwd(), "src", "content", "recipes");
+const reportDir = resolve(process.cwd(), "..", "..", "reports");
+
+// Unsicherheit/reasoning aus den Write-Reports – nur die haben das Frontmatter
+// erzeugt (Dry-Runs nicht). Neuester Report gewinnt. confidence wird mit der
+// aktuellen Regel neu berechnet, damit ältere Läufe gleich sortiert werden.
+const meta = new Map<
+  string,
+  { confidence: string; reasoning: string; uncertainFields: string[]; missingInfo: string | null }
+>();
+if (existsSync(reportDir)) {
+  const jsons = readdirSync(reportDir)
+    .filter((f) => /^enrich-\d{4}-\d{2}-\d{2}-write(-\d+)?\.json$/.test(f))
+    .map((f) => ({ f, t: statSync(join(reportDir, f)).mtimeMs }))
+    .sort((a, b) => a.t - b.t)
+    .map((x) => x.f);
+  for (const f of jsons) {
+    try {
+      const j = JSON.parse(readFileSync(join(reportDir, f), "utf-8"));
+      for (const r of j.results ?? []) {
+        const uncertainFields: string[] = r.uncertainFields ?? [];
+        const missingInfo: string | null = r.missingInfo ?? null;
+        meta.set(r.slug, {
+          confidence: r.uncertainFields ? deriveConfidence({ uncertainFields, missingInfo }) : r.confidence,
+          reasoning: r.reasoning,
+          uncertainFields,
+          missingInfo,
+        });
+      }
+    } catch {
+      /* kaputter Report: ignorieren */
+    }
+  }
+}
+
+const RANK: Record<string, number> = { low: 0, medium: 2, high: 3 };
+const items: ReviewItem[] = readdirSync(contentDir)
+  .filter((f) => f.endsWith(".md"))
+  .map((f) => {
+    const slug = f.replace(/\.md$/, "");
+    const { data } = readRecipe(join(contentDir, f));
+    return { slug, data };
+  })
+  .filter(({ data }) => data.planning?.aiTagged && data.planning.aiTagged.reviewed === false)
+  .map(({ slug, data }) => ({
+    slug,
+    title: data.title,
+    category: data.category ?? "",
+    servings: data.servings ?? null,
+    planning: data.planning,
+    confidence: meta.get(slug)?.confidence ?? null,
+    reasoning: meta.get(slug)?.reasoning ?? null,
+    uncertainFields: meta.get(slug)?.uncertainFields ?? [],
+    missingInfo: meta.get(slug)?.missingInfo ?? null,
+  }))
+  .sort(
+    (a, b) =>
+      (RANK[a.confidence ?? ""] ?? 1) - (RANK[b.confidence ?? ""] ?? 1) ||
+      b.uncertainFields.length - a.uncertainFields.length ||
+      a.title.localeCompare(b.title, "de"),
+  );
+---
+
+<BaseLayout title="Planung prüfen">
+  <div class="mx-auto max-w-4xl">
+    <h1 class="mb-2 text-2xl font-bold tracking-tight">Planung prüfen</h1>
+    <p class="mb-8 text-sm text-stone-500">
+      {items.length} Rezepte mit KI-Tags, noch nicht geprüft. Unsichere Bewertungen zuerst.
+    </p>
+    <PlanningReview client:load items={items} />
+  </div>
+</BaseLayout>
