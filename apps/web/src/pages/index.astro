@@ -4,8 +4,12 @@ import { getCollection, type CollectionEntry } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import RandomRecipes from "@/components/react/RandomRecipes";
 import { visibleTags } from "@/lib/recipe-taxonomy";
+import { RECIPE_FLAGS, isHidden, ratingBadge, ratingStatus, recipeFlags } from "@/lib/recipe-rating";
 
-const allRecipes = await getCollection("recipes");
+// Rezepte mit Status "never" bleiben im Repo, werden aber nicht gelistet.
+const allRecipes = (await getCollection("recipes")).filter(
+  (r: CollectionEntry<"recipes">) => !isHidden(ratingStatus(r.data.rating)),
+);
 const recipes = allRecipes.sort(
   (a: CollectionEntry<"recipes">, b: CollectionEntry<"recipes">) =>
     b.data.createdAt.getTime() - a.data.createdAt.getTime()
@@ -55,6 +59,16 @@ const recipeProps = recipes.map((r: CollectionEntry<"recipes">) => ({
     </div>
   )}
 
+  <!-- Rating / planning filters -->
+  <div
+    id="flag-filter"
+    style="display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem;margin-top:calc(var(--spacing-l) * -0.5);margin-bottom:var(--spacing-l);"
+  >
+    {Object.entries(RECIPE_FLAGS).map(([key, label]) => (
+      <button data-flag={key} class="tag-link" aria-pressed="false">{label}</button>
+    ))}
+  </div>
+
   <!-- Tiles section header — like glace's TitleH2 in Tile -->
   <h2 id="tiles-title" style="margin-bottom:var(--spacing-s);">
     {recipes.length} Rezepte
@@ -75,6 +89,7 @@ const recipeProps = recipes.map((r: CollectionEntry<"recipes">) => ({
           <li
             class="tile"
             data-category={r.data.category ?? ""}
+            data-flags={recipeFlags(ratingStatus(r.data.rating), r.data.planning).join(" ")}
             data-title={r.data.title.toLowerCase()}
             data-search={[
               r.data.title,
@@ -95,11 +110,18 @@ const recipeProps = recipes.map((r: CollectionEntry<"recipes">) => ({
               )}
               <div style="padding:1rem 0 4rem;">
                 <h3 class="tile-anchor" style="margin-bottom:0;">{r.data.title}</h3>
-                {r.data.category && (
-                  <span class="tag-link" style="font-size:0.875rem;margin-top:0.5rem;display:inline-block;">
-                    {r.data.category}
-                  </span>
-                )}
+                <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-top:0.5rem;">
+                  {ratingBadge(ratingStatus(r.data.rating)) && (
+                    <span class={`rating-badge rating-badge--${ratingStatus(r.data.rating)}`}>
+                      {ratingBadge(ratingStatus(r.data.rating))}
+                    </span>
+                  )}
+                  {r.data.category && (
+                    <span class="tag-link" style="font-size:0.875rem;">
+                      {r.data.category}
+                    </span>
+                  )}
+                </div>
               </div>
             </a>
           </li>
@@ -138,6 +160,7 @@ const recipeProps = recipes.map((r: CollectionEntry<"recipes">) => ({
 
 <script>
   const filter = document.getElementById("category-filter");
+  const flagFilter = document.getElementById("flag-filter");
   const grid = document.getElementById("recipe-grid");
   const tilesTitle = document.getElementById("tiles-title");
   const searchInput = document.getElementById("search-input") as HTMLInputElement | null;
@@ -146,6 +169,7 @@ const recipeProps = recipes.map((r: CollectionEntry<"recipes">) => ({
 
   const PAGE = 9;
   let activeCategory = "all";
+  let activeFlag: string | null = null; // Einzelauswahl; erneuter Klick hebt auf
   let searchQuery = "";
   let loadedCount = PAGE;
 
@@ -154,7 +178,8 @@ const recipeProps = recipes.map((r: CollectionEntry<"recipes">) => ({
     const matching = allItems.filter((li) => {
       const matchesCategory = activeCategory === "all" || li.dataset.category === activeCategory;
       const matchesSearch = li.dataset.search?.includes(searchQuery) ?? true;
-      return matchesCategory && matchesSearch;
+      const matchesFlag = !activeFlag || (li.dataset.flags ?? "").split(" ").includes(activeFlag);
+      return matchesCategory && matchesSearch && matchesFlag;
     });
 
     allItems.forEach((li) => (li.style.display = "none"));
@@ -178,6 +203,19 @@ const recipeProps = recipes.map((r: CollectionEntry<"recipes">) => ({
     activeCategory = btn.dataset.filter ?? "all";
     filter.querySelectorAll<HTMLButtonElement>("[data-filter]").forEach((b) => b.classList.remove("active-tag"));
     btn.classList.add("active-tag");
+    loadedCount = PAGE;
+    applyFilters();
+  });
+
+  flagFilter?.addEventListener("click", (e) => {
+    const btn = (e.target as HTMLElement).closest("[data-flag]") as HTMLButtonElement | null;
+    if (!btn) return;
+    activeFlag = activeFlag === btn.dataset.flag ? null : (btn.dataset.flag ?? null);
+    flagFilter.querySelectorAll<HTMLButtonElement>("[data-flag]").forEach((b) => {
+      const on = b.dataset.flag === activeFlag;
+      b.classList.toggle("active-tag", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
     loadedCount = PAGE;
     applyFilters();
   });

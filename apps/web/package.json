@@ -25,7 +25,9 @@
     "admin:tag-ocr-files": "tsx src/scripts/admin/tag-ocr-files.ts",
     "admin:normalize": "tsx src/scripts/admin/normalize-recipes.ts",
     "admin:normalize-units": "tsx src/scripts/admin/normalize-units.ts",
-    "admin:enrich": "tsx src/scripts/admin/enrich-recipes.ts"
+    "admin:enrich": "tsx src/scripts/admin/enrich-recipes.ts",
+    "admin:rate": "tsx src/scripts/admin/rate.ts",
+    "admin:stats": "tsx src/scripts/admin/stats.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",
