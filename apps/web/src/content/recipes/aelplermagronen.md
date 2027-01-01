@@ -72,6 +72,8 @@ planning:
     model: "claude-opus-5-5"
     date: "2026-12-13"
     reviewed: true
+rating:
+  status: favorite
 createdAt: 2024-03-12
 updatedAt: 2024-03-12
 ---
