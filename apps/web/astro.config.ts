@@ -143,6 +143,26 @@ function devApiPlugin(): Plugin {
           }
         }
 
+        // ── Rating quick pick (POST /api/rating/:slug) ────────────────────────
+        const ratingMatch = req.method === "POST" && req.url?.match(/^\/api\/rating\/([a-z0-9-]+)$/);
+        if (ratingMatch) {
+          const slug = ratingMatch[1];
+          try {
+            const body = JSON.parse((await readBody(req)).toString());
+            const { readRecipe } = await server.ssrLoadModule("/src/lib/content/planning-frontmatter.ts");
+            const { readRating, writeRecipeRating } = await server.ssrLoadModule("/src/lib/content/rating-frontmatter.ts");
+            const path = join(process.cwd(), "src", "content", "recipes", `${slug}.md`);
+            const current = readRating(readRecipe(path).data);
+            // Sammel-Bewertung: Kochdatum unbekannt → lastCooked bleibt, wie es ist.
+            writeRecipeRating(path, { ...current, status: body.status });
+            return send(res, { success: true });
+          } catch (err) {
+            const message = err instanceof Error ? err.message : String(err);
+            console.error("[rating]", err);
+            return send(res, { error: message }, 500);
+          }
+        }
+
         // ── Recipe edit (PATCH /api/recipes/:slug) ────────────────────────────
         const patchMatch = req.method === "PATCH" && req.url?.match(/^\/api\/recipes\/([^/?]+)$/);
         if (patchMatch) {

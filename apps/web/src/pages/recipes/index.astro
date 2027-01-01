@@ -2,8 +2,12 @@
 export const prerender = true;
 import { getCollection, type CollectionEntry } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
+import { isHidden, ratingBadge, ratingStatus } from "@/lib/recipe-rating";
 
-const allRecipes = await getCollection("recipes");
+// Rezepte mit Status "never" bleiben im Repo, werden aber nicht gelistet.
+const allRecipes = (await getCollection("recipes")).filter(
+  (r: CollectionEntry<"recipes">) => !isHidden(ratingStatus(r.data.rating)),
+);
 const recipes = allRecipes
   .sort((a: CollectionEntry<"recipes">, b: CollectionEntry<"recipes">) =>
     b.data.createdAt.getTime() - a.data.createdAt.getTime()
@@ -47,11 +51,18 @@ const recipes = allRecipes
                 )}
                 <div style="padding:1rem 0 4rem;">
                   <h3 class="tile-anchor" style="margin-bottom:0;">{r.data.title}</h3>
-                  {r.data.category && (
-                    <span class="tag-link" style="font-size:0.875rem;margin-top:0.5rem;display:inline-block;">
-                      {r.data.category}
-                    </span>
-                  )}
+                  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;margin-top:0.5rem;">
+                    {ratingBadge(ratingStatus(r.data.rating)) && (
+                      <span class={`rating-badge rating-badge--${ratingStatus(r.data.rating)}`}>
+                        {ratingBadge(ratingStatus(r.data.rating))}
+                      </span>
+                    )}
+                    {r.data.category && (
+                      <span class="tag-link" style="font-size:0.875rem;">
+                        {r.data.category}
+                      </span>
+                    )}
+                  </div>
                 </div>
               </a>
             </li>

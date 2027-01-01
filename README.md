@@ -227,6 +227,8 @@ Build takes ~2 minutes. The workflow builds the Astro app and uploads `apps/web/
 | `pnpm preview` / `make preview` | Preview the built dist/ locally |
 | `pnpm dev` | Local dev server |
 | `pnpm admin:new` | Create new recipe via CLI |
+| `pnpm admin:rate` | Rate recipes planned in the last 21 days (`--search <text>` for anything else) |
+| `pnpm admin:stats` | Counts per rating status, batch pool, unreviewed AI tags |
 | `make db:up` | Start local PostgreSQL (optional, for future use) |
 
 ---

@@ -136,7 +136,7 @@ function topLevelBlocks(fm: string): { key: string; from: number; to: number }[]
   return blocks;
 }
 
-function replaceOrInsert(fm: string, key: string, text: string, insertBefore: string[]): string {
+export function replaceOrInsert(fm: string, key: string, text: string, insertBefore: string[]): string {
   const blocks = topLevelBlocks(fm);
   const existing = blocks.find((b) => b.key === key);
   if (existing) return fm.slice(0, existing.from) + text + fm.slice(existing.to);

@@ -8,7 +8,9 @@ import { existsSync, readdirSync, readFileSync, statSync } from "fs";
 import { join, resolve } from "path";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import PlanningReview, { type ReviewItem } from "@/components/react/PlanningReview";
+import RatingQuickPick, { type RatingItem } from "@/components/react/RatingQuickPick";
 import { deriveConfidence, readRecipe } from "@/lib/content/planning-frontmatter";
+import { loadRecipes } from "@/lib/content/rating-frontmatter";
 
 if (!import.meta.env.DEV) return Astro.redirect("/");
 
@@ -73,14 +75,56 @@ const items: ReviewItem[] = readdirSync(contentDir)
       b.uncertainFields.length - a.uncertainFields.length ||
       a.title.localeCompare(b.title, "de"),
   );
+
+const ratingItems: RatingItem[] = loadRecipes(contentDir)
+  .map((r) => ({
+    slug: r.slug,
+    title: r.title,
+    category: r.data.category ?? "",
+    status: r.rating.status,
+    lastCooked: r.rating.lastCooked ?? null,
+  }))
+  .sort((a, b) => a.title.localeCompare(b.title, "de"));
 ---
 
 <BaseLayout title="Planung prüfen">
   <div class="mx-auto max-w-4xl">
-    <h1 class="mb-2 text-2xl font-bold tracking-tight">Planung prüfen</h1>
-    <p class="mb-8 text-sm text-stone-500">
-      {items.length} Rezepte mit KI-Tags, noch nicht geprüft. Unsichere Bewertungen zuerst.
-    </p>
-    <PlanningReview client:load items={items} />
+    <nav id="review-tabs" class="mb-6 flex gap-2 border-b border-stone-200 text-sm">
+      <a href="#planung" data-tab="planung" class="-mb-px border-b-2 px-3 py-2">Planung prüfen ({items.length})</a>
+      <a href="#bewerten" data-tab="bewerten" class="-mb-px border-b-2 px-3 py-2">Bewerten</a>
+    </nav>
+
+    <section data-panel="planung">
+      <h1 class="mb-2 text-2xl font-bold tracking-tight">Planung prüfen</h1>
+      <p class="mb-8 text-sm text-stone-500">
+        {items.length} Rezepte mit KI-Tags, noch nicht geprüft. Unsichere Bewertungen zuerst.
+      </p>
+      <PlanningReview client:load items={items} />
+    </section>
+
+    <section data-panel="bewerten" hidden>
+      <h1 class="mb-2 text-2xl font-bold tracking-tight">Bewerten</h1>
+      <p class="mb-6 text-sm text-stone-500">
+        Schnellauswahl für Sammel-Bewertungen. Ein Klick speichert sofort; das Kochdatum bleibt
+        unverändert. Nach einem Kochabend lieber <code>pnpm admin:rate</code>.
+      </p>
+      <RatingQuickPick client:load items={ratingItems} />
+    </section>
   </div>
 </BaseLayout>
+
+<script>
+  function show() {
+    const tab = location.hash === "#bewerten" ? "bewerten" : "planung";
+    document.querySelectorAll<HTMLElement>("[data-panel]").forEach((el) => (el.hidden = el.dataset.panel !== tab));
+    document.querySelectorAll<HTMLElement>("#review-tabs [data-tab]").forEach((el) => {
+      const active = el.dataset.tab === tab;
+      el.classList.toggle("border-stone-900", active);
+      el.classList.toggle("font-semibold", active);
+      el.classList.toggle("border-transparent", !active);
+      el.classList.toggle("text-stone-500", !active);
+    });
+  }
+  window.addEventListener("hashchange", show);
+  show();
+</script>

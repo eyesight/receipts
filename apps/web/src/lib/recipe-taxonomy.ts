@@ -168,5 +168,6 @@ export type RecipeMethod = (typeof METHODS)[number];
 
 // ─── Bewertung ────────────────────────────────────────────────────────────────
 
-export const RATING_STATUSES = ["untested", "good", "favorite", "never"] as const;
+// okay = "geht so": sichtbar, aber nicht im Batch-Pool und nur selten vorgeschlagen.
+export const RATING_STATUSES = ["untested", "favorite", "good", "okay", "never"] as const;
 export type RatingStatus = (typeof RATING_STATUSES)[number];

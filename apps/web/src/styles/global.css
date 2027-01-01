@@ -211,6 +211,25 @@
     color: var(--color-turkies);
   }
 
+  /* Bewertungs-Badge (Favorit / Bewährt) */
+  .rating-badge {
+    display: inline-block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.2em 0.7em;
+    border-radius: 999px;
+    border: 2px solid var(--color-turkies);
+    color: var(--color-blacky);
+    background: #fff;
+    white-space: nowrap;
+  }
+  .rating-badge--favorite {
+    background-color: var(--color-turkies);
+  }
+
   /* Primary action button */
   .btn-primary {
     display: inline-block;
