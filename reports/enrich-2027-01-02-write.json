@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-02",
+  "model": "claude-opus-5-5",
+  "write": true,
+  "results": [
+    {
+      "slug": "riz-casimir",
+      "confidence": "medium",
+      "uncertainFields": [
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die milde, fruchtige Rahmsauce mit Poulet lässt sich gut einfrieren, Reis und gebratene Früchte aber nicht; ob sich das Rezept gut verdoppeln lässt, ist offen, weil Poulet und Früchte portionenweise in der Pfanne gebraten werden."
+    }
+  ]
+}
