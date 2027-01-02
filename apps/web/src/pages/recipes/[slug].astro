@@ -27,6 +27,12 @@ const badge = ratingBadge(status);
 
 const totalTime = (recipe.prepTime ?? 0) + (recipe.cookTime ?? 0);
 
+// Web-Importe: Schritte sind urheberrechtlich geschützt → öffentlich nur Link zum
+// Original, im Dev-Server zusätzlich die importierten Schritte.
+const source = recipe.source;
+const sourceName = source?.name ?? (source ? new URL(source.url).hostname.replace(/^www\./, "") : "");
+const showSteps = recipe.steps.length > 0 && (!source || import.meta.env.DEV);
+
 const difficultyLabel: Record<string, string> = {
   easy: "Einfach",
   medium: "Mittel",
@@ -192,8 +198,23 @@ const difficultyLabel: Record<string, string> = {
     </section>
   )}
 
+  <!-- Source link (Web-Import) -->
+  {source && (
+    <section style="margin-bottom:var(--spacing-l);">
+      {!showSteps && <h2 style="margin-bottom:var(--spacing-s);">Zubereitung</h2>}
+      <p style="font-family:'Montserrat',sans-serif;line-height:1.7;color:rgba(40,44,41,0.7);margin-bottom:1rem;">
+        {showSteps
+          ? "Importiert – die Schritte unten sind nur lokal sichtbar, öffentlich steht hier nur der Link."
+          : `Die Zubereitung findest du im Originalrezept auf ${sourceName}.`}
+      </p>
+      <a href={source.url} class="tag-link" target="_blank" rel="noopener noreferrer">
+        Originalrezept auf {sourceName} →
+      </a>
+    </section>
+  )}
+
   <!-- Steps -->
-  {recipe.steps.length > 0 && (
+  {showSteps && (
     <section style="margin-bottom:var(--spacing-l);">
       <h2 style="margin-bottom:var(--spacing-s);">Zubereitung</h2>
       <ol style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:var(--spacing-m);">

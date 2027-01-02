@@ -13,6 +13,8 @@ export interface RecipeFileData {
   cookTime?: number | null;
   difficulty?: 'easy' | 'medium' | 'hard' | null;
   image?: string | null;
+  /** Herkunft bei Web-Importen. Beim Update bleibt eine bestehende Quelle erhalten, wenn leer. */
+  source?: { url: string; name?: string | null } | null;
   ingredients: Array<{
     name: string;
     amount?: string | number | null;
@@ -37,6 +39,15 @@ export interface RecipeFileData {
 function q(value: string | null | undefined): string {
   if (value == null || value === '') return '""';
   return JSON.stringify(value);
+}
+
+function sourceYaml(source: RecipeFileData['source']): string[] {
+  if (!source?.url) return [];
+  return [
+    'source:',
+    `  url: ${q(source.url)}`,
+    ...(source.name ? [`  name: ${q(source.name)}`] : []),
+  ];
 }
 
 export function slugify(text: string): string {
@@ -108,6 +119,7 @@ function managedLines(data: RecipeFileData): { head: string[]; body: string[] } 
       ...(data.cookTime != null ? [`cookTime: ${data.cookTime}`] : []),
       ...(data.difficulty != null ? [`difficulty: ${data.difficulty}`] : []),
       ...(data.image ? [`image: ${q(data.image)}`] : []),
+      ...sourceYaml(data.source),
     ],
     body: [`ingredients:`, ingredientsYaml, `steps:`, stepsYaml],
   };
@@ -154,7 +166,7 @@ export function saveRecipeToFile(data: RecipeFileData): { slug: string; title: s
 
 /**
  * Ersetzt nur die Felder aus `RecipeFileData`. Alles andere – planning, rating,
- * images, unbekannte Schlüssel und der Markdown-Text
+ * images, source (wenn nicht übergeben), unbekannte Schlüssel und der Markdown-Text
  * unter dem Frontmatter – bleibt wortgetreu erhalten. Nach dem Schreiben wird neu
  * geparst und geprüft, dass die erhaltenen Werte unverändert sind.
  */
@@ -176,8 +188,10 @@ export function updateRecipeFile(slug: string, data: RecipeFileData): { slug: st
       const c = m[1].match(/^createdAt:\s*(.+)$/m);
       if (c) createdAt = c[1].trim();
     }
+    const replaced = new Set(MANAGED_KEYS);
+    if (data.source !== undefined) replaced.add('source');
     preserved = splitTopLevel(m[1])
-      .filter(b => b.key === null ? b.text.trim() !== '' : !MANAGED_KEYS.has(b.key))
+      .filter(b => b.key === null ? b.text.trim() !== '' : !replaced.has(b.key))
       .map(b => b.text.replace(/\n+$/, ''));
   }
 
@@ -196,7 +210,7 @@ export function updateRecipeFile(slug: string, data: RecipeFileData): { slug: st
   // Sicherheitsnetz: gültiges YAML, erhaltene Werte identisch.
   const after = (parse(fm) as Record<string, unknown> | null) ?? {};
   for (const key of Object.keys(before)) {
-    if (MANAGED_KEYS.has(key)) continue;
+    if (MANAGED_KEYS.has(key) || (key === 'source' && data.source !== undefined)) continue;
     if (!isDeepStrictEqual(before[key], after[key])) {
       throw new Error(`${slug}.md: Feld "${key}" würde sich ändern – Datei wird nicht überschrieben`);
     }
