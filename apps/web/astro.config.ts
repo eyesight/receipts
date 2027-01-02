@@ -163,6 +163,19 @@ function devApiPlugin(): Plugin {
           }
         }
 
+        // ── Meal planner (POST /api/plan) ─────────────────────────────────────
+        if (req.method === "POST" && req.url === "/api/plan") {
+          try {
+            const body = JSON.parse((await readBody(req)).toString());
+            const { handlePlanRequest } = await server.ssrLoadModule("/src/lib/content/plan-api.ts");
+            return send(res, handlePlanRequest(body, process.cwd()));
+          } catch (err) {
+            const message = err instanceof Error ? err.message : String(err);
+            console.error("[plan]", err);
+            return send(res, { error: message }, 400);
+          }
+        }
+
         // ── Recipe edit (PATCH /api/recipes/:slug) ────────────────────────────
         const patchMatch = req.method === "PATCH" && req.url?.match(/^\/api\/recipes\/([^/?]+)$/);
         if (patchMatch) {
@@ -248,6 +261,7 @@ function devOnlyPages(): AstroIntegration {
       "astro:config:setup": ({ command, injectRoute }) => {
         if (command !== "dev") return;
         injectRoute({ pattern: "/admin/review", entrypoint: "./src/dev-pages/review.astro" });
+        injectRoute({ pattern: "/admin/plan", entrypoint: "./src/dev-pages/plan.astro" });
       },
     },
   };

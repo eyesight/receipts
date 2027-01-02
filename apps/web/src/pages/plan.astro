@@ -1,0 +1,152 @@
+---
+/**
+ * Aktueller Essensplan. Wird beim Build aus plans/*.md (Repo-Wurzel) erzeugt,
+ * die `pnpm admin:plan` schreibt.
+ */
+export const prerender = true;
+import { existsSync } from "fs";
+import { resolve } from "path";
+import { getCollection, type CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { readPlans, SLOT_SECTIONS, type PlanFileSlot } from "@/lib/content/plan-files";
+import { ratingBadge, ratingStatus } from "@/lib/recipe-rating";
+
+// Build läuft in apps/web; zur Sicherheit auch die Repo-Wurzel als cwd zulassen.
+const plansDir =
+  [resolve(process.cwd(), "..", "..", "plans"), resolve(process.cwd(), "plans")].find((d) => existsSync(d)) ?? "";
+const plans = plansDir ? readPlans(plansDir) : [];
+const [current, ...older] = plans;
+
+const recipes = new Map(
+  (await getCollection("recipes")).map((r: CollectionEntry<"recipes">) => [r.slug, r] as const),
+);
+
+const formatDate = (d: string) =>
+  new Date(`${d}T12:00:00`).toLocaleDateString("de-CH", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+
+const sections = current
+  ? SLOT_SECTIONS.map((s) => ({ ...s, slots: current.slots.filter((x) => x.kind === s.kind) })).filter((s) => s.slots.length)
+  : [];
+
+const titleOf = (s: PlanFileSlot) => recipes.get(s.slug)?.data.title ?? s.title;
+---
+
+<BaseLayout title="Plan">
+
+  <h1 style="text-align:center;margin-bottom:1rem;">Plan</h1>
+
+  {import.meta.env.DEV && (
+    <p style="text-align:center;margin-bottom:var(--spacing-m);">
+      <a href="/admin/plan" class="btn-primary">Neuen Plan erstellen</a>
+    </p>
+  )}
+
+  {!current ? (
+    <p style="text-align:center;font-family:'Lora',serif;font-size:var(--font-h3);color:rgba(40,44,41,0.3);">
+      Noch kein Plan.
+    </p>
+  ) : (
+    <>
+      <p style="text-align:center;font-family:'Montserrat',sans-serif;color:rgba(40,44,41,0.5);margin-bottom:var(--spacing-l);">
+        Geplant am {formatDate(current.date)}
+      </p>
+
+      {sections.map((section) => (
+        <section style="margin-bottom:var(--spacing-l);">
+          <h2 style="margin-bottom:var(--spacing-s);">{section.title}</h2>
+          <ul class="tiles-grid" style="list-style:none;padding:0;margin:0;">
+            {section.slots.map((slot) => {
+              const r = recipes.get(slot.slug);
+              const status = r ? ratingStatus(r.data.rating) : "untested";
+              const badge = ratingBadge(status);
+              const inner = (
+                <>
+                  {r?.data.image && (
+                    <div class="tile-image" style="aspect-ratio:16/9;background:#fff;">
+                      <img
+                        src={r.data.image}
+                        alt={r.data.title}
+                        loading="lazy"
+                        style="width:100%;height:100%;object-fit:cover;display:block;"
+                      />
+                    </div>
+                  )}
+                  <div style="padding:1rem 0 0;">
+                    <h3 class="tile-anchor" style="margin-bottom:0;">{titleOf(slot)}</h3>
+                    {badge && (
+                      <span class={`rating-badge rating-badge--${status}`} style="margin-top:0.5rem;">{badge}</span>
+                    )}
+                  </div>
+                </>
+              );
+              return (
+                <li class="tile">
+                  {r ? (
+                    <a href={`/recipes/${slot.slug}`} style="display:block;text-decoration:none;color:inherit;">{inner}</a>
+                  ) : (
+                    inner
+                  )}
+                  {slot.notes.length > 0 && (
+                    <ul class="plan-notes">
+                      {slot.notes.map((n) => <li>{n}</li>)}
+                    </ul>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </>
+  )}
+
+  {older.length > 0 && (
+    <section style="border-top:2px solid var(--color-blacky);padding-top:2rem;">
+      <h2 style="margin-bottom:var(--spacing-s);">Frühere Pläne</h2>
+      <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1.25rem;">
+        {older.slice(0, 12).map((p) => (
+          <li style="font-family:'Montserrat',sans-serif;line-height:1.6;">
+            <strong>{formatDate(p.date)}</strong>
+            <br />
+            {p.slots.map((s, i) => (
+              <>
+                {i > 0 && " · "}
+                {recipes.has(s.slug) ? <a href={`/recipes/${s.slug}`} class="plan-link">{titleOf(s)}</a> : titleOf(s)}
+              </>
+            ))}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+</BaseLayout>
+
+<style>
+  .tile-anchor {
+    transition: color 0.2s ease;
+  }
+  .tile:hover .tile-anchor,
+  .tile:focus-within .tile-anchor {
+    color: var(--color-turkies);
+  }
+  .plan-notes {
+    list-style: none;
+    padding: 0;
+    margin: 0.75rem 0 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: rgba(40, 44, 41, 0.7);
+  }
+  .plan-notes li {
+    border-left: 2px solid var(--color-turkies);
+    padding-left: 0.75rem;
+    margin-bottom: 0.4rem;
+  }
+  .plan-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--color-turkies);
+  }
+</style>

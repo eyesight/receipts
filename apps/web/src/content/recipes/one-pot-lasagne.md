@@ -155,6 +155,7 @@ planning:
     reviewed: true
 rating:
   status: favorite
+  lastPlanned: 2027-01-02
 createdAt: 2026-05-24
 updatedAt: 2026-05-24
 ---

@@ -10,7 +10,11 @@
     "dev": "turbo run dev",
     "lint": "turbo run lint",
     "type-check": "turbo run type-check",
-    "clean": "turbo run clean"
+    "clean": "turbo run clean",
+    "admin:new": "pnpm --filter @recipes/web admin:new",
+    "admin:rate": "pnpm --filter @recipes/web admin:rate",
+    "admin:plan": "pnpm --filter @recipes/web admin:plan",
+    "admin:stats": "pnpm --filter @recipes/web admin:stats"
   },
   "devDependencies": {
     "turbo": "^2.0.0",

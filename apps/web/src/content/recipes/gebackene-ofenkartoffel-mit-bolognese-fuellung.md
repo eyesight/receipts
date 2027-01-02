@@ -102,6 +102,9 @@ planning:
     model: "claude-opus-5-5"
     date: "2026-12-13"
     reviewed: true
+rating:
+  status: untested
+  lastPlanned: 2027-01-02
 createdAt: 2026-06-27
 updatedAt: 2026-06-27
 ---

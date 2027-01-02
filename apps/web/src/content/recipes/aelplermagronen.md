@@ -58,8 +58,7 @@ steps:
   - order: 7
     text: Älplermagronen direkt aus der Form servieren, mit den Röstzwiebeln darüber und dem Apfelmus separat dazu. Wer mag, gibt noch etwas frischen Rahm dazu.
 planning:
-  freezable: "partial"
-  freezeNote: "Gratin aus Macaroni, Kartoffeln, Rahm und Käse ungebacken einfrieren und frisch überbacken (Pasta und Kartoffeln werden etwas weicher); Röstzwiebeln und Apfelmus frisch dazu."
+  freezable: "no"
   kidFriendly: "yes"
   protein:
     - "milchprodukte"
@@ -67,7 +66,7 @@ planning:
     - "topf"
     - "ofen"
     - "herd"
-  batchFriendly: true
+  batchFriendly: false
   aiTagged:
     model: "claude-opus-5-5"
     date: "2026-12-13"

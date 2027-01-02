@@ -87,15 +87,15 @@ const ratingItems: RatingItem[] = loadRecipes(contentDir)
   .sort((a, b) => a.title.localeCompare(b.title, "de"));
 ---
 
-<BaseLayout title="Planung prüfen">
+<BaseLayout title="Rating prüfen">
   <div class="mx-auto max-w-4xl">
     <nav id="review-tabs" class="mb-6 flex gap-2 border-b border-stone-200 text-sm">
-      <a href="#planung" data-tab="planung" class="-mb-px border-b-2 px-3 py-2">Planung prüfen ({items.length})</a>
+      <a href="#planung" data-tab="planung" class="-mb-px border-b-2 px-3 py-2">Rating prüfen ({items.length})</a>
       <a href="#bewerten" data-tab="bewerten" class="-mb-px border-b-2 px-3 py-2">Bewerten</a>
     </nav>
 
     <section data-panel="planung">
-      <h1 class="mb-2 text-2xl font-bold tracking-tight">Planung prüfen</h1>
+      <h1 class="mb-2 text-2xl font-bold tracking-tight">Rating prüfen</h1>
       <p class="mb-8 text-sm text-stone-500">
         {items.length} Rezepte mit KI-Tags, noch nicht geprüft. Unsichere Bewertungen zuerst.
       </p>
