@@ -1,5 +1,7 @@
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'fs';
 import { join } from 'path';
+import { parse } from 'yaml';
+import { isDeepStrictEqual } from 'util';
 
 export interface RecipeFileData {
   title: string;
@@ -28,12 +30,12 @@ export interface RecipeFileData {
   }>;
 }
 
+/**
+ * YAML-Skalar als JSON-String. JSON ist gültiges YAML und codiert Zeilenumbrüche
+ * als \n – ein `|`-Block bräuchte eine von der Verschachtelung abhängige Einrückung.
+ */
 function q(value: string | null | undefined): string {
   if (value == null || value === '') return '""';
-  if (value.includes('\n')) {
-    const indented = value.trimEnd().split('\n').map(l => `  ${l}`).join('\n');
-    return `|\n${indented}`;
-  }
   return JSON.stringify(value);
 }
 
@@ -54,12 +56,11 @@ function uniqueSlug(base: string, contentDir: string): string {
   return slug;
 }
 
-export function saveRecipeToFile(data: RecipeFileData): { slug: string; title: string } {
-  const contentDir = join(process.cwd(), 'src', 'content', 'recipes');
-  mkdirSync(contentDir, { recursive: true });
+const contentDir = () => join(process.cwd(), 'src', 'content', 'recipes');
+const today = () => new Date().toISOString().split('T')[0];
 
-  const slug = uniqueSlug(slugify(data.title), contentDir);
-  const today = new Date().toISOString().split('T')[0];
+/** Frontmatter-Zeilen der Felder, die Formular, OCR und Import verwalten. */
+function managedLines(data: RecipeFileData): { head: string[]; body: string[] } {
   const tags = data.tags ?? [];
 
   const ingredientsYaml = data.ingredients.length
@@ -95,104 +96,112 @@ export function saveRecipeToFile(data: RecipeFileData): { slug: string; title: s
     ? tags.map(t => `  - ${q(t)}`).join('\n')
     : '  []';
 
+  return {
+    head: [
+      `title: ${q(data.title)}`,
+      ...(data.description ? [`description: ${q(data.description)}`] : []),
+      ...(data.category ? [`category: ${q(data.category)}`] : []),
+      `tags:`,
+      tagsYaml,
+      ...(data.servings != null ? [`servings: ${data.servings}`] : []),
+      ...(data.prepTime != null ? [`prepTime: ${data.prepTime}`] : []),
+      ...(data.cookTime != null ? [`cookTime: ${data.cookTime}`] : []),
+      ...(data.difficulty != null ? [`difficulty: ${data.difficulty}`] : []),
+      ...(data.image ? [`image: ${q(data.image)}`] : []),
+    ],
+    body: [`ingredients:`, ingredientsYaml, `steps:`, stepsYaml],
+  };
+}
+
+/** Top-Level-Schlüssel, die `managedLines` komplett neu schreibt (inkl. Datumsfelder). */
+const MANAGED_KEYS = new Set([
+  'title', 'description', 'category', 'tags', 'servings', 'prepTime', 'cookTime',
+  'difficulty', 'image', 'ingredients', 'steps', 'createdAt', 'updatedAt',
+]);
+
+/** Zerlegt Frontmatter-Text in Top-Level-Blöcke (Schlüssel + eingerückte Folgezeilen), wortgetreu. */
+function splitTopLevel(fm: string): Array<{ key: string | null; text: string }> {
+  const blocks: Array<{ key: string | null; text: string }> = [];
+  for (const line of fm.split('\n')) {
+    const m = line.match(/^([A-Za-z_][\w-]*)\s*:/);
+    if (m || blocks.length === 0) blocks.push({ key: m ? m[1] : null, text: line });
+    else blocks[blocks.length - 1].text += `\n${line}`;
+  }
+  return blocks;
+}
+
+export function saveRecipeToFile(data: RecipeFileData): { slug: string; title: string } {
+  const dir = contentDir();
+  mkdirSync(dir, { recursive: true });
+
+  const slug = uniqueSlug(slugify(data.title), dir);
+  const { head, body } = managedLines(data);
+
   const lines = [
     '---',
-    `title: ${q(data.title)}`,
-    ...(data.description ? [`description: ${q(data.description)}`] : []),
-    ...(data.category ? [`category: ${q(data.category)}`] : []),
-    `tags:`,
-    tagsYaml,
-    ...(data.servings != null ? [`servings: ${data.servings}`] : []),
-    ...(data.prepTime != null ? [`prepTime: ${data.prepTime}`] : []),
-    ...(data.cookTime != null ? [`cookTime: ${data.cookTime}`] : []),
-    ...(data.difficulty != null ? [`difficulty: ${data.difficulty}`] : []),
-    ...(data.image ? [`image: ${q(data.image)}`] : []),
-    `ingredients:`,
-    ingredientsYaml,
-    `steps:`,
-    stepsYaml,
+    ...head,
+    ...body,
     `images: []`,
-    `createdAt: ${today}`,
-    `updatedAt: ${today}`,
+    `createdAt: ${today()}`,
+    `updatedAt: ${today()}`,
     '---',
     '',
   ].join('\n');
 
-  writeFileSync(join(contentDir, `${slug}.md`), lines, 'utf-8');
+  writeFileSync(join(dir, `${slug}.md`), lines, 'utf-8');
   return { slug, title: data.title };
 }
 
+/**
+ * Ersetzt nur die Felder aus `RecipeFileData`. Alles andere – planning, rating,
+ * images, unbekannte Schlüssel und der Markdown-Text
+ * unter dem Frontmatter – bleibt wortgetreu erhalten. Nach dem Schreiben wird neu
+ * geparst und geprüft, dass die erhaltenen Werte unverändert sind.
+ */
 export function updateRecipeFile(slug: string, data: RecipeFileData): { slug: string; title: string } {
-  const contentDir = join(process.cwd(), 'src', 'content', 'recipes');
-  const filePath = join(contentDir, `${slug}.md`);
+  const filePath = join(contentDir(), `${slug}.md`);
 
-  // Preserve original createdAt
-  let createdAt = new Date().toISOString().split('T')[0];
+  let createdAt = today();
+  let preserved: string[] = [];
+  let markdownBody = '';
+  let before: Record<string, unknown> = {};
+
   if (existsSync(filePath)) {
     const existing = readFileSync(filePath, 'utf-8');
-    const m = existing.match(/^createdAt:\s*(.+)$/m);
-    if (m) createdAt = m[1].trim();
+    const m = existing.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
+    if (!m) throw new Error(`${slug}.md: Frontmatter nicht lesbar – Datei wird nicht überschrieben`);
+    markdownBody = existing.slice(m[0].length);
+    before = (parse(m[1]) as Record<string, unknown> | null) ?? {};
+    if (before.createdAt != null) {
+      const c = m[1].match(/^createdAt:\s*(.+)$/m);
+      if (c) createdAt = c[1].trim();
+    }
+    preserved = splitTopLevel(m[1])
+      .filter(b => b.key === null ? b.text.trim() !== '' : !MANAGED_KEYS.has(b.key))
+      .map(b => b.text.replace(/\n+$/, ''));
   }
 
-  const today = new Date().toISOString().split('T')[0];
-  const tags = data.tags ?? [];
+  const { head, body } = managedLines(data);
+  const hasImages = preserved.some(t => /^images\s*:/.test(t));
 
-  const ingredientsYaml = data.ingredients.length
-    ? data.ingredients.map(ing => {
-        const amt = ing.amount != null
-          ? (typeof ing.amount === 'number'
-              ? (ing.amount % 1 === 0 ? String(Math.floor(ing.amount)) : String(ing.amount))
-              : ing.amount)
-          : null;
-        const parts: string[] = [];
-        if (amt != null) parts.push(`  - amount: ${q(amt)}`);
-        else parts.push(`  -`);
-        if (ing.unit) parts.push(`    unit: ${q(ing.unit)}`);
-        parts.push(`    name: ${q(ing.name)}`);
-        if (ing.note) parts.push(`    note: ${q(ing.note)}`);
-        if (ing.isOptional) parts.push(`    isOptional: true`);
-        if (ing.group) parts.push(`    group: ${q(ing.group)}`);
-        return parts.join('\n');
-      }).join('\n')
-    : '  []';
-
-  const stepsYaml = data.steps.length
-    ? data.steps.map(step => {
-        const parts = [`  - order: ${step.order}`, `    text: ${q(step.text)}`];
-        if (step.title) parts.push(`    title: ${q(step.title)}`);
-        if (step.tip) parts.push(`    tip: ${q(step.tip)}`);
-        if (step.duration) parts.push(`    duration: ${step.duration}`);
-        return parts.join('\n');
-      }).join('\n')
-    : '  []';
-
-  const tagsYaml = tags.length
-    ? tags.map(t => `  - ${q(t)}`).join('\n')
-    : '  []';
-
-  const lines = [
-    '---',
-    `title: ${q(data.title)}`,
-    ...(data.description ? [`description: ${q(data.description)}`] : []),
-    ...(data.category ? [`category: ${q(data.category)}`] : []),
-    `tags:`,
-    tagsYaml,
-    ...(data.servings != null ? [`servings: ${data.servings}`] : []),
-    ...(data.prepTime != null ? [`prepTime: ${data.prepTime}`] : []),
-    ...(data.cookTime != null ? [`cookTime: ${data.cookTime}`] : []),
-    ...(data.difficulty != null ? [`difficulty: ${data.difficulty}`] : []),
-    ...(data.image ? [`image: ${q(data.image)}`] : []),
-    `ingredients:`,
-    ingredientsYaml,
-    `steps:`,
-    stepsYaml,
-    `images: []`,
+  const fm = [
+    ...head,
+    ...body,
+    ...preserved,
+    ...(hasImages ? [] : [`images: []`]),
     `createdAt: ${createdAt}`,
-    `updatedAt: ${today}`,
-    '---',
-    '',
+    `updatedAt: ${today()}`,
   ].join('\n');
 
-  writeFileSync(filePath, lines, 'utf-8');
+  // Sicherheitsnetz: gültiges YAML, erhaltene Werte identisch.
+  const after = (parse(fm) as Record<string, unknown> | null) ?? {};
+  for (const key of Object.keys(before)) {
+    if (MANAGED_KEYS.has(key)) continue;
+    if (!isDeepStrictEqual(before[key], after[key])) {
+      throw new Error(`${slug}.md: Feld "${key}" würde sich ändern – Datei wird nicht überschrieben`);
+    }
+  }
+
+  writeFileSync(filePath, `---\n${fm}\n---\n${markdownBody}`, 'utf-8');
   return { slug, title: data.title };
 }
