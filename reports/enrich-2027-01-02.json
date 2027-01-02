@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-02",
+  "model": "claude-opus-5-5",
+  "write": false,
+  "results": [
+    {
+      "slug": "riz-casimir",
+      "confidence": "medium",
+      "uncertainFields": [
+        "batchFriendly"
+      ],
+      "missingInfo": null,
+      "reasoning": "Die milde Curry-Rahmsauce mit Poulet lässt sich gut einfrieren, Reis und gebratene Früchte nicht; offen ist, ob das portionenweise Braten von Poulet und Früchten in der Pfanne das Verdoppeln wirklich verhindert."
+    }
+  ]
+}

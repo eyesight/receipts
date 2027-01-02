@@ -73,6 +73,13 @@ const ratingSchema = z.object({
   notes: str,
 });
 
+// Herkunft eines von einer Webseite importierten Rezepts. Ist `source` gesetzt,
+// zeigt die öffentliche Seite die Zubereitung nicht an, sondern verlinkt das Original.
+const sourceSchema = z.object({
+  url: z.string().url(),
+  name: str,
+});
+
 const recipes = defineCollection({
   type: "content",
   schema: z.object({
@@ -93,6 +100,7 @@ const recipes = defineCollection({
     images: z.array(recipeImageSchema).default([]),
     createdAt: z.coerce.date(),
     updatedAt: z.coerce.date(),
+    source: sourceSchema.optional(),
     planning: planningSchema.optional(),
     rating: ratingSchema.optional(),
   }),

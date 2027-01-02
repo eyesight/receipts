@@ -68,6 +68,8 @@ export const UNIT_SYNONYMS: Record<string, Unit> = {
   prisen: "Prise",
   Messerspitze: "Prise",
   messerspitze: "Prise",
+  msp: "Prise",
+  "msp.": "Prise",
   stück: "Stück",
   stücke: "Stück",
   stk: "Stück",

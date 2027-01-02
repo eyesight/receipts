@@ -60,7 +60,7 @@ export const AMBIGUOUS_LEGACY_CATEGORIES = ["Gebäck"] as const;
  * Herkunfts-Tags. Werden nie verändert oder gelöscht, aber in der UI
  * (Tag-Anzeige, Filter/Suche) ausgeblendet.
  */
-export const SYSTEM_TAGS = ["ocr", "Samsung Food Import"] as const;
+export const SYSTEM_TAGS = ["ocr", "Samsung Food Import", "Web-Import"] as const;
 
 export function isSystemTag(tag: string): boolean {
   return (SYSTEM_TAGS as readonly string[]).includes(tag);

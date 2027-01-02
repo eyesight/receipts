@@ -19,6 +19,7 @@
     "import:db": "tsx src/scripts/import-samsung-food/import.ts",
     "import:cleanup": "tsx src/scripts/import-samsung-food/cleanup.ts",
     "admin:new": "tsx src/scripts/admin/new-recipe.ts",
+    "admin:import-url": "tsx src/scripts/admin/import-url.ts",
     "admin:export": "tsx src/scripts/admin/export-db-recipes.ts",
     "admin:tag-samsung": "tsx src/scripts/admin/tag-samsung-imports.ts",
     "admin:tag-samsung-files": "tsx src/scripts/admin/tag-samsung-files.ts",
