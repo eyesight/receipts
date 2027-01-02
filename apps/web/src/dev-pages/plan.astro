@@ -1,0 +1,30 @@
+---
+/**
+ * Plan erstellen per Klick. Nur im Dev-Server erreichbar: liegt bewusst
+ * ausserhalb von src/pages und wird in astro.config.ts nur bei `astro dev`
+ * per injectRoute eingehängt – im statischen Build existiert sie nicht.
+ * Gleiche Logik wie `pnpm admin:plan`.
+ */
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PlanBuilder, { type PlanRecipeOption } from "@/components/react/PlanBuilder";
+import { PLAN_DEFAULTS, defaultDirs, describe, loadCandidates } from "@/lib/content/plan-service";
+import { today } from "@/lib/recipe-rating";
+
+if (!import.meta.env.DEV) return Astro.redirect("/");
+
+const { contentDir } = defaultDirs(process.cwd());
+const recipes: PlanRecipeOption[] = loadCandidates(contentDir)
+  .list.filter((c) => c.status !== "never")
+  .map((c) => ({ slug: c.slug, title: c.title, describe: describe(c) }))
+  .sort((a, b) => a.title.localeCompare(b.title, "de"));
+---
+
+<BaseLayout title="Plan erstellen">
+  <div class="mx-auto max-w-4xl">
+    <h1 class="mb-2 text-2xl font-bold tracking-tight">Plan erstellen</h1>
+    <p class="mb-8 text-sm text-stone-500">
+      Gleiche Regeln wie <code>pnpm admin:plan</code> (siehe docs/planner-rules.md). Erst „Übernehmen“ schreibt etwas.
+    </p>
+    <PlanBuilder client:load today={today()} defaults={PLAN_DEFAULTS} recipes={recipes} />
+  </div>
+</BaseLayout>
